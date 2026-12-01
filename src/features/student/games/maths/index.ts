@@ -15,4 +15,17 @@ export const mathsGames: GameDefinition[] = [
     thumbnail: { tone: 'brand', image: '/games/number-line-jump.webp' },
     load: () => import('./NumberLineJump'),
   },
+  {
+    id: 'fraction-island',
+    subject: 'maths',
+    grade: 6,
+    conceptIds: ['m6-fractions'],
+    titleKey: 'games.maths.fractionIsland.title',
+    howToKey: 'games.maths.fractionIsland.howTo',
+    levels: [1, 2, 3],
+    estimatedMinutes: 5,
+    kind: 'adventure',
+    thumbnail: { tone: 'leaf' },
+    load: () => import('./FractionIsland'),
+  },
 ];
