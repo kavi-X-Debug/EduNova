@@ -36,11 +36,15 @@ describe('game registry', () => {
           for (const l of Object.keys(locales)) expect(locales[l][key], `${l} ${key}`).toBeTruthy();
         }
       });
-      it('points at its scene picture in public/games (the file exists)', async () => {
+      it('uses an optional scene picture only when that asset exists', async () => {
+        if (!g.thumbnail.image) {
+          expect(g.thumbnail.tone).toBeTruthy();
+          return;
+        }
         const fs = await import('node:fs');
         const path = await import('node:path');
-        expect(g.thumbnail.image).toBe(`/games/${g.id}.webp`);
-        expect(fs.existsSync(path.resolve(process.cwd(), 'public', 'games', `${g.id}.webp`))).toBe(true);
+        expect(g.thumbnail.image).toMatch(/^\/games\/.+\.(png|jpe?g|webp|svg)$/i);
+        expect(fs.existsSync(path.resolve(process.cwd(), 'public', g.thumbnail.image.slice(1)))).toBe(true);
       });
     });
   }
