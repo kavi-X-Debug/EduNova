@@ -1,5 +1,7 @@
 # Strings that need a native-speaker review
 
+- Fraction Island (`games.maths.fractionIsland.*`, si/ta): child-friendly terminology for equivalent fractions, equal parts, fraction bars, bridge challenge, guided practice and recall. Please review the explanations for mathematical accuracy and natural Grade 6 register.
+
 Sinhala and Tamil text in this repo was written and checked by a non-native reviewer for consistency, structure, interpolation and Unicode only. **Nothing here has been verified by a native speaker.** Please review the items below (most important first). Terms are in `docs/I18N-GLOSSARY.md`.
 
 ## 1. Safety-critical wording (please review all)
