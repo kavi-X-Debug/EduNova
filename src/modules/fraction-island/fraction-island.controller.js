@@ -15,3 +15,9 @@ export async function postAttempt(req, res, next) {
     res.json(await service.submitAttempt(req.user.id, req.params.sessionId, key, input));
   } catch (e) { next(e); }
 }
+export async function getRecallDue(req, res, next) {
+  try {
+    if (req.params.studentId !== req.user.id) throw new HttpError(403, 'FORBIDDEN', 'Students may only view their own recall schedule.');
+    res.json(await service.listRecallDue(req.user.id));
+  } catch (e) { next(e); }
+}
