@@ -1,0 +1,26 @@
+-- Initial EduNova schema. Apply with Supabase CLI after reviewing environment-specific auth/RLS policy.
+create extension if not exists pgcrypto;
+create type public.content_status as enum ('draft','in_review','approved','retired');
+create type public.membership_role as enum ('student','teacher');
+create table public.profiles (id uuid primary key references auth.users(id) on delete cascade, display_name text, created_at timestamptz not null default now());
+create table public.classes (id uuid primary key default gen_random_uuid(), name text not null, owner_id uuid not null references public.profiles(id), created_at timestamptz not null default now());
+create table public.class_memberships (class_id uuid not null references public.classes(id) on delete cascade, user_id uuid not null references public.profiles(id) on delete cascade, role public.membership_role not null, primary key(class_id,user_id));
+create table public.fraction_questions (id uuid not null default gen_random_uuid(), concept_id text not null, locale text not null check(locale in ('en','si','ta')), level smallint not null check(level between 1 and 3), prompt_key text not null, numerator integer not null check(numerator>0), denominator integer not null check(denominator>0 and numerator<=denominator), options jsonb not null, answer_numerator integer not null check(answer_numerator>0), answer_denominator integer not null check(answer_denominator>0), version integer not null default 1, status public.content_status not null default 'draft', is_active boolean not null default false, reviewed_by uuid references public.profiles(id), reviewed_at timestamptz, created_at timestamptz not null default now(), primary key(id,version), check(status <> 'approved' or (reviewed_by is not null and reviewed_at is not null)));
+create index fraction_questions_published on public.fraction_questions(locale,level) where status='approved' and is_active;
+create table public.learning_resources (id uuid primary key default gen_random_uuid(), locale text not null, concept_id text not null, title text not null, body text not null, status public.content_status not null default 'draft', reviewed_by uuid references public.profiles(id), reviewed_at timestamptz, created_at timestamptz not null default now());
+create table public.fraction_sessions (id uuid primary key default gen_random_uuid(), student_id uuid not null references public.profiles(id), question_id uuid not null, question_version integer not null, locale text not null, level smallint not null, started_at timestamptz not null default now(), completed_at timestamptz, foreign key(question_id,question_version) references public.fraction_questions(id,version));
+create table public.recall_schedules (id uuid primary key default gen_random_uuid(), student_id uuid not null references public.profiles(id), question_id uuid not null, question_version integer not null, due_at timestamptz not null, completed_at timestamptz, source_session_id uuid references public.fraction_sessions(id), foreign key(question_id,question_version) references public.fraction_questions(id,version));
+create table public.fraction_attempts (id uuid primary key default gen_random_uuid(), idempotency_key uuid not null, session_id uuid not null references public.fraction_sessions(id), student_id uuid not null references public.profiles(id), question_id uuid not null, question_version integer not null, phase text not null check(phase in ('diagnostic','guided','retry','recall')), response jsonb not null, support_action text, answered_at timestamptz not null, correctness boolean not null, feedback_key text not null, recommendation jsonb not null, recall_due_at timestamptz, created_at timestamptz not null default now(), unique(session_id,idempotency_key), foreign key(question_id,question_version) references public.fraction_questions(id,version));
+create table public.recommendations (id uuid primary key default gen_random_uuid(), student_id uuid not null references public.profiles(id), concept_id text not null, action text not null, reason text not null, evidence jsonb not null default '{}', created_at timestamptz not null default now());
+create table public.recommendation_overrides (id uuid primary key default gen_random_uuid(), recommendation_id uuid not null references public.recommendations(id), teacher_id uuid not null references public.profiles(id), reason text not null, decision jsonb not null, created_at timestamptz not null default now());
+-- Enable RLS before exposing tables through PostgREST. Service role access stays server-side only.
+alter table public.profiles enable row level security;
+alter table public.classes enable row level security;
+alter table public.class_memberships enable row level security;
+alter table public.fraction_questions enable row level security;
+alter table public.learning_resources enable row level security;
+alter table public.fraction_sessions enable row level security;
+alter table public.recall_schedules enable row level security;
+alter table public.fraction_attempts enable row level security;
+alter table public.recommendations enable row level security;
+alter table public.recommendation_overrides enable row level security;

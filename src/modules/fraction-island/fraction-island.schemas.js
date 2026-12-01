@@ -1,0 +1,3 @@
+import { z } from 'zod';
+export const startSessionSchema = z.object({ locale: z.enum(['en','si','ta']).default('en'), level: z.number().int().min(1).max(3).default(1) });
+export const attemptSchema = z.object({ attemptId: z.string().uuid(), challengeId: z.string().uuid(), phase: z.enum(['diagnostic','guided','retry','recall']), response: z.object({ numerator: z.number().int().positive(), denominator: z.number().int().positive() }), supportAction: z.string().max(80).optional(), answeredAt: z.string().datetime().optional() }).refine((v) => v.response.numerator <= v.response.denominator, { path: ['response'], message: 'Numerator cannot exceed denominator.' });
