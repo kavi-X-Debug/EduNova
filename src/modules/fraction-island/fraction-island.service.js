@@ -16,7 +16,7 @@ export async function submitAttempt(studentId, sessionId, idempotencyKey, input)
   const question = await repo.findQuestion(session.question_id, session.question_version);
   if (!question) throw new HttpError(409, 'CONTENT_VERSION_MISSING', 'The reviewed challenge version is unavailable.');
   const correct = fractionMatches(input.response, { numerator: question.answer_numerator, denominator: question.answer_denominator });
-  const recommendation = recommend(correct, input.phase);
+  const recommendation = recommend(correct, input.phase, input.supportAction);
   const result = await repo.submitAttemptAtomic({
     p_student_id: studentId, p_session_id: sessionId, p_attempt_id: input.attemptId,
     p_question_id: question.id, p_question_version: question.version, p_phase: input.phase,

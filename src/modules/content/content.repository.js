@@ -36,3 +36,28 @@ export async function listQuestions(filters) {
 export async function listReviewEvents(questionId, version) {
   return unwrap(await supabaseAdmin.from('content_review_events').select('actor_id,action,note,created_at').eq('question_id', questionId).eq('question_version', version).order('created_at'));
 }
+export async function createResourceDraft(authorId, content) {
+  return unwrap(await supabaseAdmin.rpc('create_learning_resource_draft', { p_author_id: authorId, p_content: content }))?.[0] ?? null;
+}
+export async function submitResource(authorId, resourceId) {
+  return unwrap(await supabaseAdmin.rpc('submit_learning_resource_for_review', { p_author_id: authorId, p_resource_id: resourceId }));
+}
+export async function updateResourceDraft(authorId, resourceId, content) {
+  return unwrap(await supabaseAdmin.rpc('update_learning_resource_draft', { p_author_id:authorId,p_resource_id:resourceId,p_content:content }));
+}
+export async function approveResource(reviewerId, resourceId) {
+  return unwrap(await supabaseAdmin.rpc('approve_learning_resource', { p_reviewer_id: reviewerId, p_resource_id: resourceId }))?.[0] ?? null;
+}
+export async function requestResourceChanges(reviewerId, resourceId, note) {
+  return unwrap(await supabaseAdmin.rpc('request_learning_resource_changes', { p_reviewer_id: reviewerId, p_resource_id: resourceId, p_note: note }));
+}
+export async function listResources(filters) {
+  let query = supabaseAdmin.from('learning_resources').select('id,locale,concept_id,title,body,status,is_active,created_by,reviewed_by,reviewed_at,created_at').order('created_at', { ascending: false }).limit(100);
+  if (filters.status) query = query.eq('status', filters.status);
+  if (filters.locale) query = query.eq('locale', filters.locale);
+  if (filters.conceptId) query = query.eq('concept_id', filters.conceptId);
+  return unwrap(await query);
+}
+export async function listResourceReviewEvents(resourceId) {
+  return unwrap(await supabaseAdmin.from('learning_resource_review_events').select('actor_id,action,note,created_at').eq('resource_id', resourceId).order('created_at'));
+}

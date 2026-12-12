@@ -20,3 +20,11 @@ export const listQuestionsSchema = z.object({
 });
 export const reviewNoteSchema = z.object({ note: z.string().trim().min(3).max(500) });
 export const questionVersionSchema = z.object({ questionId: z.string().uuid(), version: z.coerce.number().int().positive() });
+export const learningResourceSchema = z.object({
+  conceptId: z.string().regex(/^[a-z0-9-]{3,80}$/),
+  locale: z.enum(['en','si','ta']),
+  title: z.string().trim().min(3).max(160),
+  body: z.string().trim().min(20).max(12000),
+});
+export const resourceIdSchema = z.object({ resourceId: z.string().uuid() });
+export const listResourcesSchema = z.object({ status: z.enum(['draft','in_review','approved','retired']).optional(), locale: z.enum(['en','si','ta']).optional(), conceptId: z.string().optional() });
