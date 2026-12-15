@@ -1,0 +1,2 @@
+-- No synthetic educational content is seeded by default.
+-- Add only reviewed, educator-approved sample content for local development.
