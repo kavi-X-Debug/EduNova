@@ -1,0 +1,4 @@
+# Each project keeps its own .gitignore (backend/.gitignore, frontend/.gitignore).
+# This file only covers stray root-level artifacts.
+.DS_Store
+*.log

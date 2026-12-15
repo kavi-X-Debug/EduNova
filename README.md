@@ -1,69 +1,83 @@
-# EduNova backend
+# EduNova
 
-Node.js + Express API backed by Supabase/Postgres. Start with `npm install`, copy `.env.example` to `.env`, configure Supabase, then run `npm run dev`.
+EduNova is a learning platform for Grade 6 students in Sri Lanka, covering Mathematics, Science,
+English, Sinhala and ICT. It pairs a game-based, source-backed learning experience for students
+with oversight tools for teachers and admins, built on an official-curriculum-aligned content
+pipeline (Educational Publications Department / NIE).
 
-The backend currently supports Fraction Island sessions, attempts and recall; reviewed content authoring; teacher evidence and recommendation oversight; student learning-path progress; Learning Twin mastery summaries; and a source-backed tutor response. Apply migrations in order from `supabase/migrations/` before starting the API. The service-role key is server-only.
+This repository is a monorepo with two independently run projects:
 
-Routes:
-- `POST /api/students/:studentId/fraction-island/sessions`
-- `POST /api/students/:studentId/fraction-island/sessions/:sessionId/attempts` (send `Idempotency-Key` matching body `attemptId`)
-- `GET /api/students/:studentId/fraction-island/recall-due`
+```
+edunova/
+├── backend/    Node.js + Express API, Supabase/Postgres
+└── frontend/   React + TypeScript + Tailwind client ("EduNova Sahayaka")
+```
 
-Attempt persistence, one-day recall scheduling, and recommendation evidence are handled together by a Postgres RPC so retries are idempotent. All student routes require a Supabase access token belonging to the `:studentId` in the route.
+## What's inside
 
-## Authentication profile lifecycle
+### `backend/` — API and data layer
+Node.js (Express 5) + Supabase/Postgres. Owns:
+- **Fraction Island**: gameplay sessions, attempts, idempotent scoring, and spaced-recall scheduling.
+- **Content review**: a two-person author/reviewer workflow for questions and learning resources;
+  students only ever see approved, active content.
+- **Teacher oversight**: concept-level evidence, recommendation rationale, and auditable overrides
+  for a teacher's own students.
+- **Learning path & Learning Twin**: per-student progress through the Grade 6 curriculum and
+  practice-readiness indicators derived from recorded attempts (not grades).
+- **Tutor**: answers sourced only from approved, localized learning resources — no free-form LLM
+  generation, no invented answers.
 
-Migration `202612110001_auth_profiles.sql` creates a `profiles` row after each Supabase Auth signup, using the optional `display_name` or `full_name` metadata. The local signup-to-profile flow was verified against Supabase; the temporary test user was deleted afterward.
+See [`backend/README.md`](backend/README.md) for the full route reference, environment setup, and
+Supabase migration instructions.
 
-## Fraction Island content review
+### `frontend/` — student, teacher and admin client
+React 19 + TypeScript + Tailwind + React Router + Zustand + i18next (English, Sinhala, Tamil) +
+Recharts, named **EduNova Sahayaka**. Includes:
+- Student experience: diagnostic, learning path, AI tutor, exams, quests, spaced revision, a games
+  library, badges and profile.
+- Teacher and admin dashboards: class overviews, student detail, curriculum and audit views.
+- `curriculum/grade6/<subject>/`: curriculum analysis and learning paths derived from official
+  Grade 6 textbooks and teacher's guides, one folder per subject.
+- An extensive `docs/` set covering accessibility, i18n, game authoring, QA and the frontend↔backend
+  contract.
 
-The API keeps educational content under a two-person review workflow. A trusted project administrator grants author/reviewer access by inserting the user's existing profile ID into `public.content_reviewers`; there is no self-service role-grant endpoint. Authors create draft question versions and submit them. A different reviewer can approve a submitted version or request changes. Approval activates that version and retires the prior active version. Student endpoints only retrieve approved active challenges and never return answer-key fields.
+The frontend currently runs against **mock data behind service interfaces** (see
+[`frontend/README.md`](frontend/README.md) for the plan to swap in the `backend/` API).
 
-Routes (all require a Supabase access token):
-- `GET /api/content/fraction-island/questions?status=draft|in_review|approved|retired`
-- `POST /api/content/fraction-island/questions`
-- `POST /api/content/fraction-island/questions/:questionId/versions`
-- `POST /api/content/fraction-island/questions/:questionId/versions/:version/submit`
-- `POST /api/content/fraction-island/questions/:questionId/versions/:version/approve`
-- `POST /api/content/fraction-island/questions/:questionId/versions/:version/request-changes` with `{ "note": "..." }`
-- `GET /api/content/learning-resources?status=draft|in_review|approved|retired`
-- `POST /api/content/learning-resources`
-- `PUT /api/content/learning-resources/:resourceId` (author's returned draft)
-- `POST /api/content/learning-resources/:resourceId/submit`
-- `POST /api/content/learning-resources/:resourceId/approve`
-- `POST /api/content/learning-resources/:resourceId/request-changes` with `{ "note": "..." }`
+## Getting started
 
-Use `npx supabase migration up` to apply new local migrations without resetting the database. The editor/reviewer workflow has been exercised locally with synthetic content and temporary accounts; all test accounts, questions, sessions, attempts, and recall rows were removed afterward. No educational content is pre-approved in the database.
+Each project is set up and run independently.
 
-## Teacher evidence and recommendation oversight
+**Backend**
+```bash
+cd backend
+npm install
+cp .env.example .env   # configure Supabase credentials
+npm run dev
+```
 
-Teachers must authenticate as their own account and share a class with the student (`class_memberships` rows with roles `teacher` and `student`). The evidence endpoint returns concept-level attempt history, support actions, recommendation rationale and recall status. It omits direct student profile details.
+**Frontend**
+```bash
+cd frontend
+npm install
+npm run dev             # http://localhost:5173
+```
 
-- `GET /api/teachers/:teacherId/students/:studentId/fraction-island/evidence`
-- `POST /api/teachers/:teacherId/students/:studentId/fraction-island/recommendations/:recommendationId/override` with `{ "action": "show_visual", "reasonCode": "student_response" }`
-- `POST /api/teachers/:teacherId/students/:studentId/fraction-island/recommendations/:recommendationId/override/revert` with an optional reason code
+Demo logins and mock-data toggles for the frontend are documented in `frontend/README.md`.
 
-Overrides are append-only audit events. Reverting restores the system recommendation without changing official grades or placement. Both the API and database functions verify the teacher/student class assignment.
+## Repository history
 
-## Learning path and Learning Twin
+This repo was consolidated from three branches that were developed and merged separately:
+- `main` — backend (previously merged from `Backend`)
+- `Frontend` — frontend client (previously merged from `fraction-island-frontend`)
 
-`src/modules/learning-path/grade6-curriculum.json` is a backend-owned snapshot of the frontend's 90 Grade 6 concepts and their steps. Steps unlock in subject order and are persisted per student. Completion and its private reward event are written atomically; retrying the same completion is safe.
+Both are now combined here under `backend/` and `frontend/` with their full commit history
+preserved.
 
-- `GET /api/students/:studentId/learning-path`
-- `POST /api/students/:studentId/learning-path/steps/:stepId/complete`
-- `GET /api/students/:studentId/learning-twin/mastery`
-- `GET /api/students/:studentId/revision-queue`
-- `POST /api/students/:studentId/revision-queue/:revisionItemId/review` with `{ "quality": 0 }` through `{ "quality": 5 }`
-- `GET /api/curriculum/concepts?subject=maths` (subject filter is optional)
-- `GET /api/students/:studentId/profile`
-- `PUT /api/students/:studentId/profile` with `{ "grade": 6, "subjects": ["maths"], "locale": "en" }`
+## Contributing
 
-Learning Twin values are derived from recorded Fraction Island attempts and completed path steps. They are practice-readiness indicators, not grades. Concepts without evidence are returned in the `building` band.
-
-Revision items use the Fraction Island recall schedules. A recall quality below 3 schedules another review in one day; successful recall grows the interval, capped at 30 days. Each review is recorded for audit.
-
-## Tutor
-
-- `POST /api/students/:studentId/tutor/messages` with `{ "text": "...", "locale": "en|si|ta", "conceptId": "..." }`
-
-The current tutor only serves approved `learning_resources` for the matching locale. It uses the supplied concept ID when available, or conservative keyword matching against reviewed titles and bodies. It does not call an LLM or invent an answer. Without a matching resource, it returns a localized explanation that reviewed material is not available yet and includes an EduNova study-support source. Tutor usage metadata is recorded without storing the student's prompt text. The localized fallback strings should be reviewed by native speakers before production use.
+- Keep backend and frontend changes in their respective directories; each has its own
+  `package.json`, lint/test scripts and `.gitignore`.
+- See `frontend/docs/CONTRACT.md` for the data contract the frontend expects once it's wired up to
+  the live backend API.
+- Follow each project's own `README.md` for environment setup before opening a PR.
