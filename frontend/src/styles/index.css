@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-surface-muted font-sans text-ink antialiased;
+  }
+  /* Keyboard focus uses the shadow-focus token everywhere. */
+  /* Opaque two-layer ring (white gap + brand-600); transparent outline keeps it visible in forced-colors. */
+  :focus-visible {
+    @apply shadow-focus;
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+  }
+  /* Indic scripts need generous line-height; text-sm/leading-* utilities must not undercut it. */
+  :lang(si),
+  :lang(ta),
+  :lang(si) :not(:lang(en)),
+  :lang(ta) :not(:lang(en)) {
+    line-height: 1.6 !important;
+    letter-spacing: normal !important;
+    text-transform: none !important;
+  }
+  /* Profile preference (stored on this device): larger text scales every rem-based size. */
+  html[data-large-text='true'] {
+    font-size: 125%;
+  }
+  a {
+    @apply transition-colors duration-fast ease-standard;
+  }
+  /* Native disclosure (details/summary): content fades in when opened. */
+  details[open] > :not(summary) {
+    @apply animate-fade-in;
+  }
+  /* Respect reduced motion globally: OS setting or the in-app <html data-motion="reduced"> setting.
+     Animations and transitions collapse to their end state (nothing moves, nothing fades). */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-delay: 0s !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      transition-delay: 0s !important;
+      scroll-behavior: auto !important;
+    }
+  }
+  :root[data-motion='reduced'] *,
+  :root[data-motion='reduced'] *::before,
+  :root[data-motion='reduced'] *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@layer components {
+  /* Staggered reveal: add `stagger` to a list/grid container; children slide up once, 50ms apart (first 8). */
+  .stagger > * {
+    @apply animate-slide-up;
+    animation-delay: calc(var(--i, 0) * 50ms);
+  }
+  .stagger > :nth-child(2) { --i: 1; }
+  .stagger > :nth-child(3) { --i: 2; }
+  .stagger > :nth-child(4) { --i: 3; }
+  .stagger > :nth-child(5) { --i: 4; }
+  .stagger > :nth-child(6) { --i: 5; }
+  .stagger > :nth-child(7) { --i: 6; }
+  .stagger > :nth-child(n + 8) { --i: 7; }
+
+  /* ---- Motion round 2 (fx-*). All movement sits behind `motion-ok:`; reduced motion shows the static end state. ---- */
+  /* Page entrance: put `fx-page` on the route wrapper; the page's own blocks (children of its root) rise in 60ms apart.
+     Blocks that already use `.stagger` animate their own children instead. */
+  .fx-page > * > :not(.stagger) {
+    @apply animate-slide-up;
+    animation-delay: calc(var(--i, 0) * 60ms);
+  }
+  .fx-page > * > :nth-child(2) { --i: 1; }
+  .fx-page > * > :nth-child(3) { --i: 2; }
+  .fx-page > * > :nth-child(4) { --i: 3; }
+  .fx-page > * > :nth-child(5) { --i: 4; }
+  .fx-page > * > :nth-child(n + 6) { --i: 5; }
+
+  /* Shine sweep across a primary button on hover / keyboard focus. */
+  .fx-shine {
+    @apply relative overflow-hidden after:pointer-events-none after:absolute after:inset-y-0 after:left-0 after:w-1/3 after:-translate-x-[130%] after:bg-gradient-to-r after:from-transparent after:via-white/25 after:to-transparent motion-ok:hover:after:animate-fx-sheen motion-ok:focus-visible:after:animate-fx-sheen;
+  }
+
+  /* Icon wiggle when its parent `group/card` is hovered or has focus inside. */
+  .fx-icon {
+    @apply inline-block origin-center motion-ok:group-hover/card:animate-fx-wiggle motion-ok:group-focus-within/card:animate-fx-wiggle;
+  }
+
+  /* Nav icon bounce on hover, keyboard focus and when it becomes the current page (parent has `group`). */
+  .fx-nav-icon {
+    @apply motion-ok:group-hover:animate-fx-bounce motion-ok:group-focus-visible:animate-fx-bounce motion-ok:group-aria-[current=page]:animate-fx-bounce;
+  }
+
+  /* Decorative drifting background shapes. */
+  .fx-shape {
+    @apply pointer-events-none absolute rounded-full motion-ok:animate-fx-drift;
+  }
+}
