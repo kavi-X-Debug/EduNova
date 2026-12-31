@@ -35,6 +35,9 @@ React 19 + TypeScript + Tailwind + React Router + Zustand + i18next (English, Si
 Recharts, named **EduNova Sahayaka**. Includes:
 - Student experience: diagnostic, learning path, AI tutor, exams, quests, spaced revision, a games
   library, badges and profile.
+- Nova, the talking tutor (`server/`): a small local server that answers from 90 Grade 6 lessons in three
+  languages and shows its sources. Start it with `npm run server`; see
+  [`frontend/docs/TUTOR.md`](frontend/docs/TUTOR.md).
 - Teacher and admin dashboards: class overviews, student detail, curriculum and audit views.
 - `curriculum/grade6/<subject>/`: curriculum analysis and learning paths derived from official
   Grade 6 textbooks and teacher's guides, one folder per subject.
