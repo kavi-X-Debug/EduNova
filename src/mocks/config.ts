@@ -2,6 +2,7 @@
  * Mock controls.
  *  - Failure mode:  `?fail=1` in the URL, or localStorage `edunova.mock.fail` = '1'  (every service call rejects)
  *  - Empty scenario: `?empty=1` in the URL, or localStorage `edunova.mock.empty` = '1' (list endpoints return [])
+ *  URL toggles work in development builds only, so a shared link cannot break someone's session on the live site.
  *  - Latency: random 150-400ms per call.
  */
 const FAIL_KEY = 'edunova.mock.fail';
@@ -9,7 +10,7 @@ const EMPTY_KEY = 'edunova.mock.empty';
 
 function flag(urlParam: string, storageKey: string): boolean {
   try {
-    if (typeof window === 'undefined') return false;
+    if (!import.meta.env.DEV || typeof window === 'undefined') return false;
     // URL value is made sticky for the session (client-side nav drops the query); ?x=0 clears it.
     const q = new URLSearchParams(window.location.search).get(urlParam);
     if (q !== null) {

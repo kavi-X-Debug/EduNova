@@ -83,8 +83,8 @@ export function withRewards(base: StudentService, rewards: RewardsService): Stud
       return stat;
     },
 
-    askTutor: async (userId, text, locale) => {
-      const reply = await base.askTutor(userId, text, locale);
+    askTutor: async (userId, text, locale, context) => {
+      const reply = await base.askTutor(userId, text, locale, context);
       track(userId, async () => ({ type: 'tutor_asked' }));
       return reply;
     },
