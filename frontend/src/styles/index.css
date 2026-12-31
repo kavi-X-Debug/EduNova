@@ -3,6 +3,76 @@
 @tailwind utilities;
 
 @layer base {
+  /* Theme colors (RGB channels, used by tailwind.config.ts). Light is the default; <html data-theme="dark"> switches. */
+  :root {
+    --c-brand-50: 238 242 255; /* #EEF2FF */
+    --c-brand-100: 224 231 255; /* #E0E7FF */
+    --c-brand-500: 79 70 229; /* #4F46E5 */
+    --c-brand-600: 67 56 202; /* #4338CA */
+    --c-brand-700: 55 48 163; /* #3730A3 */
+    --c-accent-500: 245 158 11; /* #F59E0B */
+    --c-accent-600: 217 119 6; /* #D97706 */
+    --c-success-50: 236 253 245; /* #ECFDF5 */
+    --c-success-500: 16 185 129; /* #10B981 */
+    --c-success-700: 4 120 87; /* #047857 */
+    --c-warning-50: 255 251 235; /* #FFFBEB */
+    --c-warning-500: 245 158 11; /* #F59E0B */
+    --c-warning-700: 180 83 9; /* #B45309 */
+    --c-danger-50: 254 242 242; /* #FEF2F2 */
+    --c-danger-500: 239 68 68; /* #EF4444 */
+    --c-danger-700: 185 28 28; /* #B91C1C */
+    --c-surface: 255 255 255; /* #FFFFFF */
+    --c-surface-muted: 248 250 252; /* #F8FAFC */
+    --c-surface-sunken: 241 245 249; /* #F1F5F9 */
+    --c-ink: 15 23 42; /* #0F172A */
+    --c-ink-soft: 71 85 105; /* #475569 */
+    --c-ink-faint: 148 163 184; /* #94A3B8 */
+    --c-line: 226 232 240; /* #E2E8F0 */
+    --c-line-strong: 203 213 225; /* #CBD5E1 */
+    --c-shadow: 15 23 42; /* #0F172A */
+    color-scheme: light;
+    /* Neon hover glows (RGB channels). Brighter in dark mode, where neon reads best. */
+    --neon-cyan: 0 200 255;
+    --neon-pink: 236 0 200;
+    --neon-green: 0 214 110;
+    --neon-violet: 132 76 255;
+    --neon-strength: 0.75;
+  }
+  /* Also on any element, so one section (the landing page) can be dark whatever the site theme is. */
+  :root[data-theme='dark'],
+  [data-theme='dark'] {
+    --c-brand-50: 30 27 75; /* #1E1B4B */
+    --c-brand-100: 49 46 129; /* #312E81 */
+    --c-brand-500: 129 140 248; /* #818CF8 */
+    --c-brand-600: 165 180 252; /* #A5B4FC */
+    --c-brand-700: 199 210 254; /* #C7D2FE */
+    --c-accent-500: 251 191 36; /* #FBBF24 */
+    --c-accent-600: 252 211 77; /* #FCD34D */
+    --c-success-50: 5 46 34; /* #052E22 */
+    --c-success-500: 52 211 153; /* #34D399 */
+    --c-success-700: 110 231 183; /* #6EE7B7 */
+    --c-warning-50: 51 36 10; /* #33240A */
+    --c-warning-500: 251 191 36; /* #FBBF24 */
+    --c-warning-700: 252 211 77; /* #FCD34D */
+    --c-danger-50: 59 18 21; /* #3B1215 */
+    --c-danger-500: 248 113 113; /* #F87171 */
+    --c-danger-700: 252 165 165; /* #FCA5A5 */
+    --c-surface: 30 41 59; /* #1E293B */
+    --c-surface-muted: 15 23 42; /* #0F172A */
+    --c-surface-sunken: 39 52 73; /* #273449 */
+    --c-ink: 241 245 249; /* #F1F5F9 */
+    --c-ink-soft: 203 213 225; /* #CBD5E1 */
+    --c-ink-faint: 100 116 139; /* #64748B */
+    --c-line: 51 65 85; /* #334155 */
+    --c-line-strong: 71 85 105; /* #475569 */
+    --c-shadow: 0 0 0; /* #000000 */
+    color-scheme: dark;
+    --neon-cyan: 34 238 255;
+    --neon-pink: 255 72 224;
+    --neon-green: 90 255 140;
+    --neon-violet: 172 128 255;
+    --neon-strength: 1;
+  }
   html {
     -webkit-text-size-adjust: 100%;
   }
@@ -62,7 +132,46 @@
   }
 }
 
+/* ---- Neon hover glow, site-wide ----
+   Every interactive element glows on mouse hover (and keyboard focus), coloured by what it is:
+     buttons = cyan, links = pink, form fields = green, menu items / tabs / options = violet.
+   The glow is a CSS filter, so it never fights the box-shadow focus ring or component shadows.
+   Selectors are wrapped in :where() (zero specificity), so any component's own classes win.
+   Opt out on an element and everything inside it with data-neon="off". Touch screens are skipped (no sticky hover). */
+@layer base {
+  :where(a[href], button, [role='button'], summary, select, textarea, input, [role='menuitem'], [role='menuitemradio'], [role='tab'], [role='option'], [role='switch']) {
+    transition-property: color, background-color, border-color, box-shadow, transform, filter;
+    transition-duration: 160ms;
+    transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
+  }
+  :where(a[href]) { --neon: var(--neon-pink); }
+  :where(button, [role='button'], summary, input[type='submit'], input[type='button'], [role='switch']) { --neon: var(--neon-cyan); }
+  :where(input, select, textarea) { --neon: var(--neon-green); }
+  :where([role='menuitem'], [role='menuitemradio'], [role='tab'], [role='option']) { --neon: var(--neon-violet); }
+
+  @media (hover: hover) {
+    :where(a[href], button, [role='button'], summary, select, textarea, input, [role='menuitem'], [role='menuitemradio'], [role='tab'], [role='option'], [role='switch']):where(:hover):where(:not(:disabled, [aria-disabled='true'], [data-neon='off'], [data-neon='off'] *)) {
+      filter: drop-shadow(0 0 2px rgb(var(--neon) / var(--neon-strength))) drop-shadow(0 0 10px rgb(var(--neon) / calc(var(--neon-strength) * 0.6)));
+    }
+  }
+  :where(a[href], button, [role='button'], summary, select, textarea, input, [role='menuitem'], [role='menuitemradio'], [role='tab'], [role='option'], [role='switch']):where(:focus-visible):where(:not([data-neon='off'], [data-neon='off'] *)) {
+    filter: drop-shadow(0 0 8px rgb(var(--neon) / calc(var(--neon-strength) * 0.6)));
+  }
+  /* Forced-colours (Windows high contrast) users get the system look, without glows. */
+  @media (forced-colors: active) {
+    * { filter: none !important; }
+  }
+}
+
 @layer components {
+  /* Cards: a soft violet neon edge on hover (Card adds this class; opt out with data-neon="off"). */
+  @media (hover: hover) {
+    .neon-card:not([data-neon='off']):hover {
+      border-color: rgb(var(--neon-violet) / 0.6);
+      box-shadow: 0 0 0 1px rgb(var(--neon-violet) / 0.3), 0 0 24px rgb(var(--neon-violet) / calc(var(--neon-strength) * 0.3));
+    }
+  }
+
   /* Staggered reveal: add `stagger` to a list/grid container; children slide up once, 50ms apart (first 8). */
   .stagger > * {
     @apply animate-slide-up;

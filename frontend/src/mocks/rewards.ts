@@ -2,6 +2,7 @@ import type { RewardsService } from '@/services/rewards';
 import type { BadgeMetric, BadgeProgress, RewardEvent, RewardSummary } from '@/types';
 import { BADGES, XP, levelFromXp, xpForLevel } from '@/lib/rewards';
 import { clone, orEmpty, simulate } from './config';
+import { int, isDate, isRecord } from './validate';
 
 /**
  * Mock reward engine (in memory + localStorage). Rules that keep it educationally safe:
@@ -12,7 +13,7 @@ import { clone, orEmpty, simulate } from './config';
  */
 const KEY = 'edunova.mock.rewards.';
 
-interface State {
+export interface State {
   xp: number;
   streak: number;
   bestStreak: number;
@@ -69,17 +70,39 @@ function seed(userId: string): State {
   };
 }
 
+const strings = (v: unknown, max: number): string[] =>
+  Array.isArray(v) ? [...new Set(v.filter((x): x is string => typeof x === 'string' && x.length <= 120))].slice(-max) : [];
+
+/** Rebuilds saved rewards field by field: unknown badges are dropped, counters are whole numbers in range. */
+export function restoreRewards(raw: unknown, base: State): State {
+  if (!isRecord(raw)) return base;
+  const metrics = { ...METRIC_KEYS };
+  if (isRecord(raw.metrics)) for (const k of Object.keys(metrics) as (keyof typeof metrics)[]) metrics[k] = int(raw.metrics[k], 0, 100_000, 0);
+  const earned: State['earned'] = {};
+  if (isRecord(raw.earned)) for (const b of BADGES) if (isDate(raw.earned[b.id])) earned[b.id] = raw.earned[b.id] as string;
+  const streak = int(raw.streak, 0, 10_000, 0);
+  return {
+    xp: int(raw.xp, 0, 10_000_000, base.xp),
+    streak,
+    bestStreak: Math.max(streak, int(raw.bestStreak, 0, 10_000, 0)),
+    // A day in the future would freeze the streak, so it is treated as unknown.
+    lastDay: typeof raw.lastDay === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(raw.lastDay) && raw.lastDay <= today() ? raw.lastDay : null,
+    freezes: int(raw.freezes, 0, 2, 0),
+    metrics,
+    earned,
+    recallRun: int(raw.recallRun, 0, 100_000, 0),
+    seen: strings(raw.seen, 5000),
+    gameSubjects: strings(raw.gameSubjects, 10),
+  };
+}
+
 function load(userId: string): State {
   const mem = states.get(userId);
   if (mem) return mem;
   let s: State | null = null;
   try {
     const raw = window.localStorage.getItem(KEY + userId);
-    if (raw) {
-      const p = JSON.parse(raw) as Partial<State>;
-      const base = seed(userId);
-      s = { ...base, ...p, metrics: { ...METRIC_KEYS, ...p.metrics }, earned: p.earned ?? {}, seen: p.seen ?? [], gameSubjects: p.gameSubjects ?? [] };
-    }
+    if (raw) s = restoreRewards(JSON.parse(raw), seed(userId));
   } catch {
     s = null;
   }
@@ -190,7 +213,7 @@ function applyEvent(s: State, e: RewardEvent): number {
       let xp: number = XP.mission;
       if (e.questComplete && e.questId && once(`quest:${e.questId}`)) {
         s.metrics.quests_completed += 1;
-        xp += e.questXp;
+        xp += int(e.questXp, 0, 500, 0);
       }
       return xp;
     }

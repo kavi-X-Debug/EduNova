@@ -3,7 +3,7 @@ import plugin from 'tailwindcss/plugin';
 
 // PLACEHOLDER TOKENS: docs/DESIGN_BRIEF.md is missing and the Figma MCP was rate-limited
 // during Phase 0. Agent A must reconcile these values with Figma. Names are the contract;
-// values may change. Hex is allowed ONLY in this file.
+// values may change. Hex is allowed ONLY in this file and in the theme variables of src/styles/index.css.
 // ---- Motion round 2 (fx-*). Keep this block self-contained; spread into the theme below. ----
 // Only transform/opacity/stroke-dashoffset. Loops are finite (they settle) and are gated by `motion-ok:` in markup.
 const fxKeyframes = {
@@ -51,7 +51,8 @@ const fxAnimation = {
   'fx-card-in': 'fx-card-in 480ms cubic-bezier(0, 0, 0.2, 1) backwards',
   'fx-line-grow': 'fx-line-grow 500ms cubic-bezier(0.2, 0, 0, 1) 150ms backwards',
 };
-const fxShadow = { 'fx-glow': '0 10px 28px rgba(67,56,202,0.16), 0 2px 6px rgba(15,23,42,0.08)' };
+// Neon glow for interactive cards (lift + violet halo); colours come from --neon-* in src/styles/index.css.
+const fxShadow = { 'fx-glow': '0 0 0 1px rgb(var(--neon-violet) / 0.45), 0 10px 28px rgb(var(--neon-violet) / 0.28), 0 0 18px rgb(var(--neon-violet) / 0.22)' };
 // ---- end Motion round 2 ----
 
 // ---- Game motion (gx-*). Gentle and finite: transform/opacity only, nothing faster than ~400ms, no flashing. Gate in markup with `motion-ok:`. ----
@@ -239,6 +240,41 @@ const gxScienceAnimation = {
 };
 // ---- end Science game motion ----
 
+// ---- Nova, the live mascot (nova-*): src/components/ui/NovaLive.tsx. Slow, transform/opacity only. Gate with `motion-ok:`. ----
+const novaKeyframes = {
+  'nova-breathe': { '0%,100%': { transform: 'scale(1, 1)' }, '50%': { transform: 'scale(1.012, 0.985)' } },
+  'nova-doze': { '0%,100%': { transform: 'translateY(0) scale(1, 1)' }, '50%': { transform: 'translateY(5px) scale(1.02, 0.975)' } },
+  'nova-blink': { '0%,94%,100%': { transform: 'scaleY(1)' }, '97%': { transform: 'scaleY(0.08)' } },
+  'nova-wave': { '0%,100%': { transform: 'rotate(0deg)' }, '20%,60%': { transform: 'rotate(18deg)' }, '40%,80%': { transform: 'rotate(-10deg)' } },
+  'nova-hop': { '0%,100%': { transform: 'translateY(0) scale(1, 1)' }, '15%': { transform: 'translateY(6px) scale(1.04, 0.95)' }, '45%': { transform: 'translateY(-20px) scale(0.98, 1.03)' }, '80%': { transform: 'translateY(0) scale(1.03, 0.97)' } },
+  'nova-nod': { '0%,100%': { transform: 'translateY(0) rotate(0deg)' }, '30%': { transform: 'translateY(3px) rotate(1.5deg)' }, '70%': { transform: 'translateY(0) rotate(-1.5deg)' } },
+  'nova-ring': { '0%': { opacity: '0', transform: 'scale(0.86)' }, '40%': { opacity: '1' }, '100%': { opacity: '0', transform: 'scale(1.1)' } },
+  'nova-glow': { '0%,100%': { opacity: '0.6', transform: 'scale(1)' }, '50%': { opacity: '1', transform: 'scale(1.15)' } },
+  'nova-dot': { '0%,60%,100%': { transform: 'translateY(0)' }, '30%': { transform: 'translateY(-9px)' } },
+  'nova-rise': { '0%': { opacity: '0', transform: 'translateY(10px)' }, '40%': { opacity: '1' }, '100%': { opacity: '0', transform: 'translateY(-12px)' } },
+};
+const novaAnimation = {
+  'nova-breathe': 'nova-breathe 4.5s ease-in-out infinite',
+  'nova-doze': 'nova-doze 6s ease-in-out infinite',
+  'nova-blink': 'nova-blink 5.5s ease-in-out 1.5s infinite',
+  'nova-wave': 'nova-wave 1.8s ease-in-out 250ms 2',
+  'nova-hop': 'nova-hop 800ms ease-in-out 2',
+  'nova-nod': 'nova-nod 2.6s ease-in-out infinite',
+  'nova-ring': 'nova-ring 2.6s ease-out infinite',
+  'nova-glow': 'nova-glow 2.4s ease-in-out infinite',
+  'nova-dot': 'nova-dot 1.8s ease-in-out infinite',
+  'nova-rise': 'nova-rise 4s ease-in-out infinite',
+};
+/** Taken from the pictures in public/mascot, so the drawn Nova is the same robot. The same in light and dark. */
+const novaColors = {
+  line: '#1A2560', top: '#B9C5F9', mid: '#A2B0F8', low: '#7E8DDB', face: '#D1E0FF', 'face-low': '#B9C9F1', eye: '#22306B', glint: '#6D9AE2',
+  tongue: '#F5A59F', gold: '#FBDD80', halo: '#FDEFB8', shine: '#FFFFFF', heart: '#F08C9B',
+};
+// ---- end Nova ----
+
+/** A theme color token backed by a CSS variable (see src/styles/index.css). */
+const v = (name: string) => `rgb(var(--c-${name}) / <alpha-value>)`;
+
 export default {
   content: ['./index.html', './src/**/*.{ts,tsx}'],
   // Hover styles only where a real hover exists (no sticky hover on touch).
@@ -248,14 +284,17 @@ export default {
     screens: { sm: '390px', md: '834px', lg: '1440px' },
     extend: {
       colors: {
-        brand: { 50: '#EEF2FF', 100: '#E0E7FF', 500: '#4F46E5', 600: '#4338CA', 700: '#3730A3' },
-        accent: { 500: '#F59E0B', 600: '#D97706' },
-        success: { 50: '#ECFDF5', 500: '#10B981', 700: '#047857' },
-        warning: { 50: '#FFFBEB', 500: '#F59E0B', 700: '#B45309' },
-        danger: { 50: '#FEF2F2', 500: '#EF4444', 700: '#B91C1C' },
-        surface: { DEFAULT: '#FFFFFF', muted: '#F8FAFC', sunken: '#F1F5F9' },
-        ink: { DEFAULT: '#0F172A', soft: '#475569', faint: '#94A3B8' },
-        line: { DEFAULT: '#E2E8F0', strong: '#CBD5E1' },
+        // Theme colors come from CSS variables (src/styles/index.css: light on :root, dark on [data-theme='dark']),
+        // so every existing class switches with the theme. Values are space-separated RGB so `/opacity` modifiers work.
+        brand: { 50: v('brand-50'), 100: v('brand-100'), 500: v('brand-500'), 600: v('brand-600'), 700: v('brand-700') },
+        accent: { 500: v('accent-500'), 600: v('accent-600') },
+        success: { 50: v('success-50'), 500: v('success-500'), 700: v('success-700') },
+        warning: { 50: v('warning-50'), 500: v('warning-500'), 700: v('warning-700') },
+        danger: { 50: v('danger-50'), 500: v('danger-500'), 700: v('danger-700') },
+        surface: { DEFAULT: v('surface'), muted: v('surface-muted'), sunken: v('surface-sunken') },
+        ink: { DEFAULT: v('ink'), soft: v('ink-soft'), faint: v('ink-faint') },
+        line: { DEFAULT: v('line'), strong: v('line-strong') },
+        nova: novaColors,
         // Badge art tiers (BadgeArt): sky = Everyday, leaf = Growing, sun = Bright, bloom = Shining, lock = not earned yet.
         // Used as text-/fill-/stroke- classes; gradient stops use stop-color: currentColor.
         badge: {
@@ -268,10 +307,13 @@ export default {
       },
       borderRadius: { sm: '6px', md: '10px', lg: '16px', xl: '24px' },
       boxShadow: {
-        card: '0 1px 2px rgba(15,23,42,0.06), 0 1px 3px rgba(15,23,42,0.08)',
-        raised: '0 4px 12px rgba(15,23,42,0.10)',
-        focus: '0 0 0 2px #FFFFFF, 0 0 0 4px #4338CA',
+        card: '0 1px 2px rgb(var(--c-shadow) / 0.06), 0 1px 3px rgb(var(--c-shadow) / 0.08)',
+        raised: '0 4px 12px rgb(var(--c-shadow) / 0.10)',
+        // A bar docked at the bottom of the screen: soft light from below its top edge.
+        'ui-dock': '0 -8px 28px rgb(var(--c-shadow) / 0.10)',
+        focus: '0 0 0 2px rgb(var(--c-surface)), 0 0 0 4px rgb(var(--c-brand-600))',
         ...fxShadow,
+        'nova-panel': '0 -2px 48px rgb(var(--c-shadow) / 0.24)',
       },
       // Motion tokens. Durations stay within 120-300ms; only transform and opacity are animated.
       transitionDuration: { fast: '120ms', base: '200ms', slow: '300ms' },
@@ -299,6 +341,7 @@ export default {
         ...gxIctKeyframes,
         ...gxEnglishKeyframes,
         ...gxScienceKeyframes,
+        ...novaKeyframes,
       },
       animation: {
         'fade-in': 'fade-in 200ms cubic-bezier(0, 0, 0.2, 1) backwards',
@@ -318,6 +361,7 @@ export default {
         ...gxIctAnimation,
         ...gxEnglishAnimation,
         ...gxScienceAnimation,
+        ...novaAnimation,
       },
       fontFamily: {
         sans: ['Inter', 'Noto Sans Sinhala', 'Noto Sans Tamil', 'system-ui', 'sans-serif'],

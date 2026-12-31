@@ -2,19 +2,19 @@ import type { AdminService } from '@/services/admin';
 import type { AuthService } from '@/services/auth';
 import type { StudentProfile, StudentService } from '@/services/student';
 import type { TeacherService } from '@/services/teacher';
-import type { ExamReport, LearningPathStep, Mastery, Quest, RevisionItem, User } from '@/types';
+import type { ExamReport, LearningPathStep, Mastery, Quest, RevisionItem } from '@/types';
 import { makeMastery } from '@/lib/mastery';
 import { INTERVALS } from './learning';
 import { listStats, recordGame } from './games';
 import { DAY } from './rng';
 import { clone, orEmpty, simulate } from './config';
-import { CONCEPTS, MVP_GRADE, SUBJECTS } from './concepts';
+import { CONCEPTS, G6_BY_ID, MVP_GRADE, SUBJECTS } from './concepts';
 import { CURRICULUM, QUESTIONS, isCorrect } from './content';
 import { TUTOR_FALLBACK, TUTOR_TOPICS } from './tutorContent';
 import { buildExamReports, buildMastery, buildPath, buildQuests, buildRevisionQueue, conceptsForGrade } from './learning';
+import { currentActor, setActor } from './session';
+import { InvalidInputError, MAX_QUESTION, isRecord, num, requireInt, requireOneOf } from './validate';
 import { ALL_USERS, CLASS_DEFS, TEACHERS, buildAuditEvents, buildClassSummary, buildStudentRows, demoUserFor, findUser } from './people';
-
-const AUTH_KEY = 'edunova.mock.user';
 
 // ---------- in-memory state (resets on reload; swap for a real backend later) ----------
 const masteryStore = new Map<string, Mastery[]>();
@@ -45,32 +45,24 @@ function memo<T>(store: Map<string, T>, userId: string, make: () => T): T {
   return v;
 }
 
-function readStoredUser(): User | null {
-  try {
-    const raw = window.localStorage.getItem(AUTH_KEY);
-    return raw ? (JSON.parse(raw) as User) : null;
-  } catch {
-    return null;
-  }
-}
-function writeStoredUser(u: User | null): void {
-  try {
-    if (u) window.localStorage.setItem(AUTH_KEY, JSON.stringify(u));
-    else window.localStorage.removeItem(AUTH_KEY);
-  } catch {
-    /* storage unavailable */
-  }
+/** A profile only counts if every field is valid, whether it comes from a form or from browser storage. */
+function toProfile(v: unknown): StudentProfile | null {
+  if (!isRecord(v) || !Array.isArray(v.subjects)) return null;
+  const { locale } = v;
+  if (locale !== 'en' && locale !== 'si' && locale !== 'ta') return null;
+  const chosen = v.subjects;
+  return { grade: num(v.grade, 1, 13, MVP_GRADE), subjects: SUBJECTS.filter((s) => chosen.includes(s)), locale };
 }
 
 export const mockAuthService: AuthService = {
   signIn: (email, role) =>
     simulate(() => {
       const user = demoUserFor(email, role);
-      writeStoredUser(user);
+      setActor(user);
       return clone(user);
     }),
-  signOut: () => simulate(() => writeStoredUser(null)),
-  currentUser: () => simulate(() => readStoredUser()),
+  signOut: () => simulate(() => setActor(null)),
+  currentUser: () => simulate(() => clone(currentActor())),
 };
 
 export const mockStudentService: StudentService = {
@@ -94,7 +86,11 @@ export const mockStudentService: StudentService = {
 
   submitQuiz: (attempt) =>
     simulate(() => {
-      const answers = attempt.answers.map((a) => ({ ...a, correct: isCorrect(a.questionId, a.response) }));
+      // Marks are worked out here, never taken from the caller. One answer per known question.
+      const seen = new Set<string>();
+      const answers = attempt.answers
+        .filter((a) => QUESTIONS.some((q) => q.id === a.questionId) && !seen.has(a.questionId) && seen.add(a.questionId))
+        .map((a) => ({ questionId: a.questionId, response: a.response.slice(0, 200), correct: isCorrect(a.questionId, a.response.slice(0, 200)) }));
       // Nudge mastery for each answered concept (EMA), so dashboards reflect the attempt.
       const mastery = masteryOf(attempt.userId);
       const now = new Date().toISOString();
@@ -115,6 +111,7 @@ export const mockStudentService: StudentService = {
 
   askTutor: (_userId, text, locale) =>
     simulate(() => {
+      if (!text.trim() || text.length > MAX_QUESTION) throw new InvalidInputError('Question is empty or too long');
       // Answer and source titles come back in the requested language (en fallback).
       const lang = locale in TUTOR_FALLBACK ? locale : 'en';
       const topic = TUTOR_TOPICS.find((t) => t.match.test(text));
@@ -123,6 +120,9 @@ export const mockStudentService: StudentService = {
       const sources = answer.sources.length ? answer.sources : TUTOR_FALLBACK[lang].sources;
       return { id: `tm-${Date.now()}`, from: 'tutor' as const, text: answer.text, sources: clone(sources), locale: lang };
     }),
+
+  // Lessons live on the tutor server (docs/TUTOR.md). Without it there is no spoken lesson; the page offers the chat.
+  getSpokenLesson: () => simulate(() => null),
 
   listExamReports: (userId) =>
     simulate(() => clone(orEmpty(memo(examStore, userId, () => buildExamReports(userId, masteryOf(userId)))))),
@@ -149,6 +149,7 @@ export const mockStudentService: StudentService = {
 
   recordReview: (userId, revisionItemId, quality) =>
     simulate(() => {
+      requireInt(quality, 0, 5, 'Recall quality');
       const queue = memo(revisionStore, userId, () => buildRevisionQueue(userId, masteryOf(userId)));
       const item = queue.find((r) => r.id === revisionItemId);
       if (!item) throw new Error(`Revision item not found: ${revisionItemId}`);
@@ -167,8 +168,13 @@ export const mockStudentService: StudentService = {
       if (!step) throw new Error(`Path step not found: ${stepId}`);
       if (step.status === 'locked') throw new Error(`Path step is locked: ${stepId}`);
       step.status = 'done';
-      const open = steps.filter((s) => s.status !== 'done');
-      open.forEach((s, i) => (s.status = i === 0 ? 'in_progress' : i === 1 ? 'next' : 'locked'));
+      // Same rule as buildPath: each subject has its own trail, and in it the first unfinished step is 'next' and
+      // the rest are locked. Finishing a step only moves its own subject forward; other subjects keep their place.
+      const subjectOf = (s: LearningPathStep) => G6_BY_ID.get(s.conceptId)?.subject;
+      const subject = subjectOf(step);
+      steps
+        .filter((s) => s.status !== 'done' && subjectOf(s) === subject)
+        .forEach((s, i) => (s.status = i === 0 ? 'next' : 'locked'));
       return clone(step);
     }),
 
@@ -182,7 +188,7 @@ export const mockStudentService: StudentService = {
       if (mem) return clone(mem);
       try {
         const raw = window.localStorage.getItem(PROFILE_KEY + userId);
-        return raw ? (JSON.parse(raw) as StudentProfile) : null;
+        return raw ? toProfile(JSON.parse(raw)) : null;
       } catch {
         return null;
       }
@@ -190,13 +196,15 @@ export const mockStudentService: StudentService = {
 
   saveProfile: (userId, profile) =>
     simulate(() => {
-      profileStore.set(userId, clone(profile));
+      const valid = toProfile(profile);
+      if (!valid) throw new InvalidInputError('Profile is not valid');
+      profileStore.set(userId, valid);
       try {
-        window.localStorage.setItem(PROFILE_KEY + userId, JSON.stringify(profile));
+        window.localStorage.setItem(PROFILE_KEY + userId, JSON.stringify(valid));
       } catch {
         /* storage unavailable */
       }
-      return clone(profile);
+      return clone(valid);
     }),
 };
 
@@ -204,7 +212,7 @@ export const mockTeacherService: TeacherService = {
   listClasses: (teacherId) =>
     simulate(() => {
       const teacher = TEACHERS.find((t) => t.id === teacherId);
-      const ids = teacher?.classIds ?? CLASS_DEFS.map((c) => c.id); // unknown teacher: demo access to all
+      const ids = teacher?.classIds ?? []; // unknown teacher: no classes
       return clone(orEmpty(CLASS_DEFS.filter((c) => ids.includes(c.id)).map((c) => buildClassSummary(c, masteryOf))));
     }),
   getStudent: (studentId) =>
@@ -228,11 +236,12 @@ export const mockAdminService: AdminService = {
   listCurriculum: () => simulate(() => clone(orEmpty(curriculum))),
   updateCurriculumStatus: (id, status) =>
     simulate(() => {
+      requireOneOf(status, ['draft', 'in_review', 'published'], 'status');
       const doc = curriculum.find((d) => d.id === id);
       if (!doc) throw new Error(`Curriculum doc not found: ${id}`);
       doc.status = status;
       doc.updatedAt = new Date().toISOString();
-      audit.unshift({ id: `aud-${Date.now()}`, actorId: 'adm-001', action: `curriculum.${status}`, target: id, at: doc.updatedAt });
+      audit.unshift({ id: `aud-${Date.now()}`, actorId: currentActor()?.id ?? 'unknown', action: `curriculum.${status}`, target: id, at: doc.updatedAt });
       return clone(doc);
     }),
   listAuditEvents: () => simulate(() => clone(orEmpty(audit))),

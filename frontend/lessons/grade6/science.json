@@ -1,0 +1,2155 @@
+[
+  {
+    "conceptId": "s6-living-characteristics",
+    "goal": {
+      "en": "Tell living things from non-living things by using the characteristics of life.",
+      "si": "ජීවයේ ලක්ෂණ භාවිත කර ජීවීන් හා අජීවී දේ වෙන් කර හඳුනා ගැනීම.",
+      "ta": "உயிரின் இயல்புகளைப் பயன்படுத்தி உயிருள்ளவற்றையும் உயிரற்றவற்றையும் வேறுபடுத்தி அறிதல்."
+    },
+    "parts": [
+      {
+        "say": {
+          "en": "Think of a home garden. There is a hen, a mango tree, some ants, a stone and a bicycle. Some of these are alive and some are not. Things that are alive are called living things, or organisms. How can we tell which is which?",
+          "si": "ගෙවත්තක් ගැන සිතන්න. එහි කිකිළියක්, අඹ ගසක්, කුහුඹුවන්, ගලක් සහ බයිසිකලයක් ඇත. මේවායින් සමහරකට පණ ඇත, සමහරකට පණ නැත. පණ ඇති දේ ජීවීන් ලෙස හඳුන්වයි. ඉතින් ජීවීන් හඳුනා ගන්නේ කොහොමද?",
+          "ta": "ஒரு வீட்டுத் தோட்டத்தை நினைத்துப் பாருங்கள். அங்கே ஒரு கோழி, ஒரு மாமரம், எறும்புகள், ஒரு கல், ஒரு சைக்கிள் ஆகியவை உள்ளன. இவற்றில் சில உயிருள்ளவை, சில உயிரற்றவை. உயிருள்ளவற்றை உயிரங்கிகள் என்கிறோம். அவற்றை எப்படி அடையாளம் காண்பது?"
+        },
+        "show": "Organisms · ජීවීන් · உயிரங்கிகள்"
+      },
+      {
+        "say": {
+          "en": "Living things share some characteristics. They get food, and this is called nutrition. They release energy from food, and this is called respiration. They grow. They move. They respond to changes around them. And they can produce young of their own kind. That is reproduction.",
+          "si": "ජීවීන්ට පොදු ලක්ෂණ කිහිපයක් ඇත. ජීවියෙක් ආහාර ලබා ගනියි. එය පෝෂණයයි. ආහාරවලින් ශක්තිය නිදහස් කරයි. එය ශ්වසනයයි. ජීවියෙක් වර්ධනය වෙයි. චලනය වෙයි. අවට සිදු වන වෙනස්කම්වලට ප්‍රතිචාර දක්වයි. තම වර්ගයේ ම අලුත් ජීවීන් බිහි කරයි. එය ප්‍රජනනයයි.",
+          "ta": "உயிரங்கிகளுக்குப் பொதுவான சில இயல்புகள் உள்ளன. அவை உணவைப் பெறும். இது போசணை. உணவிலிருந்து சக்தியை வெளிவிடும். இது சுவாசம். அவை வளரும். அசையும். சுற்றியுள்ள மாற்றங்களுக்குத் துலங்கல் காட்டும். தமது இனத்தைச் சேர்ந்த புதிய உயிரங்கிகளை உருவாக்கும். இது இனப்பெருக்கம்."
+        }
+      },
+      {
+        "say": {
+          "en": "Respiration goes on inside every living thing, day and night. It is not the same as breathing. Breathing is moving air in and out of the body. Plants have no lungs and do not breathe like us, but they respire all the time.",
+          "si": "ශ්වසනය සෑම ජීවියෙකු තුළම දිවා රෑ දෙකෙහිම සිදු වේ. එය හුස්ම ගැනීමට සමාන නැත. හුස්ම ගැනීම යනු වාතය ශරීරය තුළට ගැනීම හා පිට කිරීමයි. ශාකවලට පෙනහලු නැත. ශාක අප මෙන් හුස්ම ගන්නේ නැත. එහෙත් ශාක තුළ ශ්වසනය නිතරම සිදු වේ.",
+          "ta": "சுவாசம் ஒவ்வோர் உயிரங்கியின் உள்ளேயும் பகலும் இரவும் நடைபெறும். சுவாசமும் மூச்சு விடுவதும் ஒன்றல்ல. மூச்சு விடுவது என்பது காற்றை உள்ளே எடுத்து வெளியே விடுவதாகும். தாவரங்களுக்கு நுரையீரல் இல்லை. அவை எம்மைப் போல் மூச்சு விடுவதில்லை. ஆனால் தாவரங்களிலும் சுவாசம் எப்போதும் நடைபெறும்."
+        }
+      },
+      {
+        "say": {
+          "en": "Do plants move? Yes, but most plants stay rooted in one place and move slowly. A shoot bends towards the light. The nidikumba plant is quicker. Touch it gently and its small leaves fold up. The plant has responded to your touch.",
+          "si": "ශාක චලනය වෙනවාද? ඔව්. එහෙත් බොහෝ ශාක එකම තැනක මුල් ඇද සෙමින් චලනය වේ. ශාකයක අග්‍රය ආලෝකය දෙසට නැමේ. නිදිකුම්බා ශාකය ඊට වඩා වේගවත් ය. එය සෙමින් ස්පර්ශ කළ විට කුඩා පත්‍ර හැකිළේ. ඒ ඔබේ ස්පර්ශයට ශාකය දැක් වූ ප්‍රතිචාරයයි.",
+          "ta": "தாவரங்கள் அசையுமா? ஆம். ஆனால் பெரும்பாலான தாவரங்கள் ஓரிடத்தில் வேரூன்றி, மெதுவாக அசையும். ஒரு தண்டின் நுனி ஒளியை நோக்கி வளையும். தொட்டாற்சிணுங்கி இன்னும் வேகமானது. அதை மெதுவாகத் தொட்டால் அதன் சிறிய இலைகள் மடங்கும். இது உங்கள் தொடுகைக்கு அந்தத் தாவரம் காட்டிய துலங்கல்."
+        }
+      },
+      {
+        "say": {
+          "en": "A bus moves, and it uses fuel. Is it alive? No. A bus does not grow, and it cannot produce baby buses. So one sign is not enough. When you are not sure, check all the characteristics of life together.",
+          "si": "බස් රථයක් ගමන් කරයි. එය ඉන්ධන ද භාවිත කරයි. එයට පණ තිබේද? නැත. බස් රථය වර්ධනය වන්නේ නැත. එයට පැටවුන් බිහි කළ නොහැකි ය. ඒ නිසා එක් ලක්ෂණයක් පමණක් බැලීම මදි. සැකයක් ඇති විට ජීවයේ ලක්ෂණ සියල්ල එකට බලන්න.",
+          "ta": "ஒரு பேருந்து ஓடும். அது எரிபொருளையும் பயன்படுத்தும். அதற்கு உயிர் உண்டா? இல்லை. பேருந்து வளராது. அதனால் குட்டிப் பேருந்துகளை உருவாக்க முடியாது. ஆகவே ஓர் இயல்பை மட்டும் பார்த்தால் போதாது. சந்தேகம் வந்தால் உயிரின் எல்லா இயல்புகளையும் சேர்த்துப் பாருங்கள்."
+        }
+      }
+    ],
+    "example": {
+      "en": "Tharushi wants to show that plants grow. Step one: she plants a green gram seed in a pot and waters it a little each day. Step two: she measures the height with a ruler and writes it in a table. On day three it is two centimetres. On day five it is five centimetres. On day seven it is nine centimetres. Step three: she draws a bar for each day. The bars get taller. So her data show growth, which is a characteristic of life.",
+      "si": "ශාක වර්ධනය වන බව පෙන්වීමට තරුෂිට අවශ්‍ය ය. පළමු පියවර: ඇය බඳුනක මුං ඇටයක් සිටුවා දිනපතා වතුර ටිකක් දමයි. දෙවන පියවර: කෝදුවකින් උස මැන වගුවක ලියයි. තුන්වන දිනයේ උස සෙන්ටිමීටර දෙකකි. පස්වන දිනයේ සෙන්ටිමීටර පහකි. හත්වන දිනයේ සෙන්ටිමීටර නවයකි. තුන්වන පියවර: ඇය එක් එක් දිනයට තීරුවක් බැගින් අඳියි. තීරු ක්‍රමයෙන් උස් වේ. ඒ නිසා ඇගේ දත්ත ජීවයේ ලක්ෂණයක් වන වර්ධනය පෙන්වයි.",
+      "ta": "தாவரங்கள் வளர்கின்றன என்பதைக் காட்ட தருஷி விரும்புகிறாள். முதலாம் படி: அவள் ஒரு சாடியில் பயறு விதை ஒன்றை நட்டு, தினமும் சிறிது நீர் ஊற்றுகிறாள். இரண்டாம் படி: அளவுகோலால் உயரத்தை அளந்து அட்டவணையில் எழுதுகிறாள். மூன்றாம் நாள் இரண்டு சென்ரிமீற்றர். ஐந்தாம் நாள் ஐந்து சென்ரிமீற்றர். ஏழாம் நாள் ஒன்பது சென்ரிமீற்றர். மூன்றாம் படி: ஒவ்வொரு நாளுக்கும் ஒரு சட்டம் வரைகிறாள். சட்டங்கள் உயர்ந்து செல்கின்றன. ஆகவே அவளது தரவுகள் உயிரின் இயல்பான வளர்ச்சியைக் காட்டுகின்றன."
+    },
+    "checks": [
+      {
+        "question": {
+          "en": "A kite is flying over the beach. It moves in the wind. Is the kite a living thing? Say why.",
+          "si": "මුහුදු වෙරළට ඉහළින් සරුංගලයක් පියාසර කරයි. එය සුළඟට චලනය වේ. සරුංගලය ජීවියෙක්ද? හේතුව කියන්න.",
+          "ta": "கடற்கரைக்கு மேலே ஒரு பட்டம் பறக்கிறது. அது காற்றில் அசைகிறது. பட்டம் ஓர் உயிரங்கியா? காரணம் கூறுங்கள்."
+        },
+        "answer": {
+          "en": "No. The wind moves it. It does not grow, feed, respire or reproduce, so it is non-living.",
+          "si": "නැත. එය චලනය කරන්නේ සුළඟයි. එය වර්ධනය වන්නේ, ආහාර ගන්නේ, ශ්වසනය කරන්නේ හෝ ප්‍රජනනය කරන්නේ නැත. ඒ නිසා එය අජීවී ය.",
+          "ta": "இல்லை. காற்றே அதை அசைக்கிறது. அது வளர்வதில்லை, உணவு பெறுவதில்லை, சுவாசிப்பதில்லை, இனப்பெருக்கம் செய்வதில்லை. ஆகவே அது உயிரற்றது."
+        },
+        "hint": {
+          "en": "What makes it move? Does it show the other characteristics too?",
+          "si": "එය චලනය කරන්නේ කුමක්ද? අනෙක් ලක්ෂණ ද එහි තිබේද?",
+          "ta": "அதை அசைப்பது எது? மற்ற இயல்புகளும் அதில் உள்ளனவா?"
+        }
+      },
+      {
+        "question": {
+          "en": "What do we call the process that releases energy from food inside a living thing?",
+          "si": "ජීවියෙකු තුළ ආහාරවලින් ශක්තිය නිදහස් කරන ක්‍රියාවලිය හඳුන්වන්නේ කුමන නමකින්ද?",
+          "ta": "ஓர் உயிரங்கியின் உள்ளே உணவிலிருந்து சக்தியை வெளிவிடும் செயற்பாட்டை எவ்வாறு அழைப்போம்?"
+        },
+        "answer": {
+          "en": "Respiration.",
+          "si": "ශ්වසනය.",
+          "ta": "சுவாசம்."
+        },
+        "hint": {
+          "en": "It happens day and night in plants and animals. It is not the same as breathing.",
+          "si": "එය ශාක තුළත් සතුන් තුළත් දිවා රෑ සිදු වේ. එය හුස්ම ගැනීමට සමාන නැත.",
+          "ta": "இது தாவரங்களிலும் விலங்குகளிலும் பகலும் இரவும் நடைபெறும். இது மூச்சு விடுவதிலிருந்து வேறுபட்டது."
+        }
+      },
+      {
+        "question": {
+          "en": "You touch a nidikumba plant and its leaves fold. Which characteristic of life do you see?",
+          "si": "ඔබ නිදිකුම්බා ශාකයක් ස්පර්ශ කරන විට එහි පත්‍ර හැකිළේ. මෙහි දී ඔබ දකින්නේ ජීවයේ කුමන ලක්ෂණයද?",
+          "ta": "நீங்கள் தொட்டாற்சிணுங்கியைத் தொடுகிறீர்கள். அதன் இலைகள் மடங்குகின்றன. இங்கே உயிரின் எந்த இயல்பைக் காண்கிறீர்கள்?"
+        },
+        "answer": {
+          "en": "Response. The plant reacts to a change around it. You can see movement as well.",
+          "si": "ප්‍රතිචාර දැක්වීම. අවට සිදු වූ වෙනසකට ශාකය ප්‍රතිචාර දක්වයි. චලනය ද ඔබට දැකිය හැකි ය.",
+          "ta": "துலங்கல். சூழலில் ஏற்பட்ட மாற்றத்துக்குத் தாவரம் துலங்கல் காட்டுகிறது. அசைவையும் இங்கே காணலாம்."
+        },
+        "hint": {
+          "en": "Your touch was a change. What did the plant do because of it?",
+          "si": "ඔබේ ස්පර්ශය වෙනසකි. ඒ නිසා ශාකය කළේ කුමක්ද?",
+          "ta": "உங்கள் தொடுகை ஒரு மாற்றம். அதனால் தாவரம் என்ன செய்தது?"
+        }
+      }
+    ],
+    "mistake": {
+      "en": "Many children say plants are not alive because they do not walk. That is an easy mistake to make. Plants grow, respire, make food, respond and reproduce. They are living things. Walking is not needed for life.",
+      "si": "ඇවිදින්නේ නැති නිසා ශාකවලට පණ නැතැයි බොහෝ ළමයි සිතති. එසේ සිතීම පහසු ය. එහෙත් ශාක වර්ධනය වේ, ශ්වසනය කරයි, ආහාර නිපදවයි, ප්‍රතිචාර දක්වයි, ප්‍රජනනය කරයි. ඒ නිසා ශාක ජීවීන් ය. පණ තිබීමට ඇවිදීම අවශ්‍ය නැත.",
+      "ta": "நடக்காததால் தாவரங்களுக்கு உயிர் இல்லை என்று பல பிள்ளைகள் நினைப்பதுண்டு. இது இலகுவாக ஏற்படும் தவறு. தாவரங்கள் வளர்கின்றன, சுவாசிக்கின்றன, உணவு தயாரிக்கின்றன, துலங்கல் காட்டுகின்றன, இனப்பெருக்கம் செய்கின்றன. ஆகவே அவை உயிரங்கிகள். உயிர் இருக்க நடக்க வேண்டியதில்லை."
+    },
+    "keywords": {
+      "en": [
+        "living",
+        "non-living",
+        "nonliving",
+        "alive",
+        "living things",
+        "organism",
+        "organisms",
+        "characteristics of life",
+        "respiration",
+        "breathing",
+        "growth",
+        "reproduction",
+        "response",
+        "nutrition",
+        "movement"
+      ],
+      "si": [
+        "ජීවීන්",
+        "ජීවී",
+        "අජීවී",
+        "පණ තියෙන",
+        "පණ ඇති",
+        "ජීවයේ ලක්ෂණ",
+        "ශ්වසනය",
+        "හුස්ම ගැනීම",
+        "වර්ධනය",
+        "ප්‍රජනනය",
+        "පෝෂණය",
+        "චලනය",
+        "ප්‍රතිචාර",
+        "jeewin",
+        "ajeewi"
+      ],
+      "ta": [
+        "உயிருள்ளவை",
+        "உயிரற்றவை",
+        "உயிரினம்",
+        "உயிரங்கி",
+        "உயிரங்கிகள்",
+        "உயிரின் இயல்புகள்",
+        "சுவாசம்",
+        "மூச்சு",
+        "வளர்ச்சி",
+        "இனப்பெருக்கம்",
+        "போசணை",
+        "அசைவு",
+        "துலங்கல்",
+        "uyir"
+      ]
+    }
+  },
+  {
+    "conceptId": "s6-classifying-organisms",
+    "goal": {
+      "en": "Sort living things into plants, animals and microorganisms, and use a simple key to identify them.",
+      "si": "ජීවීන් ශාක, සතුන් හා ක්ෂුද්‍ර ජීවීන් ලෙස වර්ග කිරීම සහ සරල දෙබෙදුම් සුචියකින් ඔවුන් හඳුනා ගැනීම.",
+      "ta": "உயிரங்கிகளைத் தாவரங்கள், விலங்குகள், நுண்ணங்கிகள் என வகைப்படுத்தி, எளிய இணைக்கவர்ச்சுட்டியால் அடையாளம் காணுதல்."
+    },
+    "parts": [
+      {
+        "say": {
+          "en": "In a kitchen we keep plates in one place and spoons in another. Sorting makes things easy to find. Scientists sort living things too. In this lesson we use three big groups: plants, animals and microorganisms.",
+          "si": "කුස්සියේ පිඟන් එක තැනකත් හැඳි තවත් තැනකත් තබමු. එසේ වර්ග කළ විට දේවල් සොයා ගැනීම පහසු ය. විද්‍යාඥයෝ ජීවීන් ද වර්ග කරති. මේ පාඩමේ දී අපි ප්‍රධාන කාණ්ඩ තුනක් යොදා ගනිමු. ඒ ශාක, සතුන් හා ක්ෂුද්‍ර ජීවීන් ය.",
+          "ta": "சமையலறையில் தட்டுகளை ஓரிடத்திலும் கரண்டிகளை வேறோர் இடத்திலும் வைக்கிறோம். இப்படி வகைப்படுத்தினால் தேடி எடுப்பது இலகு. விஞ்ஞானிகள் உயிரங்கிகளையும் வகைப்படுத்துகிறார்கள். இந்தப் பாடத்தில் மூன்று பெரிய கூட்டங்களைப் பயன்படுத்துவோம். அவை தாவரங்கள், விலங்குகள், நுண்ணங்கிகள்."
+        }
+      },
+      {
+        "say": {
+          "en": "Microorganisms are living things that are too small to see clearly with our eyes alone. We use a microscope. They live in water, in soil, in the air and on our skin. Some are helpful, like those that turn milk into curd. Some cause diseases, so we wash our hands with soap.",
+          "si": "ක්ෂුද්‍ර ජීවීන් යනු පියවි ඇසින් පැහැදිලිව දැකිය නොහැකි තරම් කුඩා ජීවීන් ය. ඔවුන් බැලීමට අපි අන්වීක්ෂයක් භාවිත කරමු. ඔවුහු ජලයේ, පසේ, වාතයේ සහ අපේ සමේ වෙසෙති. සමහරු ප්‍රයෝජනවත් ය. කිරි මුදවා මුදවපු කිරි බවට පත් කරන්නේ ඔවුන් ය. තවත් සමහරු ලෙඩ ඇති කරති. ඒ නිසා අපි සබන් යොදා අත් සෝදමු.",
+          "ta": "நுண்ணங்கிகள் என்பவை வெறுங்கண்ணால் தெளிவாகப் பார்க்க முடியாத அளவுக்குச் சிறிய உயிரங்கிகள். அவற்றைப் பார்க்க நுணுக்குக்காட்டியைப் பயன்படுத்துகிறோம். அவை நீரிலும் மண்ணிலும் காற்றிலும் எமது தோலிலும் வாழும். சில பயனுள்ளவை. பாலைத் தயிராக மாற்றுபவை அவையே. சில நோய்களை ஏற்படுத்தும். ஆகவே சவர்க்காரத்தால் கைகளைக் கழுவுகிறோம்."
+        }
+      },
+      {
+        "say": {
+          "en": "Plants and animals get food in different ways. Green plants make their own food. They use sunlight, water and a gas called carbon dioxide. This is photosynthesis. Animals cannot do that. They must eat plants or other animals.",
+          "si": "ශාක හා සතුන් ආහාර ලබා ගන්නේ වෙනස් ආකාරවලටයි. හරිත ශාක තමන්ගේ ආහාර තමන්ම නිපදවයි. ඒ සඳහා හිරු එළිය, ජලය හා කාබන් ඩයොක්සයිඩ් නම් වායුව යොදා ගනියි. මෙය ප්‍රභාසංශ්ලේෂණයයි. සතුන්ට එසේ කළ නොහැකි ය. ඔවුන් ශාක හෝ වෙනත් සතුන් ආහාරයට ගත යුතු ය.",
+          "ta": "தாவரங்களும் விலங்குகளும் வெவ்வேறு முறைகளில் உணவைப் பெறுகின்றன. பச்சைத் தாவரங்கள் தமது உணவைத் தாமே தயாரிக்கும். அதற்குச் சூரிய ஒளி, நீர், காபனீரொட்சைட்டு எனும் வாயு ஆகியவற்றைப் பயன்படுத்தும். இது ஒளித்தொகுப்பு. விலங்குகளால் அப்படிச் செய்ய முடியாது. அவை தாவரங்களையோ வேறு விலங்குகளையோ உண்ண வேண்டும்."
+        }
+      },
+      {
+        "say": {
+          "en": "There are two more differences. Most animals can go from place to place. This is called locomotion. Most plants stay where they are rooted. Also, most plants keep growing at their tips all through life. Many animals, like us, stop growing taller when they are adults.",
+          "si": "තවත් වෙනස්කම් දෙකක් ඇත. බොහෝ සතුන්ට තැනින් තැනට යා හැකි ය. එය සංචරණයයි. බොහෝ ශාක මුල් ඇද එකම තැනක පවතියි. එසේම බොහෝ ශාක ජීවිත කාලය පුරාම අග්‍රවලින් වැඩෙයි. එහෙත් අප වැනි බොහෝ සතුන් වැඩිහිටි වූ පසු තවත් උස යන්නේ නැත.",
+          "ta": "இன்னும் இரண்டு வேறுபாடுகள் உள்ளன. பெரும்பாலான விலங்குகளால் இடம் விட்டு இடம் செல்ல முடியும். இது இடப்பெயர்ச்சி. பெரும்பாலான தாவரங்கள் வேரூன்றிய இடத்திலேயே இருக்கும். மேலும், பெரும்பாலான தாவரங்கள் வாழ்நாள் முழுவதும் நுனிகளில் வளர்ந்து கொண்டே இருக்கும். எம்மைப் போன்ற பல விலங்குகள் வளர்ந்து பெரியவை ஆனதும் மேலும் உயராது."
+        }
+      },
+      {
+        "say": {
+          "en": "A dichotomous key helps us name a living thing. At each step it asks one question with two answers. Does it have feathers, yes or no? Follow your answer to the next question. Soon only one living thing is left. Choose features that are easy to see.",
+          "si": "දෙබෙදුම් සුචියක් ජීවියෙකු හඳුනා ගැනීමට උදව් වේ. සෑම පියවරකදීම පිළිතුරු දෙකක් ඇති එක් ප්‍රශ්නයක් අසයි. පිහාටු තිබේද, නැද්ද? ඔබේ පිළිතුර අනුව ඊළඟ ප්‍රශ්නයට යන්න. අවසානයේ එක් ජීවියෙකු පමණක් ඉතිරි වේ. පහසුවෙන් පෙනෙන ලක්ෂණ තෝරා ගන්න.",
+          "ta": "இணைக்கவர்ச்சுட்டி ஓர் உயிரங்கியை அடையாளம் காண உதவும். ஒவ்வொரு படியிலும் இரண்டு விடைகள் உள்ள ஒரு கேள்வியைக் கேட்கும். இறகுகள் உண்டா, இல்லையா? உங்கள் விடைக்கு ஏற்ப அடுத்த கேள்விக்குச் செல்லுங்கள். இறுதியில் ஒரே ஓர் உயிரங்கி மட்டும் மிஞ்சும். இலகுவாகத் தெரியும் இயல்புகளைத் தெரிவு செய்யுங்கள்."
+        }
+      },
+      {
+        "say": {
+          "en": "There are very many kinds of living things in Sri Lanka, from tiny frogs in wet forests to elephants in dry forests. This is called diversity. When you study them, look gently. Do not pick, catch or hurt them. Put a leaf or a stone back where it was.",
+          "si": "ශ්‍රී ලංකාවේ තෙත් වනාන්තරවල කුඩා ගෙම්බන්ගේ සිට වියළි වනාන්තරවල අලින් දක්වා ජීවී වර්ග ඉතා විශාල ගණනක් ඇත. මෙය විවිධත්වයයි. ඔවුන් අධ්‍යයනය කරන විට හිංසා නොකර බලන්න. කඩන්න, අල්ලන්න හෝ රිදවන්න එපා. කොළයක් හෝ ගලක් ගත්තොත් නැවත තිබූ තැනම තබන්න.",
+          "ta": "இலங்கையில் ஈரக்காடுகளில் வாழும் சிறிய தவளைகள் முதல் உலர்காடுகளில் வாழும் யானைகள் வரை மிகப் பல வகை உயிரங்கிகள் உள்ளன. இது பல்வகைமை. அவற்றை ஆராயும்போது மெதுவாகப் பாருங்கள். பறிக்கவோ, பிடிக்கவோ, துன்புறுத்தவோ வேண்டாம். இலையையோ கல்லையோ எடுத்தால் இருந்த இடத்திலேயே மீண்டும் வையுங்கள்."
+        }
+      }
+    ],
+    "example": {
+      "en": "Rizwan has pictures of a peacock, a butterfly, a hare and a tilapia fish. He makes a key. Step one: does it have feathers? Yes: it is the peacock. No: go on. Step two: does it have wings? Yes: it is the butterfly. No: go on. Step three: does it have fur? Yes: it is the hare. No: it is the tilapia. With three questions he has named all four animals.",
+      "si": "රිස්වාන් ළඟ මොනරෙකුගේ, සමනලයෙකුගේ, හාවෙකුගේ හා තිලාපියා මාළුවෙකුගේ පින්තූර ඇත. ඔහු සුචියක් සාදයි. පළමු පියවර: පිහාටු තිබේද? ඔව් නම් ඒ මොනරා ය. නැත්නම් ඉදිරියට යන්න. දෙවන පියවර: තටු තිබේද? ඔව් නම් ඒ සමනලයා ය. නැත්නම් ඉදිරියට යන්න. තුන්වන පියවර: ලොම් තිබේද? ඔව් නම් ඒ හාවා ය. නැත්නම් ඒ තිලාපියා ය. ප්‍රශ්න තුනකින් ඔහු සතුන් හතර දෙනාම හඳුනා ගත්තේ ය.",
+      "ta": "ரிஸ்வானிடம் ஒரு மயில், ஒரு வண்ணத்துப்பூச்சி, ஒரு முயல், ஒரு திலாப்பியா மீன் ஆகியவற்றின் படங்கள் உள்ளன. அவன் ஒரு சுட்டி தயாரிக்கிறான். முதலாம் படி: இறகுகள் உண்டா? ஆம் எனில் அது மயில். இல்லை எனில் தொடருங்கள். இரண்டாம் படி: சிறகுகள் உண்டா? ஆம் எனில் அது வண்ணத்துப்பூச்சி. இல்லை எனில் தொடருங்கள். மூன்றாம் படி: உரோமம் உண்டா? ஆம் எனில் அது முயல். இல்லை எனில் அது திலாப்பியா. மூன்று கேள்விகளால் நான்கு விலங்குகளையும் அவன் அடையாளம் கண்டான்."
+    },
+    "checks": [
+      {
+        "question": {
+          "en": "Why do we need a microscope to see most microorganisms?",
+          "si": "බොහෝ ක්ෂුද්‍ර ජීවීන් බැලීමට අපට අන්වීක්ෂයක් අවශ්‍ය වන්නේ ඇයි?",
+          "ta": "பெரும்பாலான நுண்ணங்கிகளைப் பார்க்க எமக்கு நுணுக்குக்காட்டி ஏன் தேவை?"
+        },
+        "answer": {
+          "en": "They are too small to be seen with our eyes alone.",
+          "si": "පියවි ඇසින් දැකිය නොහැකි තරම් ඔවුන් කුඩා නිසා.",
+          "ta": "வெறுங்கண்ணால் பார்க்க முடியாத அளவுக்கு அவை மிகச் சிறியவை என்பதால்."
+        },
+        "hint": {
+          "en": "Think about their size.",
+          "si": "ඔවුන්ගේ ප්‍රමාණය ගැන සිතන්න.",
+          "ta": "அவற்றின் அளவைப் பற்றி நினைத்துப் பாருங்கள்."
+        }
+      },
+      {
+        "question": {
+          "en": "How does a green plant get its food, and how does a cow get its food?",
+          "si": "හරිත ශාකයක් ආහාර ලබා ගන්නේ කොහොමද? ගවයෙකු ආහාර ලබා ගන්නේ කොහොමද?",
+          "ta": "ஒரு பச்சைத் தாவரம் எப்படி உணவைப் பெறுகிறது? ஒரு பசு எப்படி உணவைப் பெறுகிறது?"
+        },
+        "answer": {
+          "en": "The plant makes its own food by photosynthesis. The cow cannot make food, so it eats plants.",
+          "si": "ශාකය ප්‍රභාසංශ්ලේෂණය මගින් තමන්ගේ ආහාර නිපදවයි. ගවයාට ආහාර නිපදවිය නොහැකි ය. ඒ නිසා ශාක කයි.",
+          "ta": "தாவரம் ஒளித்தொகுப்பு மூலம் தனது உணவைத் தானே தயாரிக்கிறது. பசுவால் உணவைத் தயாரிக்க முடியாது. ஆகவே அது தாவரங்களை உண்கிறது."
+        },
+        "hint": {
+          "en": "One of them uses sunlight, water and carbon dioxide. Which one?",
+          "si": "මේ දෙදෙනාගෙන් කෙනෙක් හිරු එළිය, ජලය හා කාබන් ඩයොක්සයිඩ් යොදා ගනියි. ඒ කවුද?",
+          "ta": "இவ்விரண்டில் ஒன்று சூரிய ஒளி, நீர், காபனீரொட்சைட்டு ஆகியவற்றைப் பயன்படுத்துகிறது. அது எது?"
+        }
+      },
+      {
+        "question": {
+          "en": "You have pictures of a crow and a squirrel. Make one yes or no question that separates them.",
+          "si": "ඔබ ළඟ කපුටෙකුගේ හා ලේනෙකුගේ පින්තූර ඇත. ඔවුන් දෙදෙනා වෙන් කිරීමට ඔව් හෝ නැත යන පිළිතුර ලැබෙන එක් ප්‍රශ්නයක් හදන්න.",
+          "ta": "உங்களிடம் ஒரு காகத்தினதும் ஓர் அணிலினதும் படங்கள் உள்ளன. அவற்றைப் பிரிக்க ஆம் அல்லது இல்லை என்று விடை தரும் ஒரு கேள்வியை உருவாக்குங்கள்."
+        },
+        "answer": {
+          "en": "For example: does it have feathers? The crow is yes and the squirrel is no.",
+          "si": "උදාහරණයක්: පිහාටු තිබේද? කපුටාට පිළිතුර ඔව් ය. ලේනාට පිළිතුර නැත ය.",
+          "ta": "உதாரணமாக: இறகுகள் உண்டா? காகத்துக்கு ஆம். அணிலுக்கு இல்லை."
+        },
+        "hint": {
+          "en": "Look at their body covering. What does only one of them have?",
+          "si": "ශරීරය වැසී ඇති දේ බලන්න. එක් කෙනෙකුට පමණක් ඇත්තේ කුමක්ද?",
+          "ta": "உடலை மூடியிருப்பதைப் பாருங்கள். ஒன்றுக்கு மட்டும் இருப்பது எது?"
+        }
+      }
+    ],
+    "mistake": {
+      "en": "Many children think a coral on the reef is a plant or a rock, because it does not walk about. In fact corals are animals. They catch tiny living things from the water. So staying in one place does not always mean plant. Look at how it gets its food too.",
+      "si": "පරයේ ඇති කොරල් තැනින් තැනට නොයන නිසා එය ශාකයක් හෝ ගලක් යැයි බොහෝ ළමයි සිතති. ඇත්තෙන්ම කොරල් සතුන් ය. ඔවුහු ජලයේ සිටින ඉතා කුඩා ජීවීන් අල්ලා ගනිති. ඒ නිසා එක තැන සිටින සෑම ජීවියෙක්ම ශාකයක් නොවේ. ආහාර ලබා ගන්නා ආකාරය ද බලන්න.",
+      "ta": "பவளப்பாறையில் உள்ள பவளம் இடம் விட்டு இடம் செல்லாததால் அது ஒரு தாவரம் அல்லது கல் என்று பல பிள்ளைகள் நினைப்பதுண்டு. உண்மையில் பவளங்கள் விலங்குகள். அவை நீரிலுள்ள மிகச் சிறிய உயிரங்கிகளைப் பிடிக்கும். ஆகவே ஓரிடத்தில் இருப்பதெல்லாம் தாவரம் அல்ல. அது உணவைப் பெறும் முறையையும் பாருங்கள்."
+    },
+    "keywords": {
+      "en": [
+        "classify",
+        "classification",
+        "sort organisms",
+        "plants and animals",
+        "plant",
+        "animal",
+        "microorganism",
+        "microorganisms",
+        "microbes",
+        "germs",
+        "dichotomous key",
+        "locomotion",
+        "photosynthesis",
+        "diversity",
+        "microscope"
+      ],
+      "si": [
+        "වර්ග කිරීම",
+        "වර්ගීකරණය",
+        "ශාක හා සතුන්",
+        "ශාක",
+        "සතුන්",
+        "සත්තු",
+        "ක්ෂුද්‍ර ජීවීන්",
+        "විෂබීජ",
+        "දෙබෙදුම් සුචිය",
+        "සංචරණය",
+        "ප්‍රභාසංශ්ලේෂණය",
+        "විවිධත්වය",
+        "අන්වීක්ෂය",
+        "warga kireema"
+      ],
+      "ta": [
+        "வகைப்படுத்தல்",
+        "வகைப்படுத்து",
+        "தாவரங்களும் விலங்குகளும்",
+        "தாவரம்",
+        "விலங்கு",
+        "மிருகம்",
+        "நுண்ணங்கி",
+        "நுண்ணங்கிகள்",
+        "கிருமிகள்",
+        "இணைக்கவர்ச்சுட்டி",
+        "இடப்பெயர்ச்சி",
+        "ஒளித்தொகுப்பு",
+        "பல்வகைமை",
+        "நுணுக்குக்காட்டி"
+      ]
+    }
+  },
+  {
+    "conceptId": "s6-things-around-us",
+    "goal": {
+      "en": "Tell matter from energy, compare solids, liquids and gases, and link the properties of solids to their uses.",
+      "si": "පදාර්ථය හා ශක්තිය වෙන් කර හඳුනා ගැනීම, ඝන, ද්‍රව හා වායු සංසන්දනය කිරීම සහ ඝන ද්‍රව්‍යවල ගුණ ඒවායේ භාවිතයට සම්බන්ධ කිරීම.",
+      "ta": "சடப்பொருளையும் சக்தியையும் வேறுபடுத்தி, திண்மம், திரவம், வாயு ஆகியவற்றை ஒப்பிட்டு, திண்மங்களின் இயல்புகளை அவற்றின் பயன்களுடன் தொடர்புபடுத்தல்."
+    },
+    "parts": [
+      {
+        "say": {
+          "en": "Fill a cup to the top with water and drop in a pebble. Some water spills over. The pebble needs space, so it pushes water out. Things that take up space and have mass are called matter. Stones, water, air and your own body are all matter.",
+          "si": "කෝප්පයක් වතුරෙන් පුරවා එයට කුඩා ගලක් දමන්න. වතුර ටිකක් ඉතිරී යයි. ගලට ඉඩ අවශ්‍ය නිසා එය වතුර ඉවතට තල්ලු කරයි. ඉඩක් ගන්නා, ස්කන්ධයක් ඇති දේ පදාර්ථය ලෙස හඳුන්වයි. ගල්, ජලය, වාතය සහ ඔබේ ශරීරය යන සියල්ල පදාර්ථයයි.",
+          "ta": "ஒரு கோப்பையை நீரால் நிரப்பி அதில் ஒரு சிறு கல்லைப் போடுங்கள். சிறிது நீர் வெளியே வழியும். கல்லுக்கு இடம் தேவைப்படுவதால் அது நீரை வெளியே தள்ளுகிறது. இடத்தை அடைத்து, திணிவைக் கொண்டவை சடப்பொருள்கள் எனப்படும். கல், நீர், காற்று, உங்கள் உடல் எல்லாம் சடப்பொருள்களே."
+        },
+        "show": "Matter · පදාර්ථය · சடப்பொருள்"
+      },
+      {
+        "say": {
+          "en": "Now think of the light and the heat from a lamp. You cannot fill a bottle with light. Light and heat do not take up space and have no mass. They are forms of energy. Sound and electricity are also forms of energy.",
+          "si": "දැන් පහනකින් ලැබෙන ආලෝකය හා තාපය ගැන සිතන්න. ආලෝකයෙන් බෝතලයක් පිරවිය නොහැකි ය. ආලෝකය හා තාපය ඉඩක් ගන්නේ නැත. ඒවාට ස්කන්ධයක් ද නැත. ඒවා ශක්තියේ ආකාර ය. ශබ්දය හා විදුලිය ද ශක්තියේ ආකාර ය.",
+          "ta": "இப்போது ஒரு விளக்கிலிருந்து வரும் ஒளியையும் வெப்பத்தையும் நினைத்துப் பாருங்கள். ஒளியால் ஒரு போத்தலை நிரப்ப முடியாது. ஒளியும் வெப்பமும் இடத்தை அடைப்பதில்லை. அவற்றுக்குத் திணிவும் இல்லை. அவை சக்தியின் வடிவங்கள். ஒலியும் மின்சாரமும் சக்தியின் வடிவங்களே."
+        },
+        "show": "Energy · ශක්තිය · சக்தி"
+      },
+      {
+        "say": {
+          "en": "Matter has three states. A solid, like a brick, keeps its own shape and its own volume. A liquid, like king coconut water, keeps its volume but takes the shape of its container. A gas, like the air in a balloon, spreads out to fill the whole container. It has no fixed shape and no fixed volume.",
+          "si": "පදාර්ථයේ අවස්ථා තුනකි. ගඩොලක් වැනි ඝන ද්‍රව්‍යයකට නිශ්චිත හැඩයක් හා නිශ්චිත පරිමාවක් ඇත. තැඹිලි වතුර වැනි ද්‍රවයකට නිශ්චිත පරිමාවක් ඇත. එහෙත් එය භාජනයේ හැඩය ගනියි. බැලූනයක වාතය වැනි වායුවක් භාජනය පුරාම පැතිරේ. එයට නිශ්චිත හැඩයක්වත් නිශ්චිත පරිමාවක්වත් නැත.",
+          "ta": "சடப்பொருளுக்கு மூன்று நிலைகள் உண்டு. செங்கல் போன்ற திண்மத்துக்கு நிலையான வடிவமும் நிலையான கனவளவும் உண்டு. செவ்விளநீர் போன்ற திரவத்துக்கு நிலையான கனவளவு உண்டு. ஆனால் அது பாத்திரத்தின் வடிவத்தைப் பெறும். பலூனிலுள்ள காற்றைப் போன்ற வாயு பாத்திரம் முழுவதும் பரவும். அதற்கு நிலையான வடிவமோ கனவளவோ இல்லை."
+        },
+        "show": "Solid · Liquid · Gas | ඝන · ද්‍රව · වායු | திண்மம் · திரவம் · வாயு"
+      },
+      {
+        "say": {
+          "en": "Solids are not all alike. A hard solid is difficult to scratch. A malleable solid can be beaten into thin sheets. A ductile solid can be pulled into wires. An elastic solid goes back to its shape after you stretch it. A brittle solid breaks into pieces when hit. Texture tells how a surface feels, rough or smooth.",
+          "si": "ඝන ද්‍රව්‍ය සියල්ල එක සමාන නැත. දෘඪ ද්‍රව්‍යයක් සීරීම අමාරු ය. ආහන්‍ය ද්‍රව්‍යයක් තළා තුනී තහඩු සෑදිය හැකි ය. තන්‍ය ද්‍රව්‍යයක් ඇද කම්බි සෑදිය හැකි ය. ඇදෙනසුලු ද්‍රව්‍යයක් ඇද අත්හැරිය විට නැවත මුල් හැඩයට පත් වේ. භංගුර ද්‍රව්‍යයක් පහරක් වැදුණු විට කැබලිවලට කැඩෙයි. මතුපිට රළු ද සිනිඳු ද යන්න වයනයයි.",
+          "ta": "எல்லாத் திண்மங்களும் ஒரே மாதிரியானவை அல்ல. வன்மையான திண்மத்தைக் கீறுவது கடினம். வாட்டற்றகவுள்ள திண்மத்தை அடித்து மெல்லிய தகடாக்கலாம். நீள்தகவுள்ள திண்மத்தை இழுத்துக் கம்பியாக்கலாம். மீள்தன்மையுள்ள திண்மம் இழுத்து விட்டால் பழைய வடிவத்துக்கு வரும். நொருங்கும் திண்மம் அடிபட்டால் துண்டுகளாகும். மேற்பரப்பு கரடுமுரடா வழுவழுப்பா என்பது இழையமைப்பு."
+        }
+      },
+      {
+        "say": {
+          "en": "We choose a material for its properties. Copper is ductile, so it is made into electric wires. Aluminium is malleable, so it is made into thin foil. Rubber is elastic, so it is used for bands. Glass lets us see through, but it is brittle, so we carry it with care.",
+          "si": "ද්‍රව්‍යයක් තෝරා ගන්නේ එහි ගුණ බලා ය. තඹ තන්‍ය නිසා විදුලි කම්බි සෑදීමට ගනියි. ඇලුමිනියම් ආහන්‍ය නිසා තුනී තහඩු සෑදීමට ගනියි. රබර් ඇදෙනසුලු නිසා රබර් පටි සෑදීමට ගනියි. වීදුරු තුළින් පෙනේ. එහෙත් එය භංගුර නිසා අපි පරිස්සමින් ගෙන යමු.",
+          "ta": "ஒரு பொருளை அதன் இயல்புகளைப் பார்த்தே தெரிவு செய்கிறோம். செம்பு நீள்தகவு உடையதால் மின்கம்பிகள் செய்யப் பயன்படுகிறது. அலுமினியம் வாட்டற்றகவு உடையதால் மெல்லிய தாள் செய்யப் பயன்படுகிறது. இறப்பர் மீள்தன்மை உடையதால் இறப்பர் வளையங்கள் செய்யப் பயன்படுகிறது. கண்ணாடியூடாகப் பார்க்கலாம். ஆனால் அது நொருங்குவதால் கவனமாக எடுத்துச் செல்கிறோம்."
+        }
+      }
+    ],
+    "example": {
+      "en": "Arun tests four safe things from home: an eraser, a coin, a piece of chalk and a rubber band. Step one, stretch gently: only the rubber band stretches a lot and goes back, so it is very elastic. Step two, scratch each one with a fingernail: the chalk marks easily but the coin does not, so the coin is harder. Step three, bend slowly: the chalk snaps, so it is brittle. Step four, feel them: the chalk is powdery and the coin is smooth. He writes the results in a table.",
+      "si": "අරුන් ගෙදර ඇති ආරක්ෂිත දේවල් හතරක් පරීක්ෂා කරයි. ඒ මකනයක්, කාසියක්, හුණු කූරක් හා රබර් පටියක් ය. පළමු පියවර, සෙමින් ඇදීම: රබර් පටිය පමණක් හොඳින් ඇදී නැවත මුල් හැඩයට එයි. ඒ නිසා එය ඉතා ඇදෙනසුලු ය. දෙවන පියවර, නියපොත්තෙන් සීරීම: හුණු කූර පහසුවෙන් සීරෙයි, කාසිය සීරෙන්නේ නැත. ඒ නිසා කාසිය වඩා දෘඪ ය. තුන්වන පියවර, සෙමින් නැමීම: හුණු කූර කැඩෙයි. ඒ නිසා එය භංගුර ය. හතරවන පියවර, අතගා බැලීම: හුණු කූර කුඩු සහිත ය, කාසිය සිනිඳු ය. ඔහු ප්‍රතිඵල වගුවක ලියයි.",
+      "ta": "அருண் வீட்டிலுள்ள பாதுகாப்பான நான்கு பொருள்களைச் சோதிக்கிறான். அவை அழிறப்பர், நாணயம், வெண்கட்டி, இறப்பர் வளையம். முதலாம் படி, மெதுவாக இழுத்தல்: இறப்பர் வளையம் மட்டும் நன்றாக நீண்டு மீண்டும் பழைய வடிவத்துக்கு வருகிறது. ஆகவே அது மிகுந்த மீள்தன்மை உடையது. இரண்டாம் படி, நகத்தால் கீறுதல்: வெண்கட்டி இலகுவாகக் கீறப்படும், நாணயம் கீறப்படாது. ஆகவே நாணயம் வன்மை கூடியது. மூன்றாம் படி, மெதுவாக வளைத்தல்: வெண்கட்டி உடைகிறது. ஆகவே அது நொருங்கும். நான்காம் படி, தொட்டுப் பார்த்தல்: வெண்கட்டி தூள்தூளாக இருக்கும், நாணயம் வழுவழுப்பாக இருக்கும். அவன் முடிவுகளை அட்டவணையில் எழுதுகிறான்."
+    },
+    "checks": [
+      {
+        "question": {
+          "en": "Is air matter or energy? How do you know?",
+          "si": "වාතය පදාර්ථයක්ද, ශක්තියක්ද? ඔබ එය දන්නේ කොහොමද?",
+          "ta": "காற்று சடப்பொருளா, சக்தியா? உங்களுக்கு எப்படித் தெரியும்?"
+        },
+        "answer": {
+          "en": "Air is matter. It takes up space, as we see in a balloon, and it has mass.",
+          "si": "වාතය පදාර්ථයකි. බැලූනයක දකින පරිදි එය ඉඩක් ගනියි. එයට ස්කන්ධයක් ද ඇත.",
+          "ta": "காற்று சடப்பொருள். பலூனில் பார்ப்பது போல அது இடத்தை அடைக்கிறது. அதற்குத் திணிவும் உண்டு."
+        },
+        "hint": {
+          "en": "What happens to a balloon when you blow into it?",
+          "si": "බැලූනයක් පිඹින විට එයට සිදු වන්නේ කුමක්ද?",
+          "ta": "ஒரு பலூனை ஊதும்போது அதற்கு என்ன நடக்கிறது?"
+        }
+      },
+      {
+        "question": {
+          "en": "You pour the same water from a tall glass into a wide bowl. What changes, its shape or its volume?",
+          "si": "ඔබ උස වීදුරුවක ඇති වතුර පළල් බඳුනකට වත් කරන්න. එවිට වෙනස් වන්නේ වතුරේ හැඩයද, පරිමාවද?",
+          "ta": "உயரமான குவளையிலுள்ள நீரை அகலமான கிண்ணத்தில் ஊற்றுங்கள். மாறுவது நீரின் வடிவமா, கனவளவா?"
+        },
+        "answer": {
+          "en": "Only the shape changes. The volume stays the same.",
+          "si": "වෙනස් වන්නේ හැඩය පමණි. පරිමාව එලෙසම පවතී.",
+          "ta": "வடிவம் மட்டுமே மாறும். கனவளவு அப்படியே இருக்கும்."
+        },
+        "hint": {
+          "en": "Did you add any water or take any away?",
+          "si": "ඔබ වතුර එකතු කළාද, ඉවත් කළාද?",
+          "ta": "நீங்கள் நீரைச் சேர்த்தீர்களா, எடுத்தீர்களா?"
+        }
+      },
+      {
+        "question": {
+          "en": "Which property of copper makes it good for drawing out into thin wires?",
+          "si": "තඹ ඇද සිහින් කම්බි සෑදීමට උපකාරී වන ගුණය කුමක්ද?",
+          "ta": "செம்பை இழுத்து மெல்லிய கம்பிகளாக்க உதவும் இயல்பு எது?"
+        },
+        "answer": {
+          "en": "It is ductile. This property is called ductility.",
+          "si": "එය තන්‍ය වීමයි. මේ ගුණය තන්‍ය බව ලෙස හඳුන්වයි.",
+          "ta": "அதை இழுத்து நீட்ட முடியும். இந்த இயல்பு நீள்தகவு எனப்படும்."
+        },
+        "hint": {
+          "en": "It is not the property for thin sheets. It is the one for being pulled out long.",
+          "si": "එය තුනී තහඩු සෑදීමට අදාළ ගුණය නොවේ. දිගට ඇදීමට අදාළ ගුණයයි.",
+          "ta": "இது மெல்லிய தகடாக்கும் இயல்பு அல்ல. நீளமாக இழுக்கும் இயல்பு."
+        }
+      }
+    ],
+    "mistake": {
+      "en": "Sand and rice pour and take the shape of a jar, so some children call them liquids. It is a clever thought. But look at one grain. Each grain keeps its own shape and volume. So sand and rice are solids made of many small pieces.",
+      "si": "වැලි හා හාල් වත් කළ හැකි ය. ඒවා භාජනයේ හැඩය ද ගනියි. ඒ නිසා සමහර ළමයි ඒවා ද්‍රව යැයි කියති. එය හොඳ සිතුවිල්ලකි. එහෙත් එක ඇටයක් බලන්න. ඇටයට තමන්ගේම හැඩයක් හා පරිමාවක් ඇත. ඒ නිසා වැලි හා හාල් යනු කුඩා කැබලි රැසකින් යුත් ඝන ද්‍රව්‍ය ය.",
+      "ta": "மணலையும் அரிசியையும் ஊற்றலாம். அவை பாத்திரத்தின் வடிவத்தையும் பெறும். அதனால் சில பிள்ளைகள் அவற்றைத் திரவம் என்பார்கள். அது நல்ல சிந்தனை. ஆனால் ஒரு மணியைப் பாருங்கள். ஒவ்வொரு மணிக்கும் தனக்கென வடிவமும் கனவளவும் உண்டு. ஆகவே மணலும் அரிசியும் பல சிறிய துண்டுகளால் ஆன திண்மங்கள்."
+    },
+    "keywords": {
+      "en": [
+        "matter",
+        "mass",
+        "volume",
+        "solid",
+        "solids",
+        "liquid",
+        "liquids",
+        "gas",
+        "gases",
+        "states of matter",
+        "hardness",
+        "malleable",
+        "ductile",
+        "elastic",
+        "brittle"
+      ],
+      "si": [
+        "පදාර්ථය",
+        "ස්කන්ධය",
+        "පරිමාව",
+        "ඝන",
+        "ද්‍රව",
+        "වායු",
+        "වායුව",
+        "පදාර්ථයේ අවස්ථා",
+        "දෘඪ",
+        "ආහන්‍ය",
+        "තන්‍ය",
+        "ඇදෙනසුලු",
+        "භංගුර",
+        "වයනය",
+        "padarthaya"
+      ],
+      "ta": [
+        "சடப்பொருள்",
+        "சடப்பொருள்கள்",
+        "திணிவு",
+        "கனவளவு",
+        "திண்மம்",
+        "திரவம்",
+        "வாயு",
+        "மூன்று நிலைகள்",
+        "வன்மை",
+        "வாட்டற்றகவு",
+        "நீள்தகவு",
+        "மீள்தன்மை",
+        "நொருங்குமியல்பு",
+        "இழையமைப்பு"
+      ]
+    }
+  },
+  {
+    "conceptId": "s6-water-resource",
+    "goal": {
+      "en": "Describe the states, sources and types of water, and explain why we must use water with care.",
+      "si": "ජලයේ අවස්ථා, ජල ප්‍රභව හා ජල වර්ග විස්තර කිරීම සහ ජලය අරපිරිමැස්මෙන් භාවිත කළ යුත්තේ ඇයිදැයි පැහැදිලි කිරීම.",
+      "ta": "நீரின் நிலைகளையும் மூலங்களையும் வகைகளையும் விவரித்து, நீரை ஏன் சிக்கனமாகப் பயன்படுத்த வேண்டும் என விளக்குதல்."
+    },
+    "parts": [
+      {
+        "say": {
+          "en": "Leave an ice cube on a plate. It melts into water. Leave the plate in a warm place, and later it is dry. The water has gone into the air as water vapour. So water has three states: solid ice, liquid water, and a gas called water vapour, which we cannot see.",
+          "si": "අයිස් කැටයක් පිඟානක තබන්න. එය දිය වී ජලය බවට පත් වේ. පිඟාන උණුසුම් තැනක තැබුවොත් පසුව එය වියළී යයි. ජලය, ජල වාෂ්ප ලෙස වාතයට එක් වී ඇත. ඒ නිසා ජලයට අවස්ථා තුනකි. ඝන අවස්ථාව අයිස් ය. ද්‍රව අවස්ථාව ජලය ය. වායු අවස්ථාව ජල වාෂ්ප ය. ජල වාෂ්ප ඇසට පෙනෙන්නේ නැත.",
+          "ta": "ஒரு பனிக்கட்டியைத் தட்டில் வையுங்கள். அது உருகி நீராகும். தட்டைச் சூடான இடத்தில் வைத்தால் பின்னர் அது உலர்ந்துவிடும். நீர், நீராவியாகக் காற்றில் கலந்துவிட்டது. ஆகவே நீருக்கு மூன்று நிலைகள் உண்டு. திண்ம நிலை பனிக்கட்டி. திரவ நிலை நீர். வாயு நிலை நீராவி. நீராவி கண்ணுக்குத் தெரியாது."
+        },
+        "show": "Ice · Water · Water vapour | අයිස් · ජලය · ජල වාෂ්ප | பனிக்கட்டி · நீர் · நீராவி"
+      },
+      {
+        "say": {
+          "en": "Where do we find water? Rain brings water from the clouds. Rain and hail are called precipitation. Water in rivers, tanks, lakes and the sea is surface water. Some rain soaks into the ground and fills the tiny spaces in soil and rock. That is ground water. A well reaches down to ground water.",
+          "si": "අපට ජලය ලැබෙන්නේ කොහෙන්ද? වර්ෂාව වලාකුළුවලින් ජලය ගෙන එයි. වැස්ස හා හිම කැට වැස්ස වර්ෂණය ලෙස හඳුන්වයි. ගංගා, වැව්, විල් හා මුහුදේ ඇති ජලය මතුපිට ජලයයි. වැසි ජලයෙන් කොටසක් පොළොවට උරා ගනියි. එය පසේ හා පාෂාණවල කුඩා හිඩැස් පුරවයි. ඒ භූගත ජලයයි. ළිඳකින් ලැබෙන්නේ භූගත ජලයයි.",
+          "ta": "எமக்கு நீர் எங்கிருந்து கிடைக்கிறது? மழை முகில்களிலிருந்து நீரைக் கொண்டு வருகிறது. மழையும் ஆலங்கட்டி மழையும் படிவுவீழ்ச்சி எனப்படும். ஆறு, குளம், ஏரி, கடல் ஆகியவற்றிலுள்ள நீர் மேற்பரப்பு நீர். மழைநீரில் ஒரு பகுதி நிலத்துக்குள் ஊறி, மண்ணிலும் பாறையிலும் உள்ள சிறிய இடைவெளிகளை நிரப்பும். அது நிலக்கீழ் நீர். கிணற்றில் கிடைப்பது நிலக்கீழ் நீர்."
+        }
+      },
+      {
+        "say": {
+          "en": "Water also differs in how much salt is dissolved in it. River and tank water is fresh water. It has very little salt. Sea water has a lot of salt. Where river water and sea water mix, as in the lagoons at Negombo and Batticaloa, we find brackish water. It is less salty than the sea but saltier than a river.",
+          "si": "ජලයේ දිය වී ඇති ලුණු ප්‍රමාණය ද වෙනස් වේ. ගංගා හා වැව් ජලය මිරිදිය ය. එහි ලුණු ඇත්තේ ඉතා ටිකකි. මුහුදු ජලය කරදිය ය. එහි ලුණු බොහෝ ය. මීගමුව හා මඩකලපුව කලපුවල මෙන් ගංගා ජලය හා මුහුදු ජලය මිශ්‍ර වන තැන්වල ඇත්තේ කිවුල්දිය ය. එය මුහුදු ජලයට වඩා ලුණු අඩු ය. ගංගා ජලයට වඩා ලුණු වැඩි ය.",
+          "ta": "நீரில் கரைந்துள்ள உப்பின் அளவும் வேறுபடும். ஆற்று நீரும் குளத்து நீரும் நன்னீர். அவற்றில் உப்பு மிகக் குறைவு. கடல்நீர் உவர்நீர். அதில் உப்பு அதிகம். நீர்கொழும்பு, மட்டக்களப்பு வாவிகளைப் போல ஆற்று நீரும் கடல் நீரும் கலக்கும் இடங்களில் சவர்நீர் உள்ளது. அது கடல்நீரை விட உப்புக் குறைந்தது. ஆற்று நீரை விட உப்புக் கூடியது."
+        },
+        "show": "Fresh · Brackish · Sea | මිරිදිය · කිවුල්දිය · කරදිය | நன்னீர் · சவர்நீர் · உவர்நீர்"
+      },
+      {
+        "say": {
+          "en": "Why is water so important? Every living thing needs water. Our bodies are more than half water. Fish and water plants live in it. Farmers need it for paddy. We use it to drink, cook, wash and make electricity.",
+          "si": "ජලය මෙතරම් වැදගත් ඇයි? සෑම ජීවියෙකුටම ජලය අවශ්‍ය ය. අපේ ශරීරයෙන් අඩකටත් වඩා ඇත්තේ ජලයයි. මසුන් හා ජලජ ශාක ජීවත් වන්නේ ජලයේ ය. වී වගාවට ගොවීන්ට ජලය අවශ්‍ය ය. බීමට, ඉවීමට, සේදීමට හා විදුලිය නිපදවීමට අපි ජලය භාවිත කරමු.",
+          "ta": "நீர் ஏன் இவ்வளவு முக்கியம்? ஒவ்வோர் உயிரங்கிக்கும் நீர் தேவை. எமது உடலில் பாதிக்கும் மேல் நீரே உள்ளது. மீன்களும் நீர்த் தாவரங்களும் நீரிலேயே வாழ்கின்றன. நெற்செய்கைக்கு விவசாயிகளுக்கு நீர் தேவை. குடிக்க, சமைக்க, கழுவ, மின்சாரம் உற்பத்தி செய்ய நாம் நீரைப் பயன்படுத்துகிறோம்."
+        }
+      },
+      {
+        "say": {
+          "en": "Imagine all the water on Earth as one hundred cups. About ninety-seven cups are salty sea water. Most of the fresh water is frozen as ice or lies under the ground. Less than one cup is fresh water that we can easily use. Dirty water makes that amount even smaller. So close taps, fix leaks, and keep rivers and wells clean.",
+          "si": "පොළොවේ ඇති මුළු ජලය කෝප්ප සියයක් යැයි සිතන්න. ඉන් කෝප්ප අනූහතක් පමණ ලුණු සහිත මුහුදු ජලයයි. මිරිදියෙන් වැඩි කොටස අයිස් ලෙස හෝ පොළොව යට ඇත. අපට පහසුවෙන් භාවිත කළ හැකි මිරිදිය එක කෝප්පයකටත් වඩා අඩු ය. ජලය දූෂණය වූ විට එය තවත් අඩු වේ. ඒ නිසා කරාම වසන්න. කාන්දු වීම් හදන්න. ගංගා හා ළිං පිරිසිදුව තබන්න.",
+          "ta": "பூமியிலுள்ள எல்லா நீரையும் நூறு கோப்பைகளாக நினைத்துப் பாருங்கள். அவற்றில் ஏறத்தாழ தொண்ணூற்றேழு கோப்பைகள் உப்பான கடல்நீர். நன்னீரில் பெரும்பகுதி பனிக்கட்டியாகவோ நிலத்துக்கு அடியிலோ உள்ளது. நாம் இலகுவாகப் பயன்படுத்தக்கூடிய நன்னீர் ஒரு கோப்பையை விடவும் குறைவு. நீர் மாசடைந்தால் அது இன்னும் குறையும். ஆகவே குழாய்களை மூடுங்கள். கசிவுகளைச் சரி செய்யுங்கள். ஆறுகளையும் கிணறுகளையும் சுத்தமாக வைத்திருங்கள்."
+        },
+        "show": "97 / 100 → sea · මුහුද · கடல்"
+      }
+    ],
+    "example": {
+      "en": "Fathima wants to compare the salt in well water, lagoon water and sea water. An adult helps her collect a little of each. Step one: she puts two spoons of each water on three clean dark plates and labels them. Step two: she leaves the plates in a warm, airy place until they are dry. Step three: she looks at the white marks left behind. The sea water plate has the most, the lagoon plate has less, and the well plate has the least. So sea water has the most salt. She does not taste any of the water.",
+      "si": "ෆාතිමාට ළිං ජලයේ, කලපු ජලයේ හා මුහුදු ජලයේ ලුණු සංසන්දනය කිරීමට අවශ්‍ය ය. වැඩිහිටියෙක් එක් එක් ජලයෙන් ටිකක් ගැනීමට ඇයට උදව් කරයි. පළමු පියවර: පිරිසිදු තද පාට පිඟන් තුනකට එක් එක් ජලයෙන් හැඳි දෙක බැගින් දමා නම් ලියයි. දෙවන පියවර: වියළෙන තුරු පිඟන් උණුසුම්, වාතය ඇති තැනක තබයි. තුන්වන පියවර: ඉතිරි වූ සුදු පැල්ලම් බලයි. වැඩිපුරම ඇත්තේ මුහුදු ජල පිඟානේ ය. කලපු ජල පිඟානේ ඊට අඩු ය. අඩුවෙන්ම ඇත්තේ ළිං ජල පිඟානේ ය. ඒ නිසා ලුණු වැඩිම මුහුදු ජලයේ ය. ඇය කිසිම ජලයක් රස බලන්නේ නැත.",
+      "ta": "பாத்திமா கிணற்று நீர், வாவி நீர், கடல்நீர் ஆகியவற்றிலுள்ள உப்பை ஒப்பிட விரும்புகிறாள். ஒவ்வொரு நீரிலும் சிறிது எடுக்கப் பெரியவர் ஒருவர் உதவுகிறார். முதலாம் படி: சுத்தமான மூன்று கடும் நிறத் தட்டுகளில் ஒவ்வொரு நீரிலும் இரண்டு கரண்டி ஊற்றிப் பெயரிடுகிறாள். இரண்டாம் படி: உலரும் வரை அவற்றைச் சூடான, காற்றோட்டமான இடத்தில் வைக்கிறாள். மூன்றாம் படி: எஞ்சிய வெள்ளைப் படிவைப் பார்க்கிறாள். கடல்நீர்த் தட்டில் மிக அதிகம். வாவி நீர்த் தட்டில் அதை விடக் குறைவு. கிணற்று நீர்த் தட்டில் மிகக் குறைவு. ஆகவே கடல்நீரிலேயே உப்பு மிக அதிகம். அவள் எந்த நீரையும் சுவைத்துப் பார்க்கவில்லை."
+    },
+    "checks": [
+      {
+        "question": {
+          "en": "Name the three states of water.",
+          "si": "ජලයේ අවස්ථා තුන නම් කරන්න.",
+          "ta": "நீரின் மூன்று நிலைகளையும் பெயரிடுங்கள்."
+        },
+        "answer": {
+          "en": "Solid ice, liquid water, and water vapour, which is a gas.",
+          "si": "ඝන අවස්ථාව වන අයිස්, ද්‍රව අවස්ථාව වන ජලය සහ වායු අවස්ථාව වන ජල වාෂ්ප.",
+          "ta": "திண்ம நிலையான பனிக்கட்டி, திரவ நிலையான நீர், வாயு நிலையான நீராவி."
+        },
+        "hint": {
+          "en": "One is in the freezer, one is in the tap, and one is in the air where you cannot see it.",
+          "si": "එකක් ශීතකරණයේ ඇත. එකක් කරාමයේ ඇත. අනෙක වාතයේ ඇත, ඔබට පෙනෙන්නේ නැත.",
+          "ta": "ஒன்று குளிரூட்டியில் உள்ளது. ஒன்று குழாயில் உள்ளது. மற்றையது காற்றில் உள்ளது, உங்களால் பார்க்க முடியாது."
+        }
+      },
+      {
+        "question": {
+          "en": "A lagoon is open to the sea and a river also flows into it. What type of water would you expect there?",
+          "si": "කලපුවක් මුහුදට විවෘත ය. ගංගාවක් ද එයට ගලා එයි. එහි තිබිය හැකි ජල වර්ගය කුමක්ද?",
+          "ta": "ஒரு வாவி கடலுடன் தொடர்புடையது. ஓர் ஆறும் அதில் வந்து கலக்கிறது. அங்கே எவ்வகை நீர் இருக்கும் என எதிர்பார்க்கலாம்?"
+        },
+        "answer": {
+          "en": "Brackish water, because fresh water and sea water mix there.",
+          "si": "කිවුල්දිය. මිරිදිය හා කරදිය එහි දී මිශ්‍ර වන නිසා ය.",
+          "ta": "சவர்நீர். ஏனெனில் அங்கே நன்னீரும் உவர்நீரும் கலக்கின்றன."
+        },
+        "hint": {
+          "en": "Two types of water are mixing. Is the mixture as salty as the sea?",
+          "si": "ජල වර්ග දෙකක් මිශ්‍ර වේ. ඒ මිශ්‍රණය මුහුද තරම් ලුණු සහිතද?",
+          "ta": "இரண்டு வகை நீர் கலக்கின்றன. அந்தக் கலவை கடலைப் போல உப்பானதா?"
+        }
+      },
+      {
+        "question": {
+          "en": "Most of the Earth is covered by water. Why do we still have to save water?",
+          "si": "පොළොවෙන් වැඩි කොටසක් ජලයෙන් වැසී ඇත. එහෙත් අප ජලය ඉතිරි කළ යුත්තේ ඇයි?",
+          "ta": "பூமியின் பெரும்பகுதி நீரால் மூடப்பட்டுள்ளது. ஆனாலும் நாம் ஏன் நீரைச் சேமிக்க வேண்டும்?"
+        },
+        "answer": {
+          "en": "Nearly all of it is salty sea water. Only a very small part is clean fresh water that we can easily use.",
+          "si": "එයින් වැඩි කොටස ලුණු සහිත මුහුදු ජලය නිසා. අපට පහසුවෙන් භාවිත කළ හැක්කේ ඉතා කුඩා කොටසක් පමණි.",
+          "ta": "அதில் பெரும்பகுதி உப்பான கடல்நீர். நாம் இலகுவாகப் பயன்படுத்தக்கூடிய சுத்தமான நன்னீர் மிகச் சிறிய அளவே உள்ளது."
+        },
+        "hint": {
+          "en": "Think of the one hundred cups. How many were salty?",
+          "si": "කෝප්ප සියය ගැන සිතන්න. ලුණු සහිත වූයේ කීයක්ද?",
+          "ta": "நூறு கோப்பைகளை நினைத்துப் பாருங்கள். எத்தனை உப்பானவை?"
+        }
+      }
+    ],
+    "mistake": {
+      "en": "The white cloud above a hot kettle is often called water vapour. Really, water vapour cannot be seen. The white cloud is made of tiny drops of liquid water. They form when the vapour cools in the air. Watch from far away, because steam can burn you.",
+      "si": "රත් වූ කේතලයකට ඉහළින් පෙනෙන සුදු වලාව ජල වාෂ්ප යැයි බොහෝ අය කියති. ඇත්තෙන්ම ජල වාෂ්ප ඇසට පෙනෙන්නේ නැත. ඒ සුදු වලාව ඉතා කුඩා ජල බිංදු ය. වාෂ්ප වාතයේ දී සිසිල් වූ විට ඒවා සෑදේ. හුමාලයෙන් පිළිස්සිය හැකි නිසා ඈතින් සිට බලන්න.",
+      "ta": "சூடான கேத்தலுக்கு மேலே தெரியும் வெள்ளைப் புகை போன்றதை நீராவி என்று பலர் சொல்வதுண்டு. உண்மையில் நீராவி கண்ணுக்குத் தெரியாது. அந்த வெள்ளை முகில் மிகச் சிறிய நீர்த்துளிகளால் ஆனது. நீராவி காற்றில் குளிரும்போது அவை உருவாகும். கொதிநீராவி சுடும் என்பதால் தூரத்திலிருந்து பாருங்கள்."
+    },
+    "keywords": {
+      "en": [
+        "water",
+        "ice",
+        "water vapour",
+        "steam",
+        "fresh water",
+        "brackish water",
+        "sea water",
+        "salt water",
+        "salinity",
+        "ground water",
+        "surface water",
+        "precipitation",
+        "lagoon",
+        "save water",
+        "water pollution"
+      ],
+      "si": [
+        "ජලය",
+        "වතුර",
+        "අයිස්",
+        "ජල වාෂ්ප",
+        "මිරිදිය",
+        "කිවුල්දිය",
+        "කරදිය",
+        "මුහුදු ජලය",
+        "ලුණු වතුර",
+        "භූගත ජලය",
+        "මතුපිට ජලය",
+        "වර්ෂණය",
+        "කලපුව",
+        "ජල දූෂණය",
+        "jalaya"
+      ],
+      "ta": [
+        "நீர்",
+        "தண்ணீர்",
+        "பனிக்கட்டி",
+        "நீராவி",
+        "நன்னீர்",
+        "சவர்நீர்",
+        "உவர்நீர்",
+        "கடல்நீர்",
+        "உப்புநீர்",
+        "நிலக்கீழ் நீர்",
+        "மேற்பரப்பு நீர்",
+        "படிவுவீழ்ச்சி",
+        "வாவி",
+        "களப்பு",
+        "நீர் மாசடைதல்"
+      ]
+    }
+  },
+  {
+    "conceptId": "s6-energy-sources",
+    "goal": {
+      "en": "Explain what energy is, name the main energy sources and their uses, and say why we must use energy with care.",
+      "si": "ශක්තිය යනු කුමක්දැයි පැහැදිලි කිරීම, ප්‍රධාන ශක්ති ප්‍රභව හා ඒවායේ භාවිත නම් කිරීම සහ ශක්තිය අරපිරිමැස්මෙන් භාවිත කළ යුත්තේ ඇයිදැයි කීම.",
+      "ta": "சக்தி என்றால் என்ன என விளக்கி, முக்கிய சக்தி முதல்களையும் அவற்றின் பயன்களையும் பெயரிட்டு, சக்தியை ஏன் சிக்கனமாகப் பயன்படுத்த வேண்டும் எனக் கூறுதல்."
+    },
+    "parts": [
+      {
+        "say": {
+          "en": "After a good breakfast you can run, lift your bag and climb steps. You are doing work, and work needs energy. Energy is the ability to do work. Your energy came from food. A bus gets its energy from fuel, and a fan gets it from electricity.",
+          "si": "හොඳ උදෑසන ආහාරයකින් පසු ඔබට දිවීමට, බෑගය එසවීමට හා පඩි නැගීමට හැකි ය. එවිට ඔබෙන් කාර්යය සිදු වේ. කාර්යය කිරීමට ශක්තිය අවශ්‍ය ය. ශක්තිය යනු කාර්යය කිරීමේ හැකියාවයි. ඔබට ශක්තිය ලැබුණේ ආහාරවලිනි. බස් රථයකට ඉන්ධනවලින් ද විදුලි පංකාවකට විදුලියෙන් ද ශක්තිය ලැබේ.",
+          "ta": "நல்ல காலை உணவுக்குப் பிறகு உங்களால் ஓடவும் பையைத் தூக்கவும் படி ஏறவும் முடியும். அப்போது நீங்கள் வேலை செய்கிறீர்கள். வேலை செய்யச் சக்தி தேவை. சக்தி என்பது வேலை செய்யும் ஆற்றல். உங்களுக்குச் சக்தி உணவிலிருந்து கிடைத்தது. பேருந்துக்கு எரிபொருளிலிருந்தும் மின்விசிறிக்கு மின்சாரத்திலிருந்தும் சக்தி கிடைக்கிறது."
+        },
+        "show": "Energy · ශක්තිය · சக்தி"
+      },
+      {
+        "say": {
+          "en": "The Sun is our main source of energy. It gives light and heat. Plants use sunlight to make food, and animals eat plants. The Sun also warms the air, so winds blow. It turns water into vapour, so rain falls and rivers flow. Solar panels turn sunlight into electricity.",
+          "si": "අපේ ප්‍රධාන ශක්ති ප්‍රභවය සූර්යයා ය. සූර්යයාගෙන් ආලෝකය හා තාපය ලැබේ. ශාක හිරු එළියෙන් ආහාර නිපදවයි. සතුන් ශාක ආහාරයට ගනිති. සූර්යයා වාතය රත් කරන නිසා සුළං හමයි. ජලය වාෂ්ප කරන නිසා වැසි ලැබී ගංගා ගලයි. සූර්ය පැනල හිරු එළිය විදුලිය බවට පත් කරයි.",
+          "ta": "எமது பிரதான சக்தி முதல் சூரியன். சூரியன் ஒளியையும் வெப்பத்தையும் தருகிறது. தாவரங்கள் சூரிய ஒளியால் உணவு தயாரிக்கின்றன. விலங்குகள் தாவரங்களை உண்கின்றன. சூரியன் காற்றைச் சூடாக்குவதால் காற்று வீசுகிறது. நீரை ஆவியாக்குவதால் மழை பெய்து ஆறுகள் ஓடுகின்றன. சூரியப் படலங்கள் சூரிய ஒளியை மின்சாரமாக மாற்றுகின்றன."
+        }
+      },
+      {
+        "say": {
+          "en": "Biomass is material from plants and animals, like firewood, paddy husk and cow dung. We burn it for cooking, or make biogas from it. Coal, petroleum and natural gas are fossil fuels. They formed from living things buried millions of years ago. We use them in vehicles, in factories and to make electricity.",
+          "si": "ජෛව ස්කන්ධ යනු ශාකවලින් හා සතුන්ගෙන් ලැබෙන ද්‍රව්‍ය ය. දර, දහයියා හා ගොම උදාහරණ ය. ඒවා දහනය කර ආහාර පිසීමටත් ජීව වායුව සෑදීමටත් ගනියි. ගල් අඟුරු, ඛනිජ තෙල් හා ස්වාභාවික වායුව ෆොසිල ඉන්ධන ය. ඒවා සෑදුණේ වසර මිලියන ගණනකට පෙර වැළලුණු ජීවීන්ගෙනි. වාහනවලට, කර්මාන්තශාලාවලට හා විදුලිය නිපදවීමට ඒවා ගනියි.",
+          "ta": "உயிர்த்திணிவு என்பது தாவரங்களிலிருந்தும் விலங்குகளிலிருந்தும் கிடைக்கும் பொருள்கள். விறகு, உமி, மாட்டுச்சாணம் என்பன உதாரணங்கள். அவற்றை எரித்துச் சமைக்கலாம், உயிரியல் வாயுவும் தயாரிக்கலாம். நிலக்கரி, பெற்றோலியம், இயற்கை வாயு என்பன சுவட்டு எரிபொருள்கள். பல மில்லியன் ஆண்டுகளுக்கு முன் புதைந்த உயிரங்கிகளிலிருந்து அவை உருவாகின. வாகனங்கள், தொழிற்சாலைகள், மின் உற்பத்தி ஆகியவற்றுக்கு அவை பயன்படுகின்றன."
+        }
+      },
+      {
+        "say": {
+          "en": "Moving air and moving water have energy too. Wind turbines in Mannar make electricity. Water stored behind a dam rushes down and makes hydropower, as at Victoria. Sea waves and tides can also be used to make electricity. Tides are the slow rise and fall of the sea each day.",
+          "si": "චලනය වන වාතයේ හා චලනය වන ජලයේ ද ශක්තිය ඇත. මන්නාරමේ සුළං තලබමර විදුලිය නිපදවයි. වේල්ලක් පිටුපස රැඳි ජලය පහළට ගලා විත් ජල විදුලිය නිපදවයි. වික්ටෝරියා බලාගාරය උදාහරණයකි. මුහුදු රළෙන් හා වඩදිය බාදියෙන් ද විදුලිය නිපදවිය හැකි ය. වඩදිය බාදිය යනු දිනපතා මුහුදු මට්ටම සෙමින් ඉහළ පහළ යාමයි.",
+          "ta": "அசையும் காற்றிலும் அசையும் நீரிலும் சக்தி உண்டு. மன்னாரிலுள்ள காற்றுச் சுழலிகள் மின்சாரம் உற்பத்தி செய்கின்றன. அணைக்குப் பின்னால் தேங்கிய நீர் வேகமாகக் கீழே பாய்ந்து நீர்மின்சாரத்தைத் தருகிறது. விக்டோரியா மின்னிலையம் ஓர் உதாரணம். கடல் அலைகளாலும் வற்றுப்பெருக்காலும் மின்சாரம் உற்பத்தி செய்யலாம். வற்றுப்பெருக்கு என்பது நாள்தோறும் கடல்மட்டம் மெதுவாக உயர்ந்து தாழ்வதாகும்."
+        }
+      },
+      {
+        "say": {
+          "en": "The inside of the Earth is very hot. In some countries this geothermal heat is used to warm homes and make electricity. Nuclear energy comes from the nuclei of tiny atoms in materials like uranium. Some countries use nuclear power stations. Sri Lanka does not have one.",
+          "si": "පොළොව අභ්‍යන්තරය ඉතා උණුසුම් ය. සමහර රටවල මේ භූ තාපය ගෙවල් උණුසුම් කිරීමට හා විදුලිය නිපදවීමට ගනියි. න්‍යෂ්ටික ශක්තිය ලැබෙන්නේ යුරේනියම් වැනි ද්‍රව්‍යවල ඇති ඉතා කුඩා පරමාණුවල න්‍යෂ්ටිවලිනි. සමහර රටවල න්‍යෂ්ටික බලාගාර ඇත. ශ්‍රී ලංකාවේ එවැනි බලාගාරයක් නැත.",
+          "ta": "பூமியின் உட்பகுதி மிகவும் வெப்பமானது. சில நாடுகளில் இந்தப் புவிவெப்பம் வீடுகளைச் சூடாக்கவும் மின்சாரம் உற்பத்தி செய்யவும் பயன்படுகிறது. யுரேனியம் போன்ற பொருள்களிலுள்ள மிகச் சிறிய அணுக்களின் கருக்களிலிருந்து கருச்சக்தி கிடைக்கிறது. சில நாடுகளில் கருச்சக்தி மின்னிலையங்கள் உள்ளன. இலங்கையில் அவ்வாறான மின்னிலையம் இல்லை."
+        }
+      },
+      {
+        "say": {
+          "en": "Fossil fuels and nuclear fuel can run out, because they are not made again in our lifetime. They are non-renewable. Sun, wind, flowing water, waves and tides are renewable. Biomass is renewable only if we plant again. Switch off what you do not use, so that there is enough for people after us.",
+          "si": "ෆොසිල ඉන්ධන හා න්‍යෂ්ටික ඉන්ධන අවසන් විය හැකි ය. අපේ ජීවිත කාලය තුළ ඒවා නැවත සෑදෙන්නේ නැත. ඒවා පුනර්ජනනීය නොවන ප්‍රභව ය. හිරු එළිය, සුළඟ, ගලා යන ජලය, රළ හා වඩදිය බාදිය පුනර්ජනනීය ය. නැවත ගස් සිටුවන්නේ නම් පමණක් ජෛව ස්කන්ධ ද පුනර්ජනනීය ය. භාවිත නොකරන දේ නිවා දමන්න. එවිට අපට පසු එන අයට ද ඉතිරි වේ.",
+          "ta": "சுவட்டு எரிபொருள்களும் கரு எரிபொருளும் தீர்ந்துபோகலாம். அவை எமது வாழ்நாளில் மீண்டும் உருவாவதில்லை. அவை புதுப்பிக்க முடியாதவை. சூரியன், காற்று, ஓடும் நீர், அலைகள், வற்றுப்பெருக்கு என்பன புதுப்பிக்கத்தக்கவை. மீண்டும் மரம் நட்டால் மட்டுமே உயிர்த்திணிவும் புதுப்பிக்கத்தக்கது. பயன்படுத்தாதவற்றை அணைத்து விடுங்கள். அப்போது எமக்குப் பின் வருபவர்களுக்கும் சக்தி இருக்கும்."
+        }
+      }
+    ],
+    "example": {
+      "en": "Kumaran follows the energy in his cup of tea. Step one: the tea plants in Nuwara Eliya grew using sunlight. Step two: a lorry brought the tea to town using diesel, which is a fossil fuel. Step three: his mother boiled the water on an electric kettle, and part of that electricity came from falling water. So one cup of tea used the Sun, a fossil fuel and hydropower. If she boils only the water she needs, less energy is used.",
+      "si": "කුමාරන් තම තේ කෝප්පයේ ශක්තිය ලැබුණු මඟ සොයයි. පළමු පියවර: නුවරඑළියේ තේ පඳුරු වැඩුණේ හිරු එළියෙනි. දෙවන පියවර: ලොරියක් තේ නගරයට ගෙන ආවේ ඩීසල්වලිනි. ඩීසල් ෆොසිල ඉන්ධනයකි. තුන්වන පියවර: අම්මා විදුලි කේතලයෙන් වතුර උණු කළා ය. ඒ විදුලියෙන් කොටසක් ලැබුණේ ඉහළ සිට ගලා එන ජලයෙනි. ඒ නිසා එක තේ කෝප්පයකට හිරු එළිය, ෆොසිල ඉන්ධන හා ජල විදුලිය යෙදී ඇත. අවශ්‍ය තරමට පමණක් වතුර උණු කළොත් වැය වන ශක්තිය අඩු වේ.",
+      "ta": "குமரன் தனது தேநீர்க் கோப்பைக்குச் சக்தி வந்த வழியைத் தேடுகிறான். முதலாம் படி: நுவரெலியாவில் தேயிலைச் செடிகள் சூரிய ஒளியால் வளர்ந்தன. இரண்டாம் படி: ஒரு லொறி டீசலைப் பயன்படுத்தித் தேயிலையை நகரத்துக்குக் கொண்டு வந்தது. டீசல் ஒரு சுவட்டு எரிபொருள். மூன்றாம் படி: அம்மா மின்கேத்தலில் நீரைக் கொதிக்க வைத்தார். அந்த மின்சாரத்தின் ஒரு பகுதி மேலிருந்து பாயும் நீரிலிருந்து கிடைத்தது. ஆகவே ஒரு கோப்பைத் தேநீருக்குச் சூரியன், சுவட்டு எரிபொருள், நீர்மின்சாரம் ஆகியவை பயன்பட்டுள்ளன. தேவையான அளவு நீரை மட்டும் கொதிக்க வைத்தால் குறைந்த சக்தியே செலவாகும்."
+    },
+    "checks": [
+      {
+        "question": {
+          "en": "What is energy?",
+          "si": "ශක්තිය යනු කුමක්ද?",
+          "ta": "சக்தி என்றால் என்ன?"
+        },
+        "answer": {
+          "en": "Energy is the ability to do work.",
+          "si": "ශක්තිය යනු කාර්යය කිරීමේ හැකියාවයි.",
+          "ta": "சக்தி என்பது வேலை செய்யும் ஆற்றல்."
+        },
+        "hint": {
+          "en": "What can you do after a good meal that you could not do when you are tired and hungry?",
+          "si": "හොඳින් ආහාර ගත් පසු ඔබට කළ හැකි, බඩගිනි වී වෙහෙසට පත් විට කළ නොහැකි දේ මොනවාද?",
+          "ta": "நன்றாகச் சாப்பிட்ட பின் செய்யக்கூடிய, பசியுடன் களைத்திருக்கும்போது செய்ய முடியாதது என்ன?"
+        }
+      },
+      {
+        "question": {
+          "en": "Sort these into renewable and non-renewable: wind, coal, sunlight, petroleum.",
+          "si": "මේවා පුනර්ජනනීය හා පුනර්ජනනීය නොවන ලෙස වර්ග කරන්න: සුළඟ, ගල් අඟුරු, හිරු එළිය, ඛනිජ තෙල්.",
+          "ta": "இவற்றைப் புதுப்பிக்கத்தக்கவை, புதுப்பிக்க முடியாதவை என வகைப்படுத்துங்கள்: காற்று, நிலக்கரி, சூரிய ஒளி, பெற்றோலியம்."
+        },
+        "answer": {
+          "en": "Wind and sunlight are renewable. Coal and petroleum are non-renewable.",
+          "si": "සුළඟ හා හිරු එළිය පුනර්ජනනීය ය. ගල් අඟුරු හා ඛනිජ තෙල් පුනර්ජනනීය නොවේ.",
+          "ta": "காற்றும் சூரிய ஒளியும் புதுப்பிக்கத்தக்கவை. நிலக்கரியும் பெற்றோலியமும் புதுப்பிக்க முடியாதவை."
+        },
+        "hint": {
+          "en": "Which two were made from living things buried long, long ago?",
+          "si": "බොහෝ කලකට පෙර වැළලුණු ජීවීන්ගෙන් සෑදුණේ කුමන දෙකද?",
+          "ta": "நீண்ட காலத்துக்கு முன் புதைந்த உயிரங்கிகளிலிருந்து உருவானவை எந்த இரண்டு?"
+        }
+      },
+      {
+        "question": {
+          "en": "Why does blowing wind need the Sun?",
+          "si": "සුළං හැමීමට සූර්යයා අවශ්‍ය වන්නේ ඇයි?",
+          "ta": "காற்று வீசுவதற்குச் சூரியன் ஏன் தேவை?"
+        },
+        "answer": {
+          "en": "The Sun warms the air, and this makes the air move as wind.",
+          "si": "සූර්යයා වාතය රත් කරයි. ඒ නිසා වාතය චලනය වී සුළඟක් හමයි.",
+          "ta": "சூரியன் காற்றைச் சூடாக்குகிறது. அதனால் காற்று அசைந்து வீசுகிறது."
+        },
+        "hint": {
+          "en": "Think about what sunshine does to the air.",
+          "si": "හිරු එළිය නිසා වාතයට සිදු වන දේ ගැන සිතන්න.",
+          "ta": "சூரிய ஒளி காற்றுக்கு என்ன செய்கிறது என்று நினைத்துப் பாருங்கள்."
+        }
+      }
+    ],
+    "mistake": {
+      "en": "Many people say petroleum came from dinosaurs. That is a fun story, but it is not right. Petroleum formed mostly from very tiny living things in ancient seas. Coal formed mostly from ancient plants.",
+      "si": "ඛනිජ තෙල් සෑදුණේ ඩයිනෝසරයන්ගෙන් යැයි බොහෝ අය කියති. එය රසවත් කතාවක් වුවත් නිවැරදි නැත. ඛනිජ තෙල් වැඩි වශයෙන් සෑදුණේ අතීත මුහුදේ සිටි ඉතා කුඩා ජීවීන්ගෙනි. ගල් අඟුරු වැඩි වශයෙන් සෑදුණේ අතීත ශාකවලිනි.",
+      "ta": "பெற்றோலியம் டைனோசர்களிலிருந்து வந்தது என்று பலர் சொல்வார்கள். அது சுவையான கதை, ஆனால் சரியல்ல. பெற்றோலியம் பெரும்பாலும் பழங்காலக் கடல்களில் வாழ்ந்த மிகச் சிறிய உயிரங்கிகளிலிருந்து உருவானது. நிலக்கரி பெரும்பாலும் பழங்காலத் தாவரங்களிலிருந்து உருவானது."
+    },
+    "keywords": {
+      "en": [
+        "energy",
+        "energy sources",
+        "work",
+        "sun energy",
+        "biomass",
+        "fossil fuel",
+        "fossil fuels",
+        "coal",
+        "petroleum",
+        "renewable",
+        "non-renewable",
+        "wind power",
+        "geothermal",
+        "nuclear",
+        "tidal"
+      ],
+      "si": [
+        "ශක්තිය",
+        "ශක්ති ප්‍රභව",
+        "කාර්යය",
+        "සූර්ය ශක්තිය",
+        "ජෛව ස්කන්ධ",
+        "ෆොසිල ඉන්ධන",
+        "ගල් අඟුරු",
+        "ඛනිජ තෙල්",
+        "පුනර්ජනනීය",
+        "සුළං බලය",
+        "භූ තාපය",
+        "න්‍යෂ්ටික",
+        "වඩදිය බාදිය",
+        "shakthiya"
+      ],
+      "ta": [
+        "சக்தி",
+        "சக்தி முதல்",
+        "சக்தி முதல்கள்",
+        "வேலை",
+        "சூரிய சக்தி",
+        "உயிர்த்திணிவு",
+        "சுவட்டு எரிபொருள்",
+        "நிலக்கரி",
+        "பெற்றோலியம்",
+        "புதுப்பிக்கத்தக்க",
+        "காற்றுச் சக்தி",
+        "புவிவெப்பம்",
+        "கருச்சக்தி",
+        "வற்றுப்பெருக்கு"
+      ]
+    }
+  },
+  {
+    "conceptId": "s6-light-vision",
+    "goal": {
+      "en": "Say what we need to see an object, sort objects and materials by how they behave with light, and explain rays, beams and uses of light.",
+      "si": "වස්තුවක් දැකීමට අවශ්‍ය දේ කීම, ආලෝකය අනුව වස්තු හා ද්‍රව්‍ය වර්ග කිරීම සහ ආලෝක කිරණ, ආලෝක කදම්බ හා ආලෝකයේ භාවිත පැහැදිලි කිරීම.",
+      "ta": "ஒரு பொருளைப் பார்க்கத் தேவையானவற்றைக் கூறி, ஒளிக்கு ஏற்பப் பொருள்களை வகைப்படுத்தி, ஒளிக்கதிர், ஒளிக்கற்றை, ஒளியின் பயன்கள் ஆகியவற்றை விளக்குதல்."
+    },
+    "parts": [
+      {
+        "say": {
+          "en": "At night the power goes off, and you cannot see your book. Someone lights a torch, and there it is. The book was there all the time. To see an object we need light, and eyes that work. Light from the object must come into our eyes. Our eyes do not send out light.",
+          "si": "රෑ විදුලිය විසන්ධි වේ. ඔබේ පොත ඔබට පෙනෙන්නේ නැත. විදුලි පන්දමක් දැල්වූ විට පොත පෙනේ. පොත තිබුණේ එතැනම ය. වස්තුවක් දැකීමට ආලෝකය ද හොඳින් ක්‍රියා කරන ඇස් ද අවශ්‍ය ය. වස්තුවෙන් එන ආලෝකය අපේ ඇසට ඇතුළු විය යුතු ය. අපේ ඇස්වලින් ආලෝකය පිට වන්නේ නැත.",
+          "ta": "இரவில் மின்சாரம் தடைப்படுகிறது. உங்கள் புத்தகம் தெரியவில்லை. மின்சூள் ஒன்றை ஒளிரச் செய்ததும் புத்தகம் தெரிகிறது. புத்தகம் அங்கேயேதான் இருந்தது. ஒரு பொருளைப் பார்க்க ஒளியும் நன்றாக இயங்கும் கண்களும் தேவை. பொருளிலிருந்து வரும் ஒளி எமது கண்ணுக்குள் செல்ல வேண்டும். எமது கண்களிலிருந்து ஒளி வெளிவருவதில்லை."
+        }
+      },
+      {
+        "say": {
+          "en": "Objects that give out their own light are luminous. The Sun, a flame, a lit bulb and a firefly are luminous. Objects that do not make their own light are non-luminous, like a book, a wall and the Moon. We see them because light from a source bounces off them. Never look straight at the Sun. It can harm your eyes for ever.",
+          "si": "තමන්ගේම ආලෝකය නිකුත් කරන දේ දීප්ත වස්තු ය. සූර්යයා, ගිනි දැල්ල, දැල්වෙන බල්බය හා කණාමැදිරියා දීප්ත ය. තමන්ගේම ආලෝකයක් නිකුත් නොකරන පොත, බිත්තිය හා සඳ අදීප්ත ය. ඒවා අපට පෙනෙන්නේ ආලෝක ප්‍රභවයකින් වැටෙන ආලෝකය ඒවායේ වැදී එන නිසා ය. කිසි විටෙක කෙළින්ම සූර්යයා දෙස බලන්න එපා. එයින් ඔබේ ඇස්වලට සදාකාලික හානියක් විය හැකි ය.",
+          "ta": "தமது சொந்த ஒளியைத் தருபவை ஒளிரும் பொருள்கள். சூரியன், தீச்சுவாலை, எரியும் மின்குமிழ், மின்மினி ஆகியவை ஒளிரும் பொருள்கள். சொந்த ஒளியைத் தராத புத்தகம், சுவர், சந்திரன் ஆகியவை ஒளிராப் பொருள்கள். ஓர் ஒளிமுதலின் ஒளி அவற்றில் பட்டு வருவதால் அவை தெரிகின்றன. சூரியனை ஒருபோதும் நேராகப் பார்க்க வேண்டாம். அது கண்களை நிரந்தரமாகப் பாதிக்கலாம்."
+        },
+        "show": "Luminous · දීප්ත · ஒளிரும் | Non-luminous · අදීප්ත · ஒளிராத"
+      },
+      {
+        "say": {
+          "en": "Hold different things in front of a torch. Clear glass lets light through, and you can see clearly through it. It is transparent. Oiled paper lets some light through, but you cannot see clearly. It is translucent. Thick cardboard lets no light through. It is opaque, and it makes a dark shadow.",
+          "si": "විවිධ දේවල් විදුලි පන්දමක් ඉදිරියේ අල්ලා බලන්න. පැහැදිලි වීදුරු තුළින් ආලෝකය ගමන් කරයි. එතුළින් පැහැදිලිව පෙනේ. එය පාරදෘශ්‍ය ය. තෙල් ගෑ කඩදාසියක් තුළින් ආලෝකයෙන් කොටසක් ගමන් කරයි. එහෙත් පැහැදිලිව පෙනෙන්නේ නැත. එය පාරභාසක ය. ඝන කාඩ්බෝඩ් තුළින් ආලෝකය ගමන් කරන්නේ නැත. එය පාරාන්ධ ය. එයින් අඳුරු සෙවණැල්ලක් ඇති වේ.",
+          "ta": "பல பொருள்களை ஒரு மின்சூளின் முன் பிடித்துப் பாருங்கள். தெளிவான கண்ணாடியூடாக ஒளி செல்லும். அதனூடாகத் தெளிவாகப் பார்க்கலாம். அது ஒளி ஊடுபுகவிடும் பொருள். எண்ணெய் பூசிய தாளூடாகச் சிறிது ஒளி செல்லும், ஆனால் தெளிவாகத் தெரியாது. அது ஒளி கசியவிடும் பொருள். தடித்த அட்டையூடாக ஒளி செல்லாது. அது ஒளி ஊடுபுகவிடாப் பொருள். அதனால் இருண்ட நிழல் உண்டாகும்."
+        }
+      },
+      {
+        "say": {
+          "en": "Light travels in straight lines. We draw one path of light as a straight line with an arrow. That is a light ray. Many rays together make a light beam, like the light from a torch or a lighthouse. You can sometimes see sunbeams in a dusty or smoky room, because the tiny bits in the air catch the light.",
+          "si": "ආලෝකය ගමන් කරන්නේ සරල රේඛාවලිනි. ආලෝකය යන එක් මඟක් අපි ඊතලයක් සහිත සරල රේඛාවකින් අඳිමු. එය ආලෝක කිරණයකි. කිරණ රැසක් එක් වූ විට ආලෝක කදම්බයක් සෑදේ. විදුලි පන්දමක හා ප්‍රදීපාගාරයක ආලෝකය උදාහරණ ය. දූවිලි හෝ දුම් ඇති කාමරයක හිරු එළියේ කදම්බ පෙනෙන්නේ වාතයේ ඇති කුඩා අංශුවල ආලෝකය වැදෙන නිසා ය.",
+          "ta": "ஒளி நேர்கோட்டில் செல்லும். ஒளி செல்லும் ஒரு பாதையை அம்புக்குறியுடன் கூடிய நேர்கோடாக வரைகிறோம். அது ஒளிக்கதிர். பல கதிர்கள் சேர்ந்தால் ஒளிக்கற்றை உண்டாகும். மின்சூளினதும் வெளிச்சவீட்டினதும் ஒளி இதற்கு உதாரணம். தூசு அல்லது புகையுள்ள அறையில் சூரிய ஒளிக்கற்றை தெரியும். காற்றிலுள்ள சிறிய துணிக்கைகளில் ஒளி படுவதே காரணம்."
+        },
+        "show": "Ray · ආලෝක කිරණය · ஒளிக்கதிர் → | Beam · ආලෝක කදම්බය · ஒளிக்கற்றை ⇉"
+      },
+      {
+        "say": {
+          "en": "We use light every day. It helps us see and read. Traffic lights and lighthouses send signals with light. Doctors use a small light to look into ears and throats, and special laser light for some eye treatments. Green plants need light to make food. Never shine a laser or a strong torch into anyone's eyes.",
+          "si": "අපි දිනපතා ආලෝකය භාවිත කරමු. එය දැකීමට හා කියවීමට උදව් වේ. මාර්ග සංඥා එළි හා ප්‍රදීපාගාර ආලෝකයෙන් සංඥා දෙයි. වෛද්‍යවරු කුඩා එළියකින් කන හා උගුර පරීක්ෂා කරති. සමහර ඇස් ප්‍රතිකාරවලට විශේෂ ලේසර් ආලෝකය යොදා ගනිති. හරිත ශාකවලට ආහාර නිපදවීමට ආලෝකය අවශ්‍ය ය. ලේසර් එළියක් හෝ තද එළියක් කිසිවෙකුගේ ඇස්වලට එල්ල කරන්න එපා.",
+          "ta": "நாம் தினமும் ஒளியைப் பயன்படுத்துகிறோம். அது பார்க்கவும் வாசிக்கவும் உதவுகிறது. வீதிச் சமிக்ஞை விளக்குகளும் வெளிச்சவீடுகளும் ஒளியால் சைகை தருகின்றன. வைத்தியர்கள் சிறிய ஒளியால் காதையும் தொண்டையையும் பரிசோதிக்கிறார்கள். சில கண் சிகிச்சைகளுக்கு விசேட லேசர் ஒளியைப் பயன்படுத்துகிறார்கள். பச்சைத் தாவரங்களுக்கு உணவு தயாரிக்க ஒளி தேவை. லேசர் ஒளியையோ கடும் ஒளியையோ எவருடைய கண்களிலும் பாய்ச்ச வேண்டாம்."
+        }
+      }
+    ],
+    "example": {
+      "en": "Nethmi and Imran show that light travels in straight lines. Step one: they cut three cards of the same size and make a small hole in the middle of each. Step two: they stand the cards in a row, with the holes in one straight line. Step three: they shine a torch through the first hole on to a wall. A spot of light reaches the wall. Step four: they move the middle card a little to one side. The spot disappears. The light did not bend around the card. So it travels in a straight line.",
+      "si": "නෙත්මි හා ඉම්රාන් ආලෝකය සරල රේඛාවලින් යන බව පෙන්වති. පළමු පියවර: එකම ප්‍රමාණයේ කාඩ්පත් තුනක් කපා එක එකක මැද කුඩා සිදුරක් සාදති. දෙවන පියවර: සිදුරු එකම සරල රේඛාවක තිබෙන සේ කාඩ්පත් පේළියට තබති. තුන්වන පියවර: පළමු සිදුර හරහා බිත්තියට විදුලි පන්දමක් එල්ල කරති. බිත්තියේ ආලෝක ලපයක් පෙනේ. හතරවන පියවර: මැද කාඩ්පත ටිකක් පැත්තකට ගනිති. ආලෝක ලපය නැති වේ. ආලෝකය කාඩ්පත වටා නැමී ගියේ නැත. ඒ නිසා ආලෝකය ගමන් කරන්නේ සරල රේඛාවලිනි.",
+      "ta": "நெத்மியும் இம்ரானும் ஒளி நேர்கோட்டில் செல்வதைக் காட்டுகிறார்கள். முதலாம் படி: ஒரே அளவான மூன்று அட்டைகளை வெட்டி, ஒவ்வொன்றின் நடுவிலும் சிறு துளை இடுகிறார்கள். இரண்டாம் படி: துளைகள் ஒரே நேர்கோட்டில் வரும்படி அட்டைகளை வரிசையாக நிறுத்துகிறார்கள். மூன்றாம் படி: முதல் துளையூடாகச் சுவரை நோக்கி மின்சூளை ஒளிரச் செய்கிறார்கள். சுவரில் ஒளிப்புள்ளி தெரிகிறது. நான்காம் படி: நடு அட்டையைச் சிறிது பக்கமாக நகர்த்துகிறார்கள். ஒளிப்புள்ளி மறைகிறது. ஒளி அட்டையைச் சுற்றி வளைந்து செல்லவில்லை. ஆகவே ஒளி நேர்கோட்டில் செல்கிறது."
+    },
+    "checks": [
+      {
+        "question": {
+          "en": "What two things do we need to see an object?",
+          "si": "වස්තුවක් දැකීමට අපට අවශ්‍ය දේවල් දෙක මොනවාද?",
+          "ta": "ஒரு பொருளைப் பார்க்க எமக்குத் தேவையான இரண்டும் எவை?"
+        },
+        "answer": {
+          "en": "Light, and eyes that work. Light from the object must enter our eyes.",
+          "si": "ආලෝකය හා හොඳින් ක්‍රියා කරන ඇස්. වස්තුවෙන් එන ආලෝකය ඇසට ඇතුළු විය යුතු ය.",
+          "ta": "ஒளியும் நன்றாக இயங்கும் கண்களும். பொருளிலிருந்து வரும் ஒளி கண்ணுக்குள் செல்ல வேண்டும்."
+        },
+        "hint": {
+          "en": "Think of a dark room, and then think of closing your eyes.",
+          "si": "අඳුරු කාමරයක් ගැන සිතන්න. ඊළඟට ඇස් වසා ගැනීම ගැන සිතන්න.",
+          "ta": "ஓர் இருண்ட அறையை நினைத்துப் பாருங்கள். பின்னர் கண்களை மூடுவதை நினைத்துப் பாருங்கள்."
+        }
+      },
+      {
+        "question": {
+          "en": "Is oiled paper transparent, translucent or opaque? Why?",
+          "si": "තෙල් ගෑ කඩදාසියක් පාරදෘශ්‍යද, පාරභාසකද, පාරාන්ධද? ඒ ඇයි?",
+          "ta": "எண்ணெய் பூசிய தாள் ஒளியை ஊடுபுகவிடுமா, கசியவிடுமா, ஊடுபுகவிடாதா? ஏன்?"
+        },
+        "answer": {
+          "en": "It is translucent. Some light comes through, but we cannot see clearly through it.",
+          "si": "එය පාරභාසක ය. ආලෝකයෙන් කොටසක් ගමන් කරයි. එහෙත් එතුළින් පැහැදිලිව පෙනෙන්නේ නැත.",
+          "ta": "அது ஒளியைக் கசியவிடும். சிறிது ஒளி செல்லும், ஆனால் அதனூடாகத் தெளிவாகப் பார்க்க முடியாது."
+        },
+        "hint": {
+          "en": "Does light come through? Can you read a book through it?",
+          "si": "ආලෝකය එතුළින් එනවාද? එතුළින් පොතක් කියවිය හැකිද?",
+          "ta": "ஒளி அதனூடாக வருகிறதா? அதனூடாக ஒரு புத்தகத்தை வாசிக்க முடியுமா?"
+        }
+      },
+      {
+        "question": {
+          "en": "What is the difference between a light ray and a light beam?",
+          "si": "ආලෝක කිරණයක් හා ආලෝක කදම්බයක් අතර වෙනස කුමක්ද?",
+          "ta": "ஒளிக்கதிருக்கும் ஒளிக்கற்றைக்கும் உள்ள வேறுபாடு என்ன?"
+        },
+        "answer": {
+          "en": "A ray shows one straight path of light. A beam is many rays together.",
+          "si": "කිරණයක් ආලෝකය යන එක් සරල මඟක් පෙන්වයි. කදම්බයක් යනු කිරණ රැසක එකතුවකි.",
+          "ta": "கதிர் என்பது ஒளி செல்லும் ஒரு நேர்ப்பாதையைக் காட்டும். கற்றை என்பது பல கதிர்களின் சேர்க்கை."
+        },
+        "hint": {
+          "en": "Think of one thread, and then a bundle of threads.",
+          "si": "එක නූලක් ගැන සිතන්න. ඊළඟට නූල් මිටියක් ගැන සිතන්න.",
+          "ta": "ஒரு நூலை நினைத்துப் பாருங்கள். பின்னர் ஒரு நூல் கட்டை நினைத்துப் பாருங்கள்."
+        }
+      }
+    ],
+    "mistake": {
+      "en": "The Moon looks very bright, so many children say it makes its own light. It is easy to think so. In fact the Moon is non-luminous. We see it because sunlight falls on it and bounces to our eyes.",
+      "si": "සඳ ඉතා දීප්තිමත් ලෙස පෙනේ. ඒ නිසා සඳ තමන්ගේම ආලෝකය නිකුත් කරන බව බොහෝ ළමයි සිතති. එසේ සිතීම පහසු ය. ඇත්තෙන්ම සඳ අදීප්ත වස්තුවකි. සඳ අපට පෙනෙන්නේ හිරු එළිය සඳ මත වැදී අපේ ඇසට එන නිසා ය.",
+      "ta": "சந்திரன் மிகவும் பிரகாசமாகத் தெரிவதால் அது தானே ஒளி தருகிறது என்று பல பிள்ளைகள் நினைப்பதுண்டு. அப்படி நினைப்பது இயல்பு. உண்மையில் சந்திரன் ஓர் ஒளிராப் பொருள். சூரிய ஒளி அதில் பட்டு எமது கண்ணுக்கு வருவதால் அது தெரிகிறது."
+    },
+    "keywords": {
+      "en": [
+        "light",
+        "vision",
+        "see",
+        "eyes",
+        "light ray",
+        "light beam",
+        "luminous",
+        "non-luminous",
+        "transparent",
+        "translucent",
+        "opaque",
+        "shadow",
+        "straight line",
+        "moon light",
+        "source of light"
+      ],
+      "si": [
+        "ආලෝකය",
+        "එළිය",
+        "පෙනීම",
+        "දෘෂ්ටිය",
+        "ඇස",
+        "ආලෝක කිරණය",
+        "ආලෝක කදම්බය",
+        "දීප්ත",
+        "අදීප්ත",
+        "පාරදෘශ්‍ය",
+        "පාරභාසක",
+        "පාරාන්ධ",
+        "සෙවණැල්ල",
+        "සඳ එළිය",
+        "alokaya"
+      ],
+      "ta": [
+        "ஒளி",
+        "வெளிச்சம்",
+        "பார்வை",
+        "கண்",
+        "ஒளிக்கதிர்",
+        "ஒளிக்கற்றை",
+        "ஒளிரும் பொருள்",
+        "ஒளிராப் பொருள்",
+        "ஒளி ஊடுபுகவிடும்",
+        "ஒளி கசியவிடும்",
+        "ஒளி ஊடுபுகவிடா",
+        "நிழல்",
+        "நேர்கோடு",
+        "சந்திரன்",
+        "oli kathir"
+      ]
+    }
+  },
+  {
+    "conceptId": "s6-sound-hearing",
+    "goal": {
+      "en": "Explain that sound comes from vibrations and is sensed by the ear, and sort sounds as natural or artificial, music or noise.",
+      "si": "ශබ්දය ඇති වන්නේ කම්පනවලින් බවත් කනෙන් ඇසෙන බවත් පැහැදිලි කිරීම සහ ශබ්ද ස්වාභාවික හා කෘත්‍රිම, සංගීතය හා ඝෝෂා ලෙස වර්ග කිරීම.",
+      "ta": "ஒலி அதிர்வுகளால் உண்டாகி செவியால் உணரப்படுவதை விளக்கி, ஒலிகளை இயற்கை, செயற்கை எனவும் இசை, சத்தம் எனவும் வகைப்படுத்தல்."
+    },
+    "parts": [
+      {
+        "say": {
+          "en": "Close your eyes and listen for a moment. You may hear a bird, a bus, or a friend's voice. Sound is what we sense with our ears. The ear is the sense organ for hearing. The part you can see helps to gather sound and guide it inside.",
+          "si": "ඇස් වසා මොහොතක් සවන් දෙන්න. කුරුල්ලෙකුගේ හඬක්, බස් රථයක හඬක් හෝ යහළුවෙකුගේ කටහඬක් ඔබට ඇසෙනු ඇත. ශබ්දය යනු අපට කනෙන් දැනෙන දෙයයි. ඇසීමට උපකාරී වන සංවේද ඉන්ද්‍රිය කනයි. පිටතින් පෙනෙන කොටස ශබ්දය එකතු කර කන තුළට යොමු කිරීමට උදව් වේ.",
+          "ta": "கண்களை மூடிச் சிறிது நேரம் கேளுங்கள். ஒரு பறவையின் ஒலி, பேருந்தின் ஒலி அல்லது ஒரு நண்பரின் குரல் கேட்கலாம். ஒலி என்பது எமது செவியால் உணர்வது. கேட்டலுக்கான புலனங்கம் செவி. வெளியே தெரியும் பகுதி ஒலியைச் சேர்த்துச் செவிக்குள் அனுப்ப உதவுகிறது."
+        }
+      },
+      {
+        "say": {
+          "en": "Put your fingers softly on your throat, close your lips and hum. Can you feel a tiny shaking? That quick shaking to and fro is called vibration. Every sound begins with something vibrating. The vibration travels through the air to your ears. When the vibration stops, no more sound is made.",
+          "si": "ඇඟිලි සෙමින් උගුර මත තබා, කට වසා ම් යන හඬ නගන්න. කුඩා දෙදරීමක් දැනෙනවාද? ඒ වේගයෙන් එහා මෙහා වීම කම්පනය ලෙස හඳුන්වයි. සෑම ශබ්දයක්ම ආරම්භ වන්නේ යමක් කම්පනය වීමෙනි. ඒ කම්පනය වාතය හරහා ඔබේ කනට එයි. කම්පනය නැවතුණු විට ශබ්දය ඇති වීම ද නවතියි.",
+          "ta": "விரல்களை மெதுவாகத் தொண்டையில் வைத்து, வாயை மூடி ம் என்று ஒலி எழுப்புங்கள். சிறிய நடுக்கத்தை உணர முடிகிறதா? அந்த வேகமான முன்பின் அசைவு அதிர்வு எனப்படும். ஒவ்வோர் ஒலியும் ஏதோ ஒன்று அதிர்வதால் தொடங்குகிறது. அந்த அதிர்வு காற்றினூடாக உங்கள் செவிக்கு வருகிறது. அதிர்வு நின்றால் ஒலி உண்டாவதும் நின்றுவிடும்."
+        },
+        "show": "Vibration · කම්පනය · அதிர்வு"
+      },
+      {
+        "say": {
+          "en": "Some sounds come from nature. Thunder, falling rain, sea waves, a frog and a koel make natural sounds. Other sounds come from things that people make. A train horn, a school bell and a phone make artificial sounds.",
+          "si": "සමහර ශබ්ද ස්වභාවධර්මයෙන් ලැබේ. ගිගුරුම් හඬ, වැස්ස, මුහුදු රළ, ගෙම්බා හා කොහා නගන හඬ ස්වාභාවික ශබ්ද ය. තවත් ශබ්ද ලැබෙන්නේ මිනිසුන් සෑදූ දේවලිනි. දුම්රිය නළාව, පාසල් සීනුව හා දුරකථනය නගන හඬ කෘත්‍රිම ශබ්ද ය.",
+          "ta": "சில ஒலிகள் இயற்கையிலிருந்து வருகின்றன. இடி, மழை, கடல் அலை, தவளை, குயில் ஆகியவற்றின் ஒலி இயற்கை ஒலி. வேறு சில ஒலிகள் மனிதர் உருவாக்கிய பொருள்களிலிருந்து வருகின்றன. புகையிரத ஊதுகுழல், பாடசாலை மணி, தொலைபேசி ஆகியவற்றின் ஒலி செயற்கை ஒலி."
+        }
+      },
+      {
+        "say": {
+          "en": "Music is sound made in an orderly, rhythmic way, like a song or the beat of a drum. It is usually pleasant to hear. Noise is sound without order, or sound that disturbs us, like many horns in a traffic jam. Even music becomes a disturbance when it is too loud for others. Very loud sound can harm hearing.",
+          "si": "සංගීතය යනු රිද්මයකට, පිළිවෙළකට නැගෙන ශබ්දයයි. ගීතයක් හා බෙර පදයක් උදාහරණ ය. එය බොහෝ විට අසන්නට මිහිරි ය. ඝෝෂාව යනු පිළිවෙළක් නැති හෝ අපට කරදරයක් වන ශබ්දයයි. වාහන තදබදයක නළා හඬ උදාහරණයකි. සංගීතය වුවත් ඕනෑවට වඩා සැර නම් අන් අයට කරදරයකි. ඉතා සැර ශබ්දයෙන් ඇසීමට හානි විය හැකි ය.",
+          "ta": "இசை என்பது ஒழுங்காகவும் தாளத்தோடும் எழுப்பப்படும் ஒலி. பாடலும் மேளத்தின் தாளமும் உதாரணங்கள். அது பெரும்பாலும் கேட்க இனிமையாக இருக்கும். சத்தம் என்பது ஒழுங்கில்லாத அல்லது எம்மைத் தொந்தரவு செய்யும் ஒலி. வாகன நெரிசலில் கேட்கும் பல ஊதுகுழல்களின் ஒலி உதாரணம். இசையும் மிகவும் உரத்து ஒலித்தால் மற்றவர்களுக்குத் தொந்தரவு. மிக உரத்த ஒலி கேட்டலைப் பாதிக்கலாம்."
+        }
+      },
+      {
+        "say": {
+          "en": "Musical instruments vibrate in different ways. In a violin or a veena, strings vibrate. In a drum, a stretched skin vibrates. In a flute, the air inside vibrates. In a bell or a pair of cymbals, the metal itself vibrates.",
+          "si": "සංගීත භාණ්ඩ කම්පනය වන්නේ විවිධ ආකාරවලටයි. වයලීනයේ හා වීණාවේ තත් කම්පනය වේ. බෙරයේ ඇද බැඳි සම කම්පනය වේ. බටනළාවේ ඇතුළත ඇති වාතය කම්පනය වේ. සීනුවේ හා තාලම්පොටේ ලෝහයම කම්පනය වේ.",
+          "ta": "இசைக்கருவிகள் வெவ்வேறு முறைகளில் அதிர்கின்றன. வயலினிலும் வீணையிலும் நரம்புகள் அதிர்கின்றன. மேளத்தில் இழுத்துக் கட்டிய தோல் அதிர்கிறது. புல்லாங்குழலில் உள்ளே இருக்கும் காற்று அதிர்கிறது. மணியிலும் தாளத்திலும் உலோகமே அதிர்கிறது."
+        }
+      }
+    ],
+    "example": {
+      "en": "Shane makes a small box guitar. Step one: he takes a strong empty box without a lid. Step two: he stretches three rubber bands around it, one thick and two thin. Step three: he keeps the box away from his face and plucks each band gently. He sees the band shaking and hears a sound. Step four: he touches the band to stop it. The sound stops at once. So the vibrating band makes the sound. The thick band and the thin bands sound different.",
+      "si": "ෂේන් කුඩා පෙට්ටි ගිටාරයක් සාදයි. පළමු පියවර: පියන නැති ශක්තිමත් හිස් පෙට්ටියක් ගනියි. දෙවන පියවර: එය වටා රබර් පටි තුනක් අඳියි. එකක් මහත ය, දෙකක් සිහින් ය. තුන්වන පියවර: පෙට්ටිය මුහුණෙන් ඈත් කර තබා එක් එක් පටිය සෙමින් ඇද අත්හරියි. පටිය කම්පනය වන අයුරු ඔහු දකියි. ශබ්දයක් ද ඇසේ. හතරවන පියවර: පටිය අතින් අල්ලා නවත්වයි. ශබ්දය ද වහාම නවතියි. ඒ නිසා ශබ්දය ඇති කරන්නේ කම්පනය වන පටියයි. මහත පටියේ හඬ හා සිහින් පටිවල හඬ එකිනෙකට වෙනස් ය.",
+      "ta": "ஷேன் சிறிய பெட்டி கிற்றார் ஒன்றைச் செய்கிறான். முதலாம் படி: மூடியில்லாத உறுதியான வெற்றுப் பெட்டி ஒன்றை எடுக்கிறான். இரண்டாம் படி: அதைச் சுற்றி மூன்று இறப்பர் வளையங்களை மாட்டுகிறான். ஒன்று தடித்தது, இரண்டு மெல்லியவை. மூன்றாம் படி: பெட்டியை முகத்திலிருந்து தூரமாக வைத்து ஒவ்வொரு வளையத்தையும் மெதுவாக மீட்டுகிறான். வளையம் அதிர்வதைக் காண்கிறான், ஒலியும் கேட்கிறது. நான்காம் படி: வளையத்தைத் தொட்டு நிறுத்துகிறான். உடனே ஒலியும் நிற்கிறது. ஆகவே அதிரும் வளையமே ஒலியை உண்டாக்குகிறது. தடித்த வளையத்தின் ஒலியும் மெல்லிய வளையங்களின் ஒலியும் வேறுபட்டவை."
+    },
+    "checks": [
+      {
+        "question": {
+          "en": "What must happen for a sound to begin?",
+          "si": "ශබ්දයක් ආරම්භ වීමට සිදු විය යුත්තේ කුමක්ද?",
+          "ta": "ஓர் ஒலி தொடங்க என்ன நடக்க வேண்டும்?"
+        },
+        "answer": {
+          "en": "Something must vibrate.",
+          "si": "යමක් කම්පනය විය යුතු ය.",
+          "ta": "ஏதாவது ஒன்று அதிர வேண்டும்."
+        },
+        "hint": {
+          "en": "What did you feel in your throat when you hummed?",
+          "si": "කට වසා ම් යන හඬ නැගූ විට ඔබේ උගුරේ දැනුණේ කුමක්ද?",
+          "ta": "வாயை மூடி ம் என்று ஒலி எழுப்பியபோது உங்கள் தொண்டையில் என்ன உணர்ந்தீர்கள்?"
+        }
+      },
+      {
+        "question": {
+          "en": "Which of these are natural sounds: thunder, a train horn, a koel calling, a phone ringing?",
+          "si": "මේවායින් ස්වාභාවික ශබ්ද මොනවාද: ගිගුරුම් හඬ, දුම්රිය නළා හඬ, කොහාගේ හඬ, දුරකථන හඬ?",
+          "ta": "இவற்றில் இயற்கை ஒலிகள் எவை: இடி, புகையிரத ஊதுகுழல், குயிலின் கூவல், தொலைபேசி மணி?"
+        },
+        "answer": {
+          "en": "Thunder and the koel calling. The other two come from things people made.",
+          "si": "ගිගුරුම් හඬ හා කොහාගේ හඬ. අනෙක් දෙක ලැබෙන්නේ මිනිසුන් සෑදූ දේවලිනි.",
+          "ta": "இடியும் குயிலின் கூவலும். மற்ற இரண்டும் மனிதர் உருவாக்கிய பொருள்களிலிருந்து வருகின்றன."
+        },
+        "hint": {
+          "en": "Which sounds could you hear in a forest with no people?",
+          "si": "මිනිසුන් නැති වනාන්තරයක ඔබට ඇසිය හැක්කේ කුමන ශබ්දද?",
+          "ta": "மனிதர் இல்லாத காட்டில் எந்த ஒலிகள் கேட்கும்?"
+        }
+      },
+      {
+        "question": {
+          "en": "What vibrates inside a flute when it is played?",
+          "si": "බටනළාවක් වාදනය කරන විට එය තුළ කම්පනය වන්නේ කුමක්ද?",
+          "ta": "புல்லாங்குழலை வாசிக்கும்போது அதன் உள்ளே எது அதிர்கிறது?"
+        },
+        "answer": {
+          "en": "The air inside the flute.",
+          "si": "බටනළාව තුළ ඇති වාතය.",
+          "ta": "புல்லாங்குழலின் உள்ளே இருக்கும் காற்று."
+        },
+        "hint": {
+          "en": "A flute has no strings and no skin. What does the player blow into it?",
+          "si": "බටනළාවේ තත් නැත, සමක් ද නැත. වාදකයා එයට පිඹින්නේ කුමක්ද?",
+          "ta": "புல்லாங்குழலில் நரம்பும் இல்லை, தோலும் இல்லை. வாசிப்பவர் அதனுள் எதை ஊதுகிறார்?"
+        }
+      }
+    ],
+    "mistake": {
+      "en": "Some children say a bell makes sound all by itself. We cannot always see the shaking, because it is so quick and small. Put a few grains of rice on a drum and tap it. The grains jump. They show you that the drum skin is vibrating.",
+      "si": "සීනුවක් නිකම්ම ශබ්දය ඇති කරන බව සමහර ළමයි කියති. කම්පනය ඉතා වේගවත් හා කුඩා නිසා හැම විටම එය පෙනෙන්නේ නැත. බෙරයක් මත හාල් ඇට කිහිපයක් තබා සෙමින් තට්ටු කරන්න. හාල් ඇට උඩ පනියි. බෙර සම කම්පනය වන බව එයින් පෙනේ.",
+      "ta": "ஒரு மணி தானாகவே ஒலி எழுப்புகிறது என்று சில பிள்ளைகள் சொல்வதுண்டு. அதிர்வு மிக வேகமாகவும் சிறிதாகவும் இருப்பதால் எப்போதும் கண்ணுக்குத் தெரியாது. ஒரு மேளத்தின் மேல் சில அரிசி மணிகளை வைத்து மெதுவாகத் தட்டுங்கள். அரிசி மணிகள் துள்ளும். மேளத்தின் தோல் அதிர்வதை அவை காட்டுகின்றன."
+    },
+    "keywords": {
+      "en": [
+        "sound",
+        "sounds",
+        "hearing",
+        "ear",
+        "ears",
+        "vibration",
+        "vibrations",
+        "vibrate",
+        "music",
+        "noise",
+        "natural sound",
+        "artificial sound",
+        "musical instrument",
+        "loud",
+        "drum"
+      ],
+      "si": [
+        "ශබ්දය",
+        "ශබ්ද",
+        "හඬ",
+        "සද්දේ",
+        "ඇසීම",
+        "ශ්‍රවණය",
+        "කන",
+        "කම්පනය",
+        "සංගීතය",
+        "ඝෝෂාව",
+        "ස්වාභාවික ශබ්ද",
+        "කෘත්‍රිම ශබ්ද",
+        "සංගීත භාණ්ඩ",
+        "බෙරය",
+        "shabdaya"
+      ],
+      "ta": [
+        "ஒலி",
+        "ஒலிகள்",
+        "கேட்டல்",
+        "செவி",
+        "காது",
+        "அதிர்வு",
+        "அதிர்வுகள்",
+        "இசை",
+        "சத்தம்",
+        "இயற்கை ஒலி",
+        "செயற்கை ஒலி",
+        "இசைக்கருவி",
+        "மேளம்",
+        "ஒலி முதல்",
+        "saththam"
+      ]
+    }
+  },
+  {
+    "conceptId": "s6-magnets",
+    "goal": {
+      "en": "Find what magnets attract, name their poles, and use attraction and repulsion to test for a magnet.",
+      "si": "චුම්බකයකට ආකර්ෂණය වන දේ සොයා ගැනීම, ධ්‍රැව නම් කිරීම සහ ආකර්ෂණය හා විකර්ෂණය යොදා චුම්බකයක් හඳුනා ගැනීම.",
+      "ta": "காந்தம் கவரும் பொருள்களைக் கண்டறிந்து, முனைவுகளைப் பெயரிட்டு, கவர்ச்சியையும் தள்ளுகையையும் பயன்படுத்திக் காந்தத்தை அடையாளம் காணுதல்."
+    },
+    "parts": [
+      {
+        "say": {
+          "en": "Have you seen a small magnet that holds a note on a metal cupboard? Bring a magnet near some small things. It pulls steel paper clips and iron nails. It does not pull paper, wood, plastic or rubber. This pull is called attraction.",
+          "si": "යකඩ අල්මාරියක කොළයක් රඳවා තබන කුඩා චුම්බකයක් ඔබ දැක තිබේද? චුම්බකයක් කුඩා දේවල් කිහිපයකට ළං කරන්න. එය වානේ කඩදාසි කටු හා යකඩ ඇණ තමන් දෙසට ඇද ගනියි. කඩදාසි, ලී, ප්ලාස්ටික් හා රබර් ඇද ගන්නේ නැත. මේ ඇද ගැනීම ආකර්ෂණය ලෙස හඳුන්වයි.",
+          "ta": "இரும்பு அலுமாரியில் ஒரு தாளைப் பிடித்து வைத்திருக்கும் சிறிய காந்தத்தைப் பார்த்திருக்கிறீர்களா? ஒரு காந்தத்தைச் சில சிறிய பொருள்களுக்கு அருகே கொண்டு வாருங்கள். அது உருக்குத் தாள்பிடிகளையும் இரும்பு ஆணிகளையும் இழுக்கும். தாள், மரம், பிளாஸ்டிக், இறப்பர் ஆகியவற்றை இழுக்காது. இந்த இழுத்தல் கவர்ச்சி எனப்படும்."
+        }
+      },
+      {
+        "say": {
+          "en": "Are all metals attracted to a magnet? No. Iron, nickel, cobalt and most kinds of steel are attracted. Copper, aluminium, gold and brass are not pulled. Try a clean aluminium foil and a steel spoon. Some steel spoons are not pulled, because there are different kinds of steel.",
+          "si": "සියලු ලෝහ චුම්බකයකට ආකර්ෂණය වෙනවාද? නැත. යකඩ, නිකල්, කොබෝල්ට් හා බොහෝ වානේ වර්ග ආකර්ෂණය වේ. තඹ, ඇලුමිනියම්, රත්‍රන් හා පිත්තල ආකර්ෂණය වන්නේ නැත. ඇලුමිනියම් කොළයක් හා වානේ හැන්දක් ළං කර බලන්න. වානේ වර්ග විවිධ නිසා සමහර වානේ හැඳි ආකර්ෂණය වන්නේ නැත.",
+          "ta": "எல்லா உலோகங்களும் காந்தத்தால் கவரப்படுமா? இல்லை. இரும்பு, நிக்கல், கோபால்ட், பெரும்பாலான உருக்கு வகைகள் கவரப்படும். செம்பு, அலுமினியம், தங்கம், பித்தளை ஆகியவை கவரப்படுவதில்லை. ஓர் அலுமினியத் தாளையும் ஓர் உருக்குக் கரண்டியையும் சோதித்துப் பாருங்கள். உருக்கில் பல வகைகள் இருப்பதால் சில உருக்குக் கரண்டிகள் கவரப்படுவதில்லை."
+        }
+      },
+      {
+        "say": {
+          "en": "Dip a bar magnet into a heap of paper clips. Most of them stick near the two ends. The magnet is strongest there. These places are called poles. Every magnet has a north pole and a south pole.",
+          "si": "දණ්ඩ චුම්බකයක් කඩදාසි කටු ගොඩකට දමා ගන්න. කටු වැඩිපුර ඇලෙන්නේ දෙකෙළවර අසල ය. චුම්බකයේ බලය වැඩිම එතැන ය. මේ ස්ථාන ධ්‍රැව ලෙස හඳුන්වයි. සෑම චුම්බකයකටම උත්තර ධ්‍රැවයක් හා දක්ෂිණ ධ්‍රැවයක් ඇත. ඒවා උතුරු ධ්‍රැවය හා දකුණු ධ්‍රැවය ලෙස ද හඳුන්වයි.",
+          "ta": "ஒரு சட்டக்காந்தத்தைத் தாள்பிடிக் குவியலில் இட்டு எடுங்கள். தாள்பிடிகள் பெரும்பாலும் இரண்டு முனைகளுக்கு அருகே ஒட்டியிருக்கும். அங்கேதான் காந்தம் மிக வலிமையாக இருக்கும். இந்த இடங்கள் முனைவுகள் எனப்படும். ஒவ்வொரு காந்தத்துக்கும் ஒரு வடமுனைவும் ஒரு தென்முனைவும் உண்டு."
+        },
+        "show": "N · S"
+      },
+      {
+        "say": {
+          "en": "Hang a bar magnet from a thread so that it can turn freely, far from other magnets and iron. It comes to rest pointing north and south. The end that points north is its north pole. A compass is a small magnet that turns like this. You can use a compass to find north, and then mark the poles of your magnet.",
+          "si": "දණ්ඩ චුම්බකයක් නිදහසේ කැරකෙන සේ නූලකින් එල්ලන්න. වෙනත් චුම්බක හා යකඩ ඈතින් තබන්න. එය නවතින්නේ උතුරු හා දකුණු දිශා ඔස්සේ ය. උතුර දෙසට හැරෙන කෙළවර උත්තර ධ්‍රැවයයි. මාලිමාව යනු මෙසේ කැරකෙන කුඩා චුම්බකයකි. මාලිමාවෙන් උතුරු දිශාව සොයා ඔබේ චුම්බකයේ ධ්‍රැව ලකුණු කළ හැකි ය.",
+          "ta": "ஒரு சட்டக்காந்தம் சுதந்திரமாகத் திரும்பும்படி நூலில் தொங்கவிடுங்கள். வேறு காந்தங்களும் இரும்பும் தூரத்தில் இருக்க வேண்டும். அது வடக்கு, தெற்குத் திசையில் ஓய்வுக்கு வரும். வடக்கை நோக்கும் முனை அதன் வடமுனைவு. திசைகாட்டி என்பது இவ்வாறு திரும்பும் சிறிய காந்தம். திசைகாட்டியால் வடக்கைக் கண்டறிந்து உங்கள் காந்தத்தின் முனைவுகளைக் குறிக்கலாம்."
+        },
+        "show": "N ↑ · S ↓"
+      },
+      {
+        "say": {
+          "en": "Now bring two magnets close. A north pole and a south pole pull together. Two north poles push apart. Two south poles push apart as well. This push is called repulsion. The rule is: unlike poles attract, and like poles repel.",
+          "si": "දැන් චුම්බක දෙකක් ළං කරන්න. උත්තර ධ්‍රැවයක් හා දක්ෂිණ ධ්‍රැවයක් එකිනෙක ඇද ගනියි. උත්තර ධ්‍රැව දෙකක් එකිනෙක ඈත් කරයි. දක්ෂිණ ධ්‍රැව දෙකක් ද එකිනෙක ඈත් කරයි. මෙසේ ඈත් කිරීම විකර්ෂණයයි. නීතිය මෙයයි. අසමාන ධ්‍රැව ආකර්ෂණය වේ. සමාන ධ්‍රැව විකර්ෂණය වේ.",
+          "ta": "இப்போது இரண்டு காந்தங்களை அருகே கொண்டு வாருங்கள். ஒரு வடமுனைவும் ஒரு தென்முனைவும் ஒன்றையொன்று இழுக்கும். இரண்டு வடமுனைவுகள் ஒன்றையொன்று தள்ளும். இரண்டு தென்முனைவுகளும் ஒன்றையொன்று தள்ளும். இவ்வாறு தள்ளுவது தள்ளுகை எனப்படும். விதி இதுதான். ஒவ்வாத முனைவுகள் கவரும். ஒத்த முனைவுகள் தள்ளும்."
+        },
+        "show": "N–N ← → · S–S ← → · N–S → ←"
+      },
+      {
+        "say": {
+          "en": "How can you tell a magnet from a plain piece of iron? Attraction is not enough, because a magnet also pulls iron. Look for repulsion. Only two magnets can push each other away. One safety rule: never put a magnet near your mouth or nose, and give small strong magnets to an adult. Swallowing them is very dangerous.",
+          "si": "චුම්බකයක් හා සාමාන්‍ය යකඩ කැබැල්ලක් වෙන් කර ගන්නේ කෙසේද? ආකර්ෂණය බැලීම මදි. චුම්බකයක් යකඩ ද ඇද ගන්නා නිසා ය. විකර්ෂණය බලන්න. එකිනෙක ඈත් කළ හැක්කේ චුම්බක දෙකකට පමණි. ආරක්ෂාවට එක නීතියක්. චුම්බක කට හෝ නාසය ළඟට ගන්න එපා. කුඩා ප්‍රබල චුම්බක වැඩිහිටියෙකුට දෙන්න. ඒවා ගිලීම ඉතා අනතුරුදායක ය.",
+          "ta": "ஒரு காந்தத்தையும் சாதாரண இரும்புத் துண்டையும் எப்படி வேறுபடுத்துவது? கவர்ச்சியைப் பார்த்தால் மட்டும் போதாது. ஏனெனில் காந்தம் இரும்பையும் இழுக்கும். தள்ளுகையைப் பாருங்கள். இரண்டு காந்தங்கள் மட்டுமே ஒன்றையொன்று தள்ள முடியும். ஒரு பாதுகாப்பு விதி. காந்தத்தை வாய்க்கோ மூக்குக்கோ அருகில் கொண்டு செல்ல வேண்டாம். சிறிய வலிமையான காந்தங்களைப் பெரியவரிடம் கொடுங்கள். அவற்றை விழுங்குவது மிகவும் ஆபத்தானது."
+        }
+      }
+    ],
+    "example": {
+      "en": "Kavindu has a bar magnet marked with N and S, and two grey bars that look the same. One is a magnet and one is plain iron. Step one: he brings the N end of his magnet to both ends of the first bar. Both ends are pulled. So this bar is plain iron. Step two: he does the same with the second bar. One end is pulled, but the other end is pushed away. Only a magnet can be pushed away by a magnet. So the second bar is the magnet.",
+      "si": "කවිඳුට ධ්‍රැව ලකුණු කළ දණ්ඩ චුම්බකයක් ද එක සමාන අළු පාට දඬු දෙකක් ද ඇත. එකක් චුම්බකයකි. අනෙක සාමාන්‍ය යකඩ ය. පළමු පියවර: ඔහු තම චුම්බකයේ උත්තර ධ්‍රැවය පළමු දණ්ඩේ දෙකෙළවරටම ළං කරයි. දෙකෙළවරම ආකර්ෂණය වේ. ඒ නිසා එය සාමාන්‍ය යකඩ ය. දෙවන පියවර: දෙවන දණ්ඩට ද එසේම කරයි. එක් කෙළවරක් ආකර්ෂණය වේ. අනෙක් කෙළවර විකර්ෂණය වේ. චුම්බකයකින් විකර්ෂණය විය හැක්කේ තවත් චුම්බකයකට පමණි. ඒ නිසා චුම්බකය දෙවන දණ්ඩයි.",
+      "ta": "கவிந்துவிடம் முனைவுகள் குறிக்கப்பட்ட ஒரு சட்டக்காந்தமும் ஒரே மாதிரியான இரண்டு சாம்பல் நிறச் சட்டங்களும் உள்ளன. ஒன்று காந்தம், மற்றையது சாதாரண இரும்பு. முதலாம் படி: அவன் தன் காந்தத்தின் வடமுனைவை முதல் சட்டத்தின் இரு முனைகளுக்கும் அருகே கொண்டு செல்கிறான். இரு முனைகளும் கவரப்படுகின்றன. ஆகவே அது சாதாரண இரும்பு. இரண்டாம் படி: இரண்டாவது சட்டத்துக்கும் அவ்வாறே செய்கிறான். ஒரு முனை கவரப்படுகிறது, மற்றைய முனை தள்ளப்படுகிறது. ஒரு காந்தத்தால் தள்ளப்படக்கூடியது இன்னொரு காந்தம் மட்டுமே. ஆகவே இரண்டாவது சட்டமே காந்தம்."
+    },
+    "checks": [
+      {
+        "question": {
+          "en": "Which of these will a magnet attract: an iron nail, a copper wire, a rubber band, an aluminium foil?",
+          "si": "මේවායින් චුම්බකයකට ආකර්ෂණය වන්නේ කුමක්ද: යකඩ ඇණයක්, තඹ කම්බියක්, රබර් පටියක්, ඇලුමිනියම් කොළයක්?",
+          "ta": "இவற்றில் காந்தத்தால் கவரப்படுவது எது: இரும்பு ஆணி, செப்புக் கம்பி, இறப்பர் வளையம், அலுமினியத் தாள்?"
+        },
+        "answer": {
+          "en": "Only the iron nail.",
+          "si": "යකඩ ඇණය පමණි.",
+          "ta": "இரும்பு ஆணி மட்டும்."
+        },
+        "hint": {
+          "en": "Not every metal is pulled. Remember the short list of metals that are.",
+          "si": "ලෝහ සියල්ල ආකර්ෂණය වන්නේ නැත. ආකර්ෂණය වන ලෝහ කිහිපය මතක් කර ගන්න.",
+          "ta": "எல்லா உலோகங்களும் கவரப்படுவதில்லை. கவரப்படும் சில உலோகங்களை நினைவுபடுத்துங்கள்."
+        }
+      },
+      {
+        "question": {
+          "en": "Two magnets push each other away. What can you say about the poles that face each other?",
+          "si": "චුම්බක දෙකක් එකිනෙක විකර්ෂණය වේ. එකිනෙකට මුහුණලා ඇති ධ්‍රැව ගැන ඔබට කිව හැක්කේ කුමක්ද?",
+          "ta": "இரண்டு காந்தங்கள் ஒன்றையொன்று தள்ளுகின்றன. எதிரெதிரே உள்ள முனைவுகளைப் பற்றி என்ன கூறலாம்?"
+        },
+        "answer": {
+          "en": "They are like poles, both north or both south.",
+          "si": "ඒවා සමාන ධ්‍රැව ය. දෙකම උත්තර හෝ දෙකම දක්ෂිණ විය හැකි ය.",
+          "ta": "அவை ஒத்த முனைவுகள். இரண்டும் வடமுனைவாகவோ இரண்டும் தென்முனைவாகவோ இருக்கும்."
+        },
+        "hint": {
+          "en": "Use the rule. Do unlike poles push or pull?",
+          "si": "නීතිය මතක් කරන්න. අසමාන ධ්‍රැව ඈත් කරනවාද, ඇද ගන්නවාද?",
+          "ta": "விதியை நினைவுபடுத்துங்கள். ஒவ்வாத முனைவுகள் தள்ளுமா, இழுக்குமா?"
+        }
+      },
+      {
+        "question": {
+          "en": "A steel bar is pulled by a magnet. Can you be sure that the bar is a magnet? Why?",
+          "si": "වානේ දණ්ඩක් චුම්බකයකට ආකර්ෂණය වේ. එම දණ්ඩ චුම්බකයක් බව ස්ථිරවම කිව හැකිද? ඒ ඇයි?",
+          "ta": "ஓர் உருக்குச் சட்டம் காந்தத்தால் கவரப்படுகிறது. அந்தச் சட்டம் ஒரு காந்தம் என்று உறுதியாகக் கூற முடியுமா? ஏன்?"
+        },
+        "answer": {
+          "en": "No. A magnet also pulls steel that is not a magnet. We need to see repulsion to be sure.",
+          "si": "නැත. චුම්බකයක් නොවන වානේ ද චුම්බකයකට ආකර්ෂණය වේ. ස්ථිර කර ගැනීමට විකර්ෂණය දැකිය යුතු ය.",
+          "ta": "முடியாது. காந்தம் அல்லாத உருக்கும் காந்தத்தால் கவரப்படும். உறுதிப்படுத்தத் தள்ளுகையைக் காண வேண்டும்."
+        },
+        "hint": {
+          "en": "What else does a magnet pull, besides other magnets?",
+          "si": "වෙනත් චුම්බක හැර චුම්බකයක් ඇද ගන්නේ මොනවාද?",
+          "ta": "வேறு காந்தங்களைத் தவிர ஒரு காந்தம் எவற்றை இழுக்கும்?"
+        }
+      }
+    ],
+    "mistake": {
+      "en": "Many children think a magnet attracts every metal. Try it with a copper or aluminium object and you will see that it does not. Magnets attract iron, nickel, cobalt and most steels.",
+      "si": "චුම්බකයක් සියලු ලෝහ ආකර්ෂණය කරන බව බොහෝ ළමයි සිතති. තඹ හෝ ඇලුමිනියම් දෙයකට ළං කර බලන්න. එය ආකර්ෂණය නොවන බව පෙනේ. චුම්බකයක් ආකර්ෂණය කරන්නේ යකඩ, නිකල්, කොබෝල්ට් හා බොහෝ වානේ වර්ග ය.",
+      "ta": "காந்தம் எல்லா உலோகங்களையும் கவரும் என்று பல பிள்ளைகள் நினைப்பதுண்டு. ஒரு செப்பு அல்லது அலுமினியப் பொருளில் சோதித்துப் பாருங்கள். அது கவரப்படாது. இரும்பு, நிக்கல், கோபால்ட், பெரும்பாலான உருக்கு வகைகள் ஆகியவற்றையே காந்தம் கவரும்."
+    },
+    "keywords": {
+      "en": [
+        "magnet",
+        "magnets",
+        "magnetic",
+        "bar magnet",
+        "pole",
+        "poles",
+        "north pole",
+        "south pole",
+        "attract",
+        "attraction",
+        "repel",
+        "repulsion",
+        "compass",
+        "like poles",
+        "unlike poles"
+      ],
+      "si": [
+        "චුම්බක",
+        "චුම්බකය",
+        "කාන්දම",
+        "දණ්ඩ චුම්බක",
+        "ධ්‍රැව",
+        "උත්තර ධ්‍රැවය",
+        "උතුරු ධ්‍රැවය",
+        "දක්ෂිණ ධ්‍රැවය",
+        "දකුණු ධ්‍රැවය",
+        "ආකර්ෂණය",
+        "විකර්ෂණය",
+        "මාලිමාව",
+        "සමාන ධ්‍රැව",
+        "chumbaka",
+        "kandama"
+      ],
+      "ta": [
+        "காந்தம்",
+        "காந்தங்கள்",
+        "சட்டக்காந்தம்",
+        "முனைவு",
+        "முனைவுகள்",
+        "வடமுனைவு",
+        "தென்முனைவு",
+        "வட முனை",
+        "கவர்ச்சி",
+        "கவரும்",
+        "தள்ளுகை",
+        "தள்ளும்",
+        "திசைகாட்டி",
+        "ஒத்த முனைவுகள்",
+        "kaantham"
+      ]
+    }
+  },
+  {
+    "conceptId": "s6-generating-electricity",
+    "goal": {
+      "en": "List uses of electricity, and describe how generators, chemical cells and solar cells give us electricity.",
+      "si": "විදුලියේ භාවිත කීම සහ ජනක, රසායනික කෝෂ හා සූර්ය කෝෂවලින් විදුලිය ලැබෙන ආකාරය විස්තර කිරීම.",
+      "ta": "மின்சாரத்தின் பயன்களைக் கூறி, மின்பிறப்பாக்கி, இரசாயனக் கலம், சூரியக் கலம் ஆகியவை எவ்வாறு மின்சாரத்தைத் தருகின்றன என விவரித்தல்."
+    },
+    "parts": [
+      {
+        "say": {
+          "en": "Think of a home on one ordinary evening. A bulb gives light. A rice cooker gives heat. A fan moves the air. A radio gives sound. A phone is being charged. All of these use electricity. Electricity is easy to change into light, heat, movement and sound.",
+          "si": "සාමාන්‍ය සවසක නිවසක් ගැන සිතන්න. විදුලි බල්බයෙන් ආලෝකය ලැබේ. බත් පිසින උඳුනෙන් තාපය ලැබේ. විදුලි පංකාව වාතය චලනය කරයි. ගුවන්විදුලියෙන් ශබ්දය ලැබේ. දුරකථනයක් ආරෝපණය වේ. මේ සියල්ල භාවිත කරන්නේ විදුලිය ය. විදුලිය පහසුවෙන් ආලෝකය, තාපය, චලනය හා ශබ්දය බවට පත් කළ හැකි ය.",
+          "ta": "ஒரு சாதாரண மாலை நேரத்தில் ஒரு வீட்டை நினைத்துப் பாருங்கள். மின்குமிழ் ஒளி தருகிறது. சோறு சமைக்கும் மின்பானை வெப்பம் தருகிறது. மின்விசிறி காற்றை அசைக்கிறது. வானொலி ஒலி தருகிறது. தொலைபேசி மின்னேற்றப்படுகிறது. இவை எல்லாம் மின்சாரத்தைப் பயன்படுத்துகின்றன. மின்சாரத்தை ஒளி, வெப்பம், அசைவு, ஒலி என இலகுவாக மாற்றலாம்."
+        }
+      },
+      {
+        "say": {
+          "en": "Where does it come from? One way is a dynamo. Inside it there is a magnet and a coil of wire. When one of them turns near the other, electricity is made in the wire. The dynamo on some bicycles lights the lamp only while the wheel is turning.",
+          "si": "විදුලිය ලැබෙන්නේ කොහෙන්ද? එක් ක්‍රමයක් ඩයිනමෝවයි. එය තුළ චුම්බකයක් හා කම්බි දඟරයක් ඇත. ඒවායින් එකක් අනෙක අසල කැරකෙන විට කම්බියේ විදුලිය නිපදවේ. සමහර බයිසිකල්වල ඩයිනමෝවක් ඇත. එහි ලාම්පුව දැල්වෙන්නේ රෝදය කැරකෙන විට පමණි.",
+          "ta": "மின்சாரம் எங்கிருந்து வருகிறது? ஒரு வழி தைனமோ. அதன் உள்ளே ஒரு காந்தமும் ஒரு கம்பிச் சுருளும் உள்ளன. அவற்றில் ஒன்று மற்றையதன் அருகே சுழலும்போது கம்பியில் மின்சாரம் உண்டாகிறது. சில சைக்கிள்களில் தைனமோ உண்டு. சக்கரம் சுழலும்போது மட்டுமே அதன் விளக்கு ஒளிரும்."
+        }
+      },
+      {
+        "say": {
+          "en": "Power stations use very big generators, which work like a dynamo. Something must turn them. In a hydropower station, falling water turns a wheel called a turbine, and the turbine turns the generator. In a wind power station, wind does the turning.",
+          "si": "විදුලි බලාගාරවල ඇත්තේ ඩයිනමෝවක් මෙන් ක්‍රියා කරන ඉතා විශාල විදුලි ජනක ය. ඒවා යමකින් කැරකැවිය යුතු ය. ජල විදුලි බලාගාරයක, ඉහළ සිට වැටෙන ජලයෙන් තලබමරය නම් රෝදය කැරකේ. තලබමරය විදුලි ජනකය කරකවයි. සුළං බලාගාරයක එය කරකවන්නේ සුළඟයි.",
+          "ta": "மின்னிலையங்களில் தைனமோவைப் போல இயங்கும் மிகப் பெரிய மின்பிறப்பாக்கிகள் உள்ளன. ஏதாவது ஒன்று அவற்றைச் சுழற்ற வேண்டும். நீர்மின் நிலையத்தில் மேலிருந்து விழும் நீர் சுழலி எனப்படும் சக்கரத்தைச் சுழற்றும். சுழலி மின்பிறப்பாக்கியைச் சுழற்றும். காற்று மின்னிலையத்தில் காற்றே அதைச் சுழற்றும்."
+        },
+        "show": "Turbine → Generator | තලබමරය → විදුලි ජනකය | சுழலி → மின்பிறப்பாக்கி"
+      },
+      {
+        "say": {
+          "en": "In the coal power station at Norochcholai, coal is burned to boil water. The steam pushes the turbine round. Some stations burn oil. Burning fuel puts smoke and gases into the air, so falling water, wind and sunlight are cleaner choices.",
+          "si": "නොරොච්චෝලේ ගල් අඟුරු බලාගාරයේ ගල් අඟුරු දහනය කර ජලය නටවයි. හුමාලයෙන් තලබමරය කැරකේ. සමහර බලාගාර තෙල් දහනය කරයි. ඉන්ධන දහනය කරන විට දුම හා වායු වර්ග වාතයට එකතු වේ. ඒ නිසා ගලා වැටෙන ජලය, සුළඟ හා හිරු එළිය වඩා පිරිසිදු ක්‍රම ය.",
+          "ta": "நுரைச்சோலை நிலக்கரி மின்னிலையத்தில் நிலக்கரியை எரித்து நீரைக் கொதிக்க வைக்கிறார்கள். நீராவி சுழலியைச் சுழற்றுகிறது. சில மின்னிலையங்கள் எண்ணெயை எரிக்கின்றன. எரிபொருளை எரிக்கும்போது புகையும் வாயுக்களும் காற்றில் சேர்கின்றன. ஆகவே விழும் நீர், காற்று, சூரிய ஒளி ஆகியவை தூய்மையான வழிகள்."
+        }
+      },
+      {
+        "say": {
+          "en": "A torch has no turbine. It uses dry cells. Inside a cell there are chemicals, and changes in the chemicals give electricity. When they are used up, the cell stops working. Never open, burn or taste a cell. A solar cell has no moving parts. It gives electricity when light falls on it. Many solar cells together make a solar panel.",
+          "si": "විදුලි පන්දමක තලබමරයක් නැත. එහි ඇත්තේ වියළි කෝෂ ය. කෝෂයක් තුළ රසායනික ද්‍රව්‍ය ඇත. ඒවායේ සිදු වන වෙනස්කම් නිසා විදුලිය ලැබේ. ඒවා අවසන් වූ විට කෝෂය ක්‍රියා නොකරයි. කෝෂයක් කිසි විටෙක කඩන්න, පුළුස්සන්න හෝ කටේ තබන්න එපා. සූර්ය කෝෂයක කැරකෙන කොටස් නැත. ආලෝකය වැටුණු විට එයින් විදුලිය ලැබේ. සූර්ය කෝෂ රැසක් එක් වී සූර්ය පැනලයක් සෑදේ.",
+          "ta": "மின்சூளில் சுழலி இல்லை. அதில் உலர்மின்கலங்கள் உள்ளன. கலத்தின் உள்ளே இரசாயனப் பொருள்கள் உள்ளன. அவற்றில் ஏற்படும் மாற்றங்களால் மின்சாரம் கிடைக்கிறது. அவை தீர்ந்ததும் கலம் இயங்காது. கலத்தை ஒருபோதும் திறக்கவோ, எரிக்கவோ, வாயில் வைக்கவோ வேண்டாம். சூரியக் கலத்தில் அசையும் பாகங்கள் இல்லை. ஒளி படும்போது அது மின்சாரம் தரும். பல சூரியக் கலங்கள் சேர்ந்து சூரியப் படலம் உருவாகிறது."
+        },
+        "show": "+ −"
+      }
+    ],
+    "example": {
+      "en": "Selvi's class wants to make a little electricity. Their teacher gives them a small toy motor and a milliammeter, a meter for tiny currents. Step one: they join the two wires of the motor to the meter. The needle rests at zero. Step two: Selvi spins the shaft of the motor quickly with her fingers. The needle moves. Step three: she stops, and the needle goes back. So the turning motor works like a tiny dynamo. In a hydropower station, water does the job of Selvi's fingers.",
+      "si": "සෙල්විගේ පන්තියට විදුලිය ටිකක් නිපදවීමට අවශ්‍ය ය. ගුරුතුමිය කුඩා සෙල්ලම් මෝටරයක් හා මිලිඇමීටරයක් දෙයි. මිලිඇමීටරය ඉතා කුඩා ධාරා මනින උපකරණයකි. පළමු පියවර: ඔවුහු මෝටරයේ කම්බි දෙක මිලිඇමීටරයට සම්බන්ධ කරති. කටුව බිංදුවේ ඇත. දෙවන පියවර: සෙල්වි ඇඟිලිවලින් මෝටරයේ අක්ෂය වේගයෙන් කරකවයි. කටුව චලනය වේ. තුන්වන පියවර: ඇය නවත්වයි. කටුව ආපසු යයි. ඒ නිසා කැරකෙන මෝටරය කුඩා ඩයිනමෝවක් මෙන් ක්‍රියා කරයි. සෙල්විගේ ඇඟිලි කළ වැඩේ ජල විදුලි බලාගාරයක දී කරන්නේ ජලයයි.",
+      "ta": "செல்வியின் வகுப்பு சிறிது மின்சாரம் உண்டாக்க விரும்புகிறது. ஆசிரியர் ஒரு சிறிய விளையாட்டு மோட்டரையும் ஒரு மில்லியம்பியர்மானியையும் கொடுக்கிறார். அது மிகச் சிறிய மின்னோட்டத்தை அளக்கும் கருவி. முதலாம் படி: மோட்டரின் இரண்டு கம்பிகளையும் மானியுடன் இணைக்கிறார்கள். காட்டி பூச்சியத்தில் உள்ளது. இரண்டாம் படி: செல்வி மோட்டரின் அச்சை விரல்களால் வேகமாகச் சுழற்றுகிறாள். காட்டி அசைகிறது. மூன்றாம் படி: அவள் நிறுத்துகிறாள். காட்டி திரும்பிச் செல்கிறது. ஆகவே சுழலும் மோட்டர் ஒரு சிறிய தைனமோவைப் போல இயங்குகிறது. செல்வியின் விரல்கள் செய்த வேலையை நீர்மின் நிலையத்தில் நீர் செய்கிறது."
+    },
+    "checks": [
+      {
+        "question": {
+          "en": "What turns the turbine in a hydropower station?",
+          "si": "ජල විදුලි බලාගාරයක තලබමරය කරකවන්නේ කුමකින්ද?",
+          "ta": "நீர்மின் நிலையத்தில் சுழலியைச் சுழற்றுவது எது?"
+        },
+        "answer": {
+          "en": "Falling water turns the turbine.",
+          "si": "ඉහළ සිට වැටෙන ජලයෙන් තලබමරය කැරකේ.",
+          "ta": "மேலிருந்து விழும் நீர் சுழலியைச் சுழற்றுகிறது."
+        },
+        "hint": {
+          "en": "A big dam stores it behind a wall.",
+          "si": "විශාල වේල්ලක් පිටුපස එය රැස් කර තබයි.",
+          "ta": "ஒரு பெரிய அணைக்குப் பின்னால் அது சேமிக்கப்படுகிறது."
+        }
+      },
+      {
+        "question": {
+          "en": "Why does a bicycle lamp with a dynamo go off when the bicycle stops?",
+          "si": "ඩයිනමෝවක් ඇති බයිසිකලයක් නැවතුණු විට එහි ලාම්පුව නිවී යන්නේ ඇයි?",
+          "ta": "தைனமோ உள்ள சைக்கிள் நின்றதும் அதன் விளக்கு ஏன் அணைந்துவிடுகிறது?"
+        },
+        "answer": {
+          "en": "The dynamo makes electricity only while it is turning. When the wheel stops, it makes none.",
+          "si": "ඩයිනමෝව විදුලිය නිපදවන්නේ කැරකෙන විට පමණි. රෝදය නැවතුණු විට විදුලිය නිපදවෙන්නේ නැත.",
+          "ta": "தைனமோ சுழலும்போது மட்டுமே மின்சாரம் உண்டாக்கும். சக்கரம் நின்றதும் மின்சாரம் உண்டாவதில்லை."
+        },
+        "hint": {
+          "en": "What must the magnet or the coil keep doing?",
+          "si": "චුම්බකය හෝ කම්බි දඟරය දිගටම කළ යුත්තේ කුමක්ද?",
+          "ta": "காந்தமோ கம்பிச் சுருளோ தொடர்ந்து என்ன செய்ய வேண்டும்?"
+        }
+      },
+      {
+        "question": {
+          "en": "Name one source of electricity that uses chemicals and one that uses light.",
+          "si": "රසායනික ද්‍රව්‍ය භාවිත කරන එක් විදුලි ප්‍රභවයක් හා ආලෝකය භාවිත කරන එක් විදුලි ප්‍රභවයක් නම් කරන්න.",
+          "ta": "இரசாயனப் பொருள்களைப் பயன்படுத்தும் ஒரு மின்முதலையும் ஒளியைப் பயன்படுத்தும் ஒரு மின்முதலையும் பெயரிடுங்கள்."
+        },
+        "answer": {
+          "en": "A dry cell uses chemicals. A solar cell uses light.",
+          "si": "වියළි කෝෂය රසායනික ද්‍රව්‍ය භාවිත කරයි. සූර්ය කෝෂය ආලෝකය භාවිත කරයි.",
+          "ta": "உலர்மின்கலம் இரசாயனப் பொருள்களைப் பயன்படுத்துகிறது. சூரியக் கலம் ஒளியைப் பயன்படுத்துகிறது."
+        },
+        "hint": {
+          "en": "One goes inside a torch. The other is often seen on a roof.",
+          "si": "එකක් විදුලි පන්දමක් තුළට දමයි. අනෙක බොහෝ විට වහලක් මත දකින්නට ලැබේ.",
+          "ta": "ஒன்று மின்சூளின் உள்ளே இருக்கும். மற்றையதை அடிக்கடி கூரையின் மேல் காணலாம்."
+        }
+      }
+    ],
+    "mistake": {
+      "en": "It is easy to think a power station makes energy out of nothing. It does not. It changes energy that is already there, such as the energy of falling water, into electricity. That is why we need water, wind, sunlight or fuel all the time.",
+      "si": "විදුලි බලාගාරයක් නිකම්ම ශක්තිය සාදන බව සිතීම පහසු ය. එහෙත් එය එසේ නොවේ. බලාගාරය කරන්නේ දැනටමත් ඇති ශක්තිය විදුලිය බවට පත් කිරීමයි. වැටෙන ජලයේ ශක්තිය උදාහරණයකි. ඒ නිසා ජලය, සුළඟ, හිරු එළිය හෝ ඉන්ධන දිගටම අවශ්‍ය ය.",
+      "ta": "மின்னிலையம் ஒன்றுமில்லாததிலிருந்து சக்தியை உருவாக்குகிறது என்று நினைப்பது இலகு. ஆனால் அது அப்படியல்ல. ஏற்கெனவே உள்ள சக்தியை அது மின்சாரமாக மாற்றுகிறது. விழும் நீரின் சக்தி ஓர் உதாரணம். அதனால்தான் நீர், காற்று, சூரிய ஒளி அல்லது எரிபொருள் எப்போதும் தேவை."
+    },
+    "keywords": {
+      "en": [
+        "electricity",
+        "generate electricity",
+        "power station",
+        "generator",
+        "dynamo",
+        "turbine",
+        "hydropower",
+        "coal power",
+        "wind power station",
+        "dry cell",
+        "battery",
+        "solar cell",
+        "solar panel",
+        "uses of electricity",
+        "current bill"
+      ],
+      "si": [
+        "විදුලිය",
+        "විදුලිය නිපදවීම",
+        "බලාගාරය",
+        "විදුලි බලාගාරය",
+        "විදුලි ජනකය",
+        "ඩයිනමෝව",
+        "තලබමරය",
+        "ජල විදුලිය",
+        "වියළි කෝෂය",
+        "බැටරිය",
+        "සූර්ය කෝෂය",
+        "සූර්ය පැනල",
+        "නොරොච්චෝලේ",
+        "viduliya",
+        "dynamo"
+      ],
+      "ta": [
+        "மின்சாரம்",
+        "மின் உற்பத்தி",
+        "மின்னிலையம்",
+        "மின்பிறப்பாக்கி",
+        "தைனமோ",
+        "சுழலி",
+        "நீர்மின்சாரம்",
+        "நிலக்கரி மின்னிலையம்",
+        "உலர்மின்கலம்",
+        "பற்றரி",
+        "சூரியக் கலம்",
+        "சூரியப் படலம்",
+        "நுரைச்சோலை",
+        "minsaram"
+      ]
+    }
+  },
+  {
+    "conceptId": "s6-electric-circuits",
+    "goal": {
+      "en": "Build and draw a simple circuit, sort conductors from insulators, and use electricity safely and without waste.",
+      "si": "සරල පරිපථයක් සෑදීම හා ඇඳීම, සන්නායක හා පරිවාරක වෙන් කිරීම සහ විදුලිය ආරක්ෂිතව හා අරපිරිමැස්මෙන් භාවිත කිරීම.",
+      "ta": "எளிய மின்சுற்று ஒன்றை அமைத்து வரைந்து, கடத்திகளையும் காவலிகளையும் வேறுபடுத்தி, மின்சாரத்தைப் பாதுகாப்பாகவும் சிக்கனமாகவும் பயன்படுத்தல்."
+    },
+    "parts": [
+      {
+        "say": {
+          "en": "Picture a train on a round track. If one piece of track is missing, the train cannot go round. Electric current is similar. It needs a complete path from one end of the cell, through the bulb, and back to the other end of the cell. This complete path is a circuit. A gap anywhere stops the current.",
+          "si": "රවුම් පීල්ලක යන සෙල්ලම් කෝච්චියක් ගැන සිතන්න. පීල්ලේ කැබැල්ලක් නැතිනම් කෝච්චියට වටේ යා නොහැකි ය. විද්‍යුත් ධාරාව ද එවැනි ය. කෝෂයේ එක් කෙළවරකින් පිටත් වී, බල්බය හරහා ගොස්, කෝෂයේ අනෙක් කෙළවරට එන සම්පූර්ණ මඟක් එයට අවශ්‍ය ය. මේ සම්පූර්ණ මඟ පරිපථයයි. කොතැනක හෝ හිඩැසක් ඇත්නම් ධාරාව නවතියි.",
+          "ta": "வட்டமான பாதையில் ஓடும் விளையாட்டுப் புகையிரதத்தை நினைத்துப் பாருங்கள். பாதையில் ஒரு துண்டு இல்லாவிட்டால் அதனால் சுற்றிவர முடியாது. மின்னோட்டமும் அதைப் போன்றது. கலத்தின் ஒரு முனையிலிருந்து மின்குமிழ் வழியாகச் சென்று கலத்தின் மறுமுனைக்கு வரும் முழுமையான பாதை அதற்குத் தேவை. இந்த முழுமையான பாதை மின்சுற்று. எங்காவது ஓர் இடைவெளி இருந்தால் மின்னோட்டம் நின்றுவிடும்."
+        },
+        "show": "Circuit · පරිපථය · மின்சுற்று"
+      },
+      {
+        "say": {
+          "en": "The cell drives the current. Wires carry it. The switch closes or opens the path. The bulb gives light. An ammeter, joined in the same loop, measures the current. To draw a circuit we use standard symbols. A cell is a long line and a short line. The long line is the positive end. A bulb is a circle with a cross inside. An ammeter is a circle with the letter A.",
+          "si": "කෝෂය ධාරාව ගලා යාමට සලස්වයි. කම්බි ධාරාව ගෙන යයි. ස්විච්චයෙන් මඟ වැසීම හා විවෘත කිරීම කළ හැකි ය. බල්බයෙන් ආලෝකය ලැබේ. එම පුඩුවටම සම්බන්ධ කළ ඇමීටරය ධාරාව මනියි. පරිපථයක් ඇඳීමට සම්මත සංකේත ගනිමු. කෝෂයේ සංකේතය දිග රේඛාවක් හා කෙටි රේඛාවකි. දිග රේඛාව ධන අග්‍රයයි. බල්බය කතිරයක් සහිත වෘත්තයකි. ඇමීටරය ඉංග්‍රීසි ඒ අකුර සහිත වෘත්තයකි.",
+          "ta": "கலம் மின்னோட்டத்தைச் செலுத்தும். கம்பிகள் அதைக் கொண்டு செல்லும். ஆளி பாதையை மூடும் அல்லது திறக்கும். மின்குமிழ் ஒளி தரும். அதே வளையத்தில் இணைத்த அம்பியர்மானி மின்னோட்டத்தை அளக்கும். மின்சுற்றை வரைய நியமக் குறியீடுகளைப் பயன்படுத்துகிறோம். கலத்தின் குறியீடு ஒரு நீண்ட கோடும் ஒரு குறுகிய கோடும். நீண்ட கோடு நேர்முனை. மின்குமிழ் குறுக்குக் கோடுகள் கொண்ட வட்டம். அம்பியர்மானி ஆங்கில ஏ எழுத்துள்ள வட்டம்."
+        },
+        "show": "⊗ bulb · බල්බය · மின்குமிழ் | Ⓐ ammeter · ඇමීටරය · அம்பியர்மானி"
+      },
+      {
+        "say": {
+          "en": "Some materials let current flow easily. They are conductors. Copper, iron and aluminium are conductors. So is the graphite in a pencil. Materials that do not let current flow easily are insulators, like plastic, rubber, glass and dry wood. A wire has copper inside to carry the current and plastic outside to keep us safe.",
+          "si": "සමහර ද්‍රව්‍ය තුළින් ධාරාව පහසුවෙන් ගලයි. ඒවා සන්නායක ය. තඹ, යකඩ හා ඇලුමිනියම් සන්නායක ය. පැන්සලේ ඇති මිනිරන් ද සන්නායකයකි. ධාරාව පහසුවෙන් ගලා යාමට ඉඩ නොදෙන ද්‍රව්‍ය පරිවාරක ය. ප්ලාස්ටික්, රබර්, වීදුරු හා වියළි ලී උදාහරණ ය. විදුලි කම්බියක ඇතුළත තඹ ධාරාව ගෙන යයි. පිටත ප්ලාස්ටික් අපව ආරක්ෂා කරයි.",
+          "ta": "சில பொருள்களூடாக மின்னோட்டம் இலகுவாகப் பாயும். அவை கடத்திகள். செம்பு, இரும்பு, அலுமினியம் ஆகியவை கடத்திகள். பென்சிலிலுள்ள பென்சிற்கரியும் ஒரு கடத்தி. மின்னோட்டம் இலகுவாகப் பாய விடாத பொருள்கள் காவலிகள். பிளாஸ்டிக், இறப்பர், கண்ணாடி, உலர்ந்த மரம் ஆகியவை உதாரணங்கள். மின்கம்பியின் உள்ளே உள்ள செம்பு மின்னோட்டத்தைக் கொண்டு செல்லும். வெளியே உள்ள பிளாஸ்டிக் எம்மைப் பாதுகாக்கும்."
+        },
+        "show": "Conductor · සන්නායකය · கடத்தி | Insulator · පරිවාරකය · காவலி"
+      },
+      {
+        "say": {
+          "en": "Small electronic parts do special jobs. A diode lets current flow in one direction only. A light emitting diode does the same and also gives light, like the tiny lamp on a phone charger. A resistor limits the current. A light dependent resistor lets more current flow in bright light and less in the dark, so it can control street lamps.",
+          "si": "කුඩා ඉලෙක්ට්‍රොනික කොටස් විශේෂ කාර්ය කරයි. දියෝඩය ධාරාව එක් දිශාවකට පමණක් ගලා යාමට ඉඩ දෙයි. ආලෝක විමෝචක දියෝඩය ද එසේ කරන අතර ආලෝකය ද දෙයි. දුරකථන චාජරයේ කුඩා එළිය උදාහරණයකි. ප්‍රතිරෝධකය ධාරාව සීමා කරයි. ආලෝක සංවේදී ප්‍රතිරෝධකය හරහා එළියේ දී වැඩි ධාරාවක් ද අඳුරේ දී අඩු ධාරාවක් ද ගලයි. ඒ නිසා එයින් වීදි පහන් පාලනය කළ හැකි ය.",
+          "ta": "சிறிய இலத்திரனியல் கூறுகளுக்குச் சிறப்பு வேலைகள் உண்டு. இருவாயி மின்னோட்டத்தை ஒரு திசையில் மட்டும் பாய விடும். ஒளிகாலும் இருவாயியும் அவ்வாறே செய்வதோடு ஒளியும் தரும். மின்னேற்றியின் சிறிய விளக்கு உதாரணம். தடையி மின்னோட்டத்தை மட்டுப்படுத்தும். ஒளியுணர் தடையி வெளிச்சத்தில் கூடியளவும் இருளில் குறைந்தளவும் மின்னோட்டத்தைப் பாய விடும். அதனால் வீதி விளக்குகளை இயக்கலாம்."
+        },
+        "show": "LED · LDR"
+      },
+      {
+        "say": {
+          "en": "Now the safety rules. For experiments use only small dry cells, never a wall socket. Mains electricity can kill. Do not touch switches or plugs with wet hands, because wet skin lets current through more easily. Never join the two ends of a cell with only a wire. It gets hot. If you see a broken wire, stay away and tell an adult. And switch things off when you finish.",
+          "si": "දැන් ආරක්ෂක නීති. පරීක්ෂණවලට කුඩා වියළි කෝෂ පමණක් ගන්න. බිත්තියේ කෙවෙනි භාවිත කරන්න එපා. නිවසේ විදුලියෙන් මරණය පවා සිදු විය හැකි ය. තෙත් අතින් ස්විච්ච හෝ ප්ලග් අල්ලන්න එපා. තෙත් සම හරහා ධාරාව වඩා පහසුවෙන් ගලයි. කෝෂයක දෙකෙළවර කම්බියකින් පමණක් යා කරන්න එපා. එය රත් වේ. කැඩුණු කම්බියක් දුටුවොත් ඈතින් සිට වැඩිහිටියෙකුට කියන්න. වැඩ අවසන් වූ විට විදුලි උපකරණ නිවා දමන්න.",
+          "ta": "பாதுகாப்பு விதிகள் இதோ. சோதனைகளுக்குச் சிறிய உலர்மின்கலங்களை மட்டும் பயன்படுத்துங்கள். சுவர் மின்குதையைப் பயன்படுத்த வேண்டாம். வீட்டு மின்சாரம் உயிராபத்தானது. ஈரக் கையால் ஆளியையோ செருகியையோ தொட வேண்டாம். ஈரமான தோலூடாக மின்னோட்டம் கூடிய இலகுவாகப் பாயும். கலத்தின் இரு முனைகளையும் கம்பியால் மட்டும் இணைக்க வேண்டாம். அது சூடாகும். அறுந்த கம்பியைக் கண்டால் விலகி நின்று பெரியவரிடம் சொல்லுங்கள். வேலை முடிந்ததும் அணையுங்கள்."
+        }
+      }
+    ],
+    "example": {
+      "en": "With her aunt watching, Amina tests materials with a dry cell, a torch bulb and wires. Step one: she joins them in a loop but leaves a small gap. The bulb is off. Step two: she closes the gap with a steel spoon. The bulb lights, so the spoon is a conductor. Step three: she tries a plastic ruler. The bulb stays off, so plastic is an insulator. Step four: she tries a coin, a dry stick, an eraser and a key. The coin and the key light the bulb. She writes two lists in her book: conductors and insulators.",
+      "si": "නැන්දා බලා සිටිය දී අමිනා වියළි කෝෂයක්, විදුලි පන්දම් බල්බයක් හා කම්බි යොදා ද්‍රව්‍ය පරීක්ෂා කරයි. පළමු පියවර: ඒවා පුඩුවක් සේ යා කර කුඩා හිඩැසක් තබයි. බල්බය දැල්වෙන්නේ නැත. දෙවන පියවර: හිඩැස වානේ හැන්දකින් වසයි. බල්බය දැල්වේ. ඒ නිසා හැන්ද සන්නායකයකි. තුන්වන පියවර: ප්ලාස්ටික් කෝදුවක් තබයි. බල්බය දැල්වෙන්නේ නැත. ඒ නිසා ප්ලාස්ටික් පරිවාරකයකි. හතරවන පියවර: කාසියක්, වියළි කෝටුවක්, මකනයක් හා යතුරක් පරීක්ෂා කරයි. කාසියෙන් හා යතුරෙන් බල්බය දැල්වේ. ඇය පොතේ සන්නායක හා පරිවාරක ලෙස ලැයිස්තු දෙකක් ලියයි.",
+      "ta": "அத்தை அருகில் இருக்க, ஆமினா ஓர் உலர்மின்கலம், ஒரு மின்சூள் குமிழ், கம்பிகள் ஆகியவற்றால் பொருள்களைச் சோதிக்கிறாள். முதலாம் படி: அவற்றை வளையமாக இணைத்து ஒரு சிறிய இடைவெளி விடுகிறாள். மின்குமிழ் ஒளிரவில்லை. இரண்டாம் படி: இடைவெளியை உருக்குக் கரண்டியால் இணைக்கிறாள். மின்குமிழ் ஒளிர்கிறது. ஆகவே கரண்டி ஒரு கடத்தி. மூன்றாம் படி: பிளாஸ்டிக் அளவுகோலை வைக்கிறாள். மின்குமிழ் ஒளிரவில்லை. ஆகவே பிளாஸ்டிக் ஒரு காவலி. நான்காம் படி: நாணயம், உலர்ந்த குச்சி, அழிறப்பர், சாவி ஆகியவற்றைச் சோதிக்கிறாள். நாணயமும் சாவியும் மின்குமிழை ஒளிரச் செய்கின்றன. அவள் கடத்திகள், காவலிகள் என இரண்டு பட்டியல்கள் எழுதுகிறாள்."
+    },
+    "checks": [
+      {
+        "question": {
+          "en": "A bulb does not light, but the cell and the bulb are both good. What should you check in the circuit?",
+          "si": "බල්බයක් දැල්වෙන්නේ නැත. එහෙත් කෝෂය හා බල්බය හොඳ තත්ත්වයේ ඇත. පරිපථයේ ඔබ පරීක්ෂා කළ යුත්තේ කුමක්ද?",
+          "ta": "ஒரு மின்குமிழ் ஒளிரவில்லை. ஆனால் கலமும் மின்குமிழும் நன்றாக உள்ளன. மின்சுற்றில் எதைச் சரிபார்க்க வேண்டும்?"
+        },
+        "answer": {
+          "en": "Check for a gap. The switch may be open or a wire may be loose. The path must be complete.",
+          "si": "හිඩැසක් තිබේදැයි බලන්න. ස්විච්චය විවෘතව හෝ කම්බියක් ගැලවී තිබිය හැකි ය. මඟ සම්පූර්ණ විය යුතු ය.",
+          "ta": "இடைவெளி உள்ளதா எனப் பாருங்கள். ஆளி திறந்திருக்கலாம் அல்லது ஒரு கம்பி கழன்றிருக்கலாம். பாதை முழுமையாக இருக்க வேண்டும்."
+        },
+        "hint": {
+          "en": "Remember the toy train and the missing piece of track.",
+          "si": "සෙල්ලම් කෝච්චිය හා පීල්ලේ නැති වූ කැබැල්ල මතක් කරන්න.",
+          "ta": "விளையாட்டுப் புகையிரதத்தையும் பாதையில் இல்லாத துண்டையும் நினைத்துப் பாருங்கள்."
+        }
+      },
+      {
+        "question": {
+          "en": "Sort these into conductors and insulators: copper wire, rubber slipper, iron nail, glass bottle.",
+          "si": "මේවා සන්නායක හා පරිවාරක ලෙස වර්ග කරන්න: තඹ කම්බිය, රබර් සෙරෙප්පුව, යකඩ ඇණය, වීදුරු බෝතලය.",
+          "ta": "இவற்றைக் கடத்திகள், காவலிகள் என வகைப்படுத்துங்கள்: செப்புக் கம்பி, இறப்பர்ச் செருப்பு, இரும்பு ஆணி, கண்ணாடிப் போத்தல்."
+        },
+        "answer": {
+          "en": "The copper wire and the iron nail are conductors. The rubber slipper and the glass bottle are insulators.",
+          "si": "තඹ කම්බිය හා යකඩ ඇණය සන්නායක ය. රබර් සෙරෙප්පුව හා වීදුරු බෝතලය පරිවාරක ය.",
+          "ta": "செப்புக் கம்பியும் இரும்பு ஆணியும் கடத்திகள். இறப்பர்ச் செருப்பும் கண்ணாடிப் போத்தலும் காவலிகள்."
+        },
+        "hint": {
+          "en": "Which of them are made of metal?",
+          "si": "මේවායින් ලෝහවලින් සෑදී ඇත්තේ මොනවාද?",
+          "ta": "இவற்றில் உலோகத்தால் ஆனவை எவை?"
+        }
+      },
+      {
+        "question": {
+          "en": "What does a diode do in a circuit?",
+          "si": "පරිපථයක දියෝඩයකින් සිදු වන්නේ කුමක්ද?",
+          "ta": "மின்சுற்றில் இருவாயி என்ன செய்கிறது?"
+        },
+        "answer": {
+          "en": "It lets current flow in one direction only.",
+          "si": "එය ධාරාව එක් දිශාවකට පමණක් ගලා යාමට ඉඩ දෙයි.",
+          "ta": "அது மின்னோட்டத்தை ஒரு திசையில் மட்டும் பாய விடும்."
+        },
+        "hint": {
+          "en": "Think of a one way street.",
+          "si": "වාහනවලට ආපසු හැරී එන්නට තහනම් පාරක් ගැන සිතන්න.",
+          "ta": "ஒருவழிப் பாதையை நினைத்துப் பாருங்கள்."
+        }
+      }
+    ],
+    "mistake": {
+      "en": "Many children join one wire from the cell to the bulb and wait for light. Nothing happens, and that is fine, you have learned something. The current needs a way back as well. Join the bulb to both ends of the cell to make a complete loop.",
+      "si": "බොහෝ ළමයි කෝෂයේ සිට බල්බයට එක් කම්බියක් පමණක් යා කර බල්බය දැල්වෙන තුරු බලා සිටිති. කිසිවක් සිදු වන්නේ නැත. කමක් නැහැ, එයින් ද දෙයක් ඉගෙන ගත හැකි ය. ධාරාවට ආපසු එන මඟක් ද අවශ්‍ය ය. බල්බය කෝෂයේ දෙකෙළවරටම යා කර සම්පූර්ණ පුඩුවක් සාදන්න.",
+      "ta": "பல பிள்ளைகள் கலத்திலிருந்து மின்குமிழுக்கு ஒரு கம்பியை மட்டும் இணைத்து ஒளிரும் எனக் காத்திருப்பார்கள். ஒன்றும் நடக்காது. பரவாயில்லை, இதிலிருந்தும் கற்றுக்கொள்ளலாம். மின்னோட்டம் திரும்பி வரவும் வழி தேவை. மின்குமிழைக் கலத்தின் இரு முனைகளுடனும் இணைத்து முழுமையான வளையத்தை உருவாக்குங்கள்."
+    },
+    "keywords": {
+      "en": [
+        "circuit",
+        "circuits",
+        "electric circuit",
+        "circuit diagram",
+        "symbols",
+        "conductor",
+        "conductors",
+        "insulator",
+        "insulators",
+        "switch",
+        "ammeter",
+        "diode",
+        "led",
+        "resistor",
+        "ldr"
+      ],
+      "si": [
+        "පරිපථය",
+        "පරිපථ",
+        "විද්‍යුත් පරිපථය",
+        "පරිපථ සටහන",
+        "සංකේත",
+        "සන්නායක",
+        "පරිවාරක",
+        "ස්විච්චය",
+        "බල්බය",
+        "ඇමීටරය",
+        "දියෝඩය",
+        "ප්‍රතිරෝධකය",
+        "විද්‍යුත් ධාරාව",
+        "led",
+        "ldr"
+      ],
+      "ta": [
+        "மின்சுற்று",
+        "மின்சுற்றுகள்",
+        "சுற்று வரிப்படம்",
+        "குறியீடு",
+        "கடத்தி",
+        "கடத்திகள்",
+        "காவலி",
+        "காவலிகள்",
+        "ஆளி",
+        "மின்குமிழ்",
+        "அம்பியர்மானி",
+        "இருவாயி",
+        "தடையி",
+        "மின்னோட்டம்",
+        "led"
+      ]
+    }
+  },
+  {
+    "conceptId": "s6-heat-effects",
+    "goal": {
+      "en": "Say how heat is made, measure temperature correctly, and describe what heat does to things and to the environment.",
+      "si": "තාපය ලැබෙන ආකාර කීම, උෂ්ණත්වය නිවැරදිව මැනීම සහ තාපය නිසා ද්‍රව්‍යවලට හා පරිසරයට සිදු වන දේ විස්තර කිරීම.",
+      "ta": "வெப்பம் உண்டாகும் வழிகளைக் கூறி, வெப்பநிலையைச் சரியாக அளந்து, வெப்பம் பொருள்களுக்கும் சூழலுக்கும் ஏற்படுத்தும் விளைவுகளை விவரித்தல்."
+    },
+    "parts": [
+      {
+        "say": {
+          "en": "Rub your palms together quickly. They feel warm. Rubbing makes heat, and this rubbing force is called friction. We also get heat by burning fuel such as firewood and gas, from electricity in an iron or a rice cooker, and from sunlight. The Sun is our main source of heat.",
+          "si": "ඔබේ අත්ල දෙක වේගයෙන් එකිනෙක අතුල්ලන්න. උණුසුමක් දැනේ. පෘෂ්ඨ දෙකක් අතර ඇති වන ඝර්ෂණය නිසා තාපය ඇති වේ. දර හා ගෑස් වැනි ඉන්ධන දහනය කිරීමෙන් ද, ඉස්ත්‍රික්කයක හා බත් පිසින උඳුනක විදුලියෙන් ද, හිරු එළියෙන් ද අපට තාපය ලැබේ. අපේ ප්‍රධාන තාප ප්‍රභවය සූර්යයා ය.",
+          "ta": "உங்கள் உள்ளங்கைகளை வேகமாக ஒன்றோடொன்று தேயுங்கள். சூடாக உணர்வீர்கள். இரண்டு மேற்பரப்புகளுக்கு இடையே ஏற்படும் உராய்வால் வெப்பம் உண்டாகிறது. விறகு, எரிவாயு போன்ற எரிபொருள்களை எரிப்பதாலும், மின்னழுத்தி, மின்பானை ஆகியவற்றில் மின்சாரத்தாலும், சூரிய ஒளியாலும் வெப்பம் கிடைக்கிறது. எமது பிரதான வெப்பமுதல் சூரியன்."
+        }
+      },
+      {
+        "say": {
+          "en": "Heat and temperature are not the same. Heat is energy that moves from a hotter thing to a cooler thing. Temperature tells how hot a thing is. A thermometer measures it in degrees Celsius. Our hands are not good at judging this, so we use a thermometer.",
+          "si": "තාපය හා උෂ්ණත්වය එකක් නොවේ. තාපය යනු උණුසුම් දෙයක සිට සිසිල් දෙයකට ගලා යන ශක්තියයි. යමක් කොතරම් උණුසුම්ද යන්න කියන්නේ උෂ්ණත්වයයි. උෂ්ණත්වමානයකින් උෂ්ණත්වය සෙල්සියස් අංශකවලින් මනියි. අතින් අල්ලා එය නිවැරදිව කිව නොහැකි ය. ඒ නිසා උෂ්ණත්වමානයක් භාවිත කරමු.",
+          "ta": "வெப்பமும் வெப்பநிலையும் ஒன்றல்ல. வெப்பம் என்பது சூடான பொருளிலிருந்து குளிர்ந்த பொருளுக்குச் செல்லும் சக்தி. ஒரு பொருள் எவ்வளவு சூடாக உள்ளது என்பதைக் கூறுவது வெப்பநிலை. வெப்பமானி வெப்பநிலையைச் செல்சியஸ் பாகைகளில் அளக்கும். கையால் தொட்டுச் சரியாகக் கூற முடியாது. ஆகவே வெப்பமானியைப் பயன்படுத்துகிறோம்."
+        },
+        "show": "°C"
+      },
+      {
+        "say": {
+          "en": "Use a thermometer like this. Hold it by the top. Put the bulb in the water, but do not let it touch the bottom or the sides. Wait until the reading stops changing. Read it with your eye level with the top of the liquid. If a glass thermometer breaks, do not touch it. Call an adult.",
+          "si": "උෂ්ණත්වමානයක් භාවිත කරන්නේ මෙසේ ය. එහි ඉහළ කෙළවරින් අල්ලන්න. බල්බය ජලයේ ගිල්වන්න. එය භාජනයේ පතුලේ හෝ බිත්තියේ ගෑවෙන්න දෙන්න එපා. පාඨාංකය වෙනස් වීම නවතින තුරු ඉන්න. ද්‍රව කඳේ ඉහළ මට්ටමට ඇස තබා කියවන්න. වීදුරු උෂ්ණත්වමානයක් කැඩුණොත් අල්ලන්න එපා. වැඩිහිටියෙකුට කියන්න.",
+          "ta": "வெப்பமானியை இவ்வாறு பயன்படுத்துங்கள். அதன் மேல்முனையைப் பிடியுங்கள். குமிழை நீரில் அமிழ்த்துங்கள். அது பாத்திரத்தின் அடியிலோ பக்கங்களிலோ தொடக்கூடாது. வாசிப்பு மாறாமல் நிற்கும் வரை காத்திருங்கள். திரவத்தின் மேல்மட்டத்துக்கு நேராகக் கண்ணை வைத்து வாசியுங்கள். கண்ணாடி வெப்பமானி உடைந்தால் தொட வேண்டாம். பெரியவரை அழையுங்கள்."
+        }
+      },
+      {
+        "say": {
+          "en": "What does heat do? First, it can raise the temperature, as when bath water warms up. Second, most things get a little bigger when they are heated. This is expansion. Metal railway lines expand on hot days, so engineers plan for it. When they cool, they get smaller again. This is contraction.",
+          "si": "තාපයෙන් සිදු වන්නේ කුමක්ද? පළමුව, උෂ්ණත්වය ඉහළ යා හැකි ය. නාන වතුර උණු වීම උදාහරණයකි. දෙවනුව, බොහෝ දේ රත් වූ විට ටිකක් විශාල වේ. එය ප්‍රසාරණයයි. උණුසුම් දවස්වල දුම්රිය පීලි ප්‍රසාරණය වේ. ඉංජිනේරුවෝ ඒ ගැන සිතා පීලි සකස් කරති. සිසිල් වූ විට ඒවා නැවත කුඩා වේ. එය සංකෝචනයයි.",
+          "ta": "வெப்பம் என்ன செய்யும்? முதலாவதாக, வெப்பநிலையை உயர்த்தும். குளிக்கும் நீர் சூடாவது ஓர் உதாரணம். இரண்டாவதாக, பெரும்பாலான பொருள்கள் சூடாகும்போது சிறிது பெரிதாகும். இது விரிவு. சூடான நாள்களில் புகையிரதத் தண்டவாளங்கள் விரிவடையும். பொறியியலாளர்கள் அதற்கேற்பத் திட்டமிடுகிறார்கள். குளிரும்போது அவை மீண்டும் சிறிதாகும். இது சுருக்கம்."
+        }
+      },
+      {
+        "say": {
+          "en": "Third, heat can change the state of matter. Ice melts into water, and boiling water changes into vapour. While water boils, its temperature stays about the same, even with more heating. Fourth, heat can change colour. Bread turns brown when toasted, and very hot iron glows red.",
+          "si": "තුන්වනුව, තාපය පදාර්ථයේ අවස්ථාව වෙනස් කළ හැකි ය. අයිස් දිය වී ජලය බවට පත් වේ. නටන ජලය වාෂ්ප බවට පත් වේ. ජලය නටන අතරතුර තව රත් කළත් එහි උෂ්ණත්වය බොහෝ දුරට එකම අගයක පවතී. හතරවනුව, තාපයෙන් වර්ණය වෙනස් විය හැකි ය. පාන් පුළුස්සන විට දුඹුරු පාට වේ. ඉතා රත් වූ යකඩ රතු පාටට දිලිසේ.",
+          "ta": "மூன்றாவதாக, வெப்பம் சடப்பொருளின் நிலையை மாற்றும். பனிக்கட்டி உருகி நீராகும். கொதிக்கும் நீர் நீராவியாகும். நீர் கொதிக்கும்போது மேலும் சூடாக்கினாலும் அதன் வெப்பநிலை ஏறத்தாழ மாறாமல் இருக்கும். நான்காவதாக, வெப்பம் நிறத்தை மாற்றும். பாணை வாட்டும்போது கபில நிறமாகும். மிகவும் சூடான இரும்பு சிவப்பாக ஒளிரும்."
+        }
+      },
+      {
+        "say": {
+          "en": "Heat shapes our environment too. On a sunny day land warms faster than the sea, and this makes the cool sea breeze. The Sun's heat dries clothes and paddy, and lifts water vapour that later falls as rain. Too much heat can cause drought and forest fires, and it can harm coral reefs. Hot things burn, so leave stoves, matches and irons to adults.",
+          "si": "තාපය අපේ පරිසරයට ද බලපායි. හිරු පායන දවසක ගොඩබිම මුහුදට වඩා ඉක්මනින් රත් වේ. ඒ නිසා සිසිල් මුහුදු සුළඟ හමයි. හිරුගේ තාපයෙන් රෙදි හා වී වියළේ. වාෂ්ප වූ ජලය පසුව වැසි ලෙස වැටේ. අධික තාපය නියඟ, ළැව් ගිනි හා කොරල් පරවලට හානි ඇති කළ හැකි ය. උණු දේවලින් පිළිස්සේ. ඒ නිසා ළිප, ගිනිකූරු හා ඉස්ත්‍රික්කය වැඩිහිටියන්ට බාර දෙන්න.",
+          "ta": "வெப்பம் எமது சூழலையும் பாதிக்கிறது. வெயில் நாளில் நிலம் கடலை விட வேகமாகச் சூடாகும். அதனால் குளிர்ந்த கடற்காற்று வீசும். சூரிய வெப்பத்தால் உடைகளும் நெல்லும் உலரும். ஆவியான நீர் பின்னர் மழையாக விழும். அதிக வெப்பம் வரட்சியையும் காட்டுத்தீயையும் ஏற்படுத்தலாம், பவளப்பாறைகளையும் பாதிக்கலாம். சூடான பொருள்கள் சுடும். ஆகவே அடுப்பு, தீக்குச்சி, மின்னழுத்தி ஆகியவற்றைப் பெரியவர்களிடம் விட்டுவிடுங்கள்."
+        }
+      }
+    ],
+    "example": {
+      "en": "Tharindu and his father show that air expands when it is warmed. Step one: they stretch a balloon over the mouth of an empty plastic bottle. The balloon hangs down. Step two: his father pours warm water, not boiling water, into a basin and they stand the bottle in it. Slowly the balloon rises a little. The air in the bottle got warmer and took up more space. Step three: they move the bottle to a basin of cold water. The balloon sinks again. So heating caused expansion, and cooling caused contraction.",
+      "si": "රත් වූ විට වාතය ප්‍රසාරණය වන බව තරිඳු හා තාත්තා පෙන්වති. පළමු පියවර: හිස් ප්ලාස්ටික් බෝතලයක කටට බැලූනයක් අඳිති. බැලූනය පහළට එල්ලේ. දෙවන පියවර: තාත්තා බේසමකට උණුසුම් වතුර දමයි. ඒ නටන වතුර නොවේ. ඔවුහු බෝතලය එහි තබති. සෙමින් සෙමින් බැලූනය ටිකක් එසවේ. බෝතලයේ වාතය උණුසුම් වී වැඩි ඉඩක් ගත්තේ ය. තුන්වන පියවර: බෝතලය සීතල වතුර බේසමකට දමති. බැලූනය නැවත පහළ යයි. ඒ නිසා රත් වීමෙන් ප්‍රසාරණය ද සිසිල් වීමෙන් සංකෝචනය ද සිදු විය.",
+      "ta": "காற்று சூடாகும்போது விரிவடைவதைத் தரிந்துவும் அப்பாவும் காட்டுகிறார்கள். முதலாம் படி: வெற்றுப் பிளாஸ்டிக் போத்தலின் வாயில் ஒரு பலூனை மாட்டுகிறார்கள். பலூன் கீழே தொங்குகிறது. இரண்டாம் படி: அப்பா ஒரு தொட்டியில் இளஞ்சூடான நீரை ஊற்றுகிறார். அது கொதிநீர் அல்ல. அவர்கள் போத்தலை அதில் வைக்கிறார்கள். மெதுவாகப் பலூன் சிறிது எழுகிறது. போத்தலிலுள்ள காற்று சூடாகிக் கூடிய இடத்தை அடைத்தது. மூன்றாம் படி: போத்தலைக் குளிர்ந்த நீரில் வைக்கிறார்கள். பலூன் மீண்டும் தாழ்கிறது. ஆகவே சூடாக்கியதால் விரிவும் குளிரச் செய்ததால் சுருக்கமும் ஏற்பட்டன."
+    },
+    "checks": [
+      {
+        "question": {
+          "en": "Name three ways we get heat.",
+          "si": "අපට තාපය ලැබෙන ආකාර තුනක් කියන්න.",
+          "ta": "எமக்கு வெப்பம் கிடைக்கும் மூன்று வழிகளைக் கூறுங்கள்."
+        },
+        "answer": {
+          "en": "Any three of these: burning fuel, electricity, sunlight, friction.",
+          "si": "මේවායින් ඕනෑම තුනක්: ඉන්ධන දහනය, විදුලිය, හිරු එළිය, ඝර්ෂණය.",
+          "ta": "இவற்றில் ஏதேனும் மூன்று: எரிபொருளை எரித்தல், மின்சாரம், சூரிய ஒளி, உராய்வு."
+        },
+        "hint": {
+          "en": "Think of a stove, an iron, a sunny day and your two palms.",
+          "si": "ළිප, ඉස්ත්‍රික්කය, පායන දවසක් හා ඔබේ අත්ල දෙක ගැන සිතන්න.",
+          "ta": "அடுப்பு, மின்னழுத்தி, வெயில் நாள், உங்கள் இரு உள்ளங்கைகள் ஆகியவற்றை நினைத்துப் பாருங்கள்."
+        }
+      },
+      {
+        "question": {
+          "en": "Why do electric wires between posts hang a little lower on a very hot day?",
+          "si": "ඉතා උණුසුම් දවසක කණු අතර ඇති විදුලි කම්බි ටිකක් පහළට එල්ලෙන්නේ ඇයි?",
+          "ta": "மிகவும் சூடான நாளில் கம்பங்களுக்கு இடையே உள்ள மின்கம்பிகள் சிறிது தாழ்ந்து தொங்குவது ஏன்?"
+        },
+        "answer": {
+          "en": "The metal wires expand when they are heated, so they become a little longer.",
+          "si": "රත් වූ විට ලෝහ කම්බි ප්‍රසාරණය වේ. ඒ නිසා ඒවා ටිකක් දිග වේ.",
+          "ta": "சூடாகும்போது உலோகக் கம்பிகள் விரிவடைகின்றன. அதனால் அவை சிறிது நீளமாகின்றன."
+        },
+        "hint": {
+          "en": "What happens to most things when they are heated? Think about the railway lines.",
+          "si": "බොහෝ දේ රත් වූ විට සිදු වන්නේ කුමක්ද? දුම්රිය පීලි ගැන සිතන්න.",
+          "ta": "பெரும்பாலான பொருள்கள் சூடாகும்போது என்ன நடக்கும்? தண்டவாளங்களை நினைத்துப் பாருங்கள்."
+        }
+      },
+      {
+        "question": {
+          "en": "You put a thermometer in warm water and take it out after one second. Why may the reading be wrong?",
+          "si": "ඔබ උෂ්ණත්වමානයක් උණුසුම් වතුරේ දමා තත්පරයකින් ඉවතට ගන්න. පාඨාංකය වැරදි විය හැක්කේ ඇයි?",
+          "ta": "வெப்பமானியை இளஞ்சூடான நீரில் வைத்து ஒரு விநாடியில் வெளியே எடுக்கிறீர்கள். வாசிப்பு ஏன் தவறாக இருக்கலாம்?"
+        },
+        "answer": {
+          "en": "The reading was still changing. We must wait until it is steady, and read it while the bulb is in the water.",
+          "si": "පාඨාංකය තවමත් වෙනස් වෙමින් තිබිණි. එය නවතින තුරු සිට, බල්බය ජලයේ තිබිය දී කියවිය යුතු ය.",
+          "ta": "வாசிப்பு இன்னும் மாறிக்கொண்டிருந்தது. அது நிலையாகும் வரை காத்திருந்து, குமிழ் நீரில் இருக்கும்போதே வாசிக்க வேண்டும்."
+        },
+        "hint": {
+          "en": "What should you see the reading do before you write it down?",
+          "si": "ලිවීමට පෙර පාඨාංකයට සිදු විය යුත්තේ කුමක්ද?",
+          "ta": "எழுதுவதற்கு முன் வாசிப்பு எப்படி இருக்க வேண்டும்?"
+        }
+      }
+    ],
+    "mistake": {
+      "en": "When we touch ice, we say the cold came into our hand. It feels like that. Really, heat moves from your warm hand to the ice. Heat always flows by itself from the hotter thing to the cooler thing. Your hand loses heat, so it feels cold.",
+      "si": "අයිස් අල්ලන විට සීතල අතට ආවා යැයි අපි කියමු. දැනෙන්නේ එහෙම ය. ඇත්තෙන්ම ඔබේ උණුසුම් අතේ සිට අයිස් වෙත තාපය ගලා යයි. තාපය ඉබේම ගලන්නේ උණුසුම් දෙයක සිට සිසිල් දෙයකට ය. ඔබේ අතින් තාපය ඉවත් වන නිසා සීතලක් දැනේ.",
+      "ta": "பனிக்கட்டியைத் தொடும்போது குளிர் கைக்குள் வந்தது என்கிறோம். அப்படித்தான் தோன்றும். உண்மையில் உங்கள் சூடான கையிலிருந்து பனிக்கட்டிக்கு வெப்பம் செல்கிறது. வெப்பம் தானாகச் சூடான பொருளிலிருந்து குளிர்ந்த பொருளுக்கே செல்லும். உங்கள் கை வெப்பத்தை இழப்பதால் குளிராக உணர்கிறீர்கள்."
+    },
+    "keywords": {
+      "en": [
+        "heat",
+        "temperature",
+        "thermometer",
+        "hot",
+        "cold",
+        "expansion",
+        "expand",
+        "contraction",
+        "melting",
+        "boiling",
+        "friction",
+        "celsius",
+        "effects of heat",
+        "sources of heat",
+        "change of state"
+      ],
+      "si": [
+        "තාපය",
+        "උෂ්ණත්වය",
+        "උෂ්ණත්වමානය",
+        "රස්නය",
+        "උණුසුම",
+        "සීතල",
+        "ප්‍රසාරණය",
+        "සංකෝචනය",
+        "දිය වීම",
+        "නැටීම",
+        "ඝර්ෂණය",
+        "තාප ප්‍රභව",
+        "තාපයේ ඵල",
+        "අවස්ථා විපර්යාස",
+        "thapaya"
+      ],
+      "ta": [
+        "வெப்பம்",
+        "சூடு",
+        "வெப்பநிலை",
+        "வெப்பமானி",
+        "குளிர்",
+        "விரிவு",
+        "விரிவடைதல்",
+        "சுருக்கம்",
+        "உருகுதல்",
+        "கொதித்தல்",
+        "உராய்வு",
+        "வெப்பமுதல்",
+        "நிலைமாற்றம்",
+        "வெப்பத்தின் விளைவுகள்",
+        "veppam"
+      ]
+    }
+  },
+  {
+    "conceptId": "s6-food-interactions",
+    "goal": {
+      "en": "Group animals by what they eat, build food chains and food webs, and explain why plants matter to every animal.",
+      "si": "ආහාරය අනුව සතුන් වර්ග කිරීම, ආහාර දාම හා ආහාර ජාල ගොඩනැගීම සහ සෑම සතෙකුටම ශාක වැදගත් වන්නේ ඇයිදැයි පැහැදිලි කිරීම.",
+      "ta": "உண்ணும் உணவுக்கு ஏற்ப விலங்குகளை வகைப்படுத்தி, உணவுச்சங்கிலிகளையும் உணவுவலைகளையும் உருவாக்கி, தாவரங்கள் எல்லா விலங்குகளுக்கும் ஏன் முக்கியம் என விளக்குதல்."
+    },
+    "parts": [
+      {
+        "say": {
+          "en": "Think of animals at mealtime. An elephant, a deer and a grasshopper eat plants. They are herbivores. A leopard, an eagle and a cobra eat other animals. They are carnivores. A crow and a sloth bear eat both plants and animals. They are omnivores. Most people are omnivores too.",
+          "si": "සතුන් ආහාර ගන්නා අයුරු ගැන සිතන්න. අලියා, මුවා හා තණකොළපෙත්තා ශාක ආහාරයට ගනිති. ඔවුහු ශාකභක්ෂකයෝ ය. දිවියා, රාජාලියා හා නයා වෙනත් සතුන් ආහාරයට ගනිති. ඔවුහු මාංසභක්ෂකයෝ ය. කපුටා හා වලසා ශාක ද සතුන් ද ආහාරයට ගනිති. ඔවුහු සර්වභක්ෂකයෝ ය. බොහෝ මිනිසුන් ද සර්වභක්ෂකයෝ ය.",
+          "ta": "விலங்குகள் உணவு உண்பதை நினைத்துப் பாருங்கள். யானை, மான், வெட்டுக்கிளி ஆகியவை தாவரங்களை உண்ணும். அவை தாவரவுண்ணிகள். சிறுத்தை, கழுகு, நாகபாம்பு ஆகியவை வேறு விலங்குகளை உண்ணும். அவை ஊனுண்ணிகள். காகமும் கரடியும் தாவரங்களையும் விலங்குகளையும் உண்ணும். அவை அனைத்துமுண்ணிகள். பெரும்பாலான மனிதரும் அனைத்துமுண்ணிகளே."
+        },
+        "show": "Herbivore · ශාකභක්ෂකයා · தாவரவுண்ணி | Carnivore · මාංසභක්ෂකයා · ஊனுண்ணி"
+      },
+      {
+        "say": {
+          "en": "Green plants make food with the energy of sunlight. So they are called producers. Animals cannot make food. They eat plants or other animals, so they are called consumers. In the sea, tiny floating living things called algae also make food with sunlight.",
+          "si": "හරිත ශාක හිරු එළියේ ශක්තියෙන් ආහාර නිපදවයි. ඒ නිසා ඒවා නිෂ්පාදකයෝ ලෙස හඳුන්වයි. සතුන්ට ආහාර නිපදවිය නොහැකි ය. ඔවුහු ශාක හෝ වෙනත් සතුන් ආහාරයට ගනිති. ඒ නිසා ඔවුන් යැපෙන්නෝ ලෙස හඳුන්වයි. මුහුදේ පාවෙන ඇල්ගී නම් ඉතා කුඩා ජීවීන් ද හිරු එළියෙන් ආහාර නිපදවයි.",
+          "ta": "பச்சைத் தாவரங்கள் சூரிய ஒளியின் சக்தியால் உணவு தயாரிக்கின்றன. ஆகவே அவை உற்பத்தியாக்கிகள் எனப்படும். விலங்குகளால் உணவு தயாரிக்க முடியாது. அவை தாவரங்களையோ வேறு விலங்குகளையோ உண்ணும். ஆகவே அவை நுகரிகள் எனப்படும். கடலில் மிதக்கும் அல்கா எனும் மிகச் சிறிய உயிரங்கிகளும் சூரிய ஒளியால் உணவு தயாரிக்கின்றன."
+        },
+        "show": "Producer · නිෂ්පාදකයා · உற்பத்தியாக்கி | Consumer · යැපෙන්නා · நுகரி"
+      },
+      {
+        "say": {
+          "en": "Grass is not a leopard's food. Does a leopard need plants? Yes. The leopard eats a deer, and the deer ate plants. A deer depends on plants directly. A leopard depends on plants indirectly. If there were no plants, there would be no deer, and then no food for the leopard.",
+          "si": "දිවියාගේ ආහාරය තණකොළ නොවේ. එසේ නම් දිවියාට ශාක අවශ්‍යද? ඔව්. දිවියා මුවෙකු ආහාරයට ගනියි. ඒ මුවා කෑවේ ශාක ය. මුවා ශාක මත සෘජුව යැපෙයි. දිවියා ශාක මත වක්‍රව යැපෙයි. ශාක නැත්නම් මුවන් ද නැත. එවිට දිවියාට ආහාර ද නැත.",
+          "ta": "புல் சிறுத்தையின் உணவு அல்ல. அப்படியானால் சிறுத்தைக்குத் தாவரங்கள் தேவையா? ஆம். சிறுத்தை மானை உண்கிறது. அந்த மான் தாவரங்களை உண்டது. மான் தாவரங்களில் நேரடியாகத் தங்கியுள்ளது. சிறுத்தை தாவரங்களில் மறைமுகமாகத் தங்கியுள்ளது. தாவரங்கள் இல்லாவிட்டால் மான்களும் இல்லை. பின்னர் சிறுத்தைக்கு உணவும் இல்லை."
+        }
+      },
+      {
+        "say": {
+          "en": "In a paddy field, a grasshopper eats the paddy leaves. A frog eats the grasshopper. A rat snake eats the frog. This line is a food chain. Each member is a link. The first link is always a producer. We draw an arrow from the food to the animal that eats it. The arrow shows where the energy goes.",
+          "si": "කුඹුරක තණකොළපෙත්තා ගොයම් කොළ කයි. ගෙම්බා තණකොළපෙත්තා ගිලියි. ගැරඬියා ගෙම්බා ගිලියි. මෙසේ පෙළට ඇති සම්බන්ධය ආහාර දාමයකි. එක් එක් සාමාජිකයා පුරුකකි. පළමු පුරුක නිෂ්පාදකයෙකි. ඊතලය අඳින්නේ ආහාරයේ සිට එය කන සතා දෙසට ය. ඊතලයෙන් පෙන්වන්නේ ශක්තිය යන දිශාවයි.",
+          "ta": "ஒரு வயலில் வெட்டுக்கிளி நெற்பயிரின் இலைகளை உண்ணும். தவளை வெட்டுக்கிளியை உண்ணும். சாரைப்பாம்பு தவளையை உண்ணும். இவ்வாறு வரிசையாக உள்ள தொடர்பு உணவுச்சங்கிலி. ஒவ்வோர் அங்கமும் ஓர் இணைப்பு. முதல் இணைப்பு எப்போதும் ஓர் உற்பத்தியாக்கி. உணவிலிருந்து அதை உண்ணும் விலங்கை நோக்கி அம்புக்குறி வரைவோம். சக்தி செல்லும் திசையை அது காட்டும்."
+        },
+        "show": "paddy → grasshopper → frog → snake | ගොයම් → පෙත්තා → ගෙම්බා → ගැරඬියා | நெல் → வெட்டுக்கிளி → தவளை → பாம்பு"
+      },
+      {
+        "say": {
+          "en": "Most animals eat more than one kind of food. A rat also eats paddy, and the rat snake eats rats as well as frogs. When we join many food chains, we get a food web. Start at a plant, follow the arrows one by one to the last animal, and you have picked out one food chain.",
+          "si": "බොහෝ සතුන් ආහාර වර්ග කිහිපයක් ගනිති. මීයා ද වී කයි. ගැරඬියා ගෙම්බන් මෙන්ම මීයන් ද ආහාරයට ගනියි. ආහාර දාම රැසක් එකට සම්බන්ධ කළ විට ආහාර ජාලයක් ලැබේ. ශාකයකින් පටන් ගෙන ඊතල එකින් එක අනුගමනය කර අවසාන සතා වෙත යන්න. එවිට ඔබ එක් ආහාර දාමයක් තෝරා ගෙන ඇත.",
+          "ta": "பெரும்பாலான விலங்குகள் ஒன்றுக்கு மேற்பட்ட உணவுகளை உண்ணும். எலியும் நெல்லை உண்ணும். சாரைப்பாம்பு தவளைகளை மட்டுமல்ல எலிகளையும் உண்ணும். பல உணவுச்சங்கிலிகளை இணைத்தால் உணவுவலை கிடைக்கும். ஒரு தாவரத்தில் தொடங்கி அம்புக்குறிகளை ஒவ்வொன்றாகப் பின்பற்றி இறுதி விலங்கு வரை செல்லுங்கள். அது ஓர் உணவுச்சங்கிலி."
+        }
+      },
+      {
+        "say": {
+          "en": "Every link matters. If people kill the snakes in a paddy field, rats may increase and eat more paddy. This is the balance of nature. We protect it when we do not harm animals or cut down their homes. Never go close to a snake. Move away and tell an adult.",
+          "si": "සෑම පුරුකක්ම වැදගත් ය. කුඹුරක සිටින සර්පයන් මැරුවොත් මීයන් වැඩි වී වී වැඩියෙන් කෑමට ඉඩ ඇත. මෙය ස්වභාවධර්මයේ සමතුලිතතාවයි. සතුන්ට හිංසා නොකර, ඔවුන් වාසය කරන තැන් විනාශ නොකර අපි එය රකිමු. සර්පයෙකු ළඟට යන්න එපා. ඉවතට ගොස් වැඩිහිටියෙකුට කියන්න.",
+          "ta": "ஒவ்வோர் இணைப்பும் முக்கியம். வயலிலுள்ள பாம்புகளைக் கொன்றால் எலிகள் பெருகி அதிக நெல்லை உண்ணலாம். இது இயற்கையின் சமநிலை. விலங்குகளைத் துன்புறுத்தாமலும் அவற்றின் வாழிடங்களை அழிக்காமலும் இருந்தால் அதைப் பாதுகாக்கலாம். பாம்புக்கு அருகில் செல்ல வேண்டாம். விலகிச் சென்று பெரியவரிடம் சொல்லுங்கள்."
+        }
+      }
+    ],
+    "example": {
+      "en": "Sivani watches a guava tree in her garden and writes what she sees. Step one: caterpillars eat the guava leaves. Step two: a magpie robin catches a caterpillar. Step three: the neighbour's cat hunts the bird. She starts with the plant and draws the arrows: guava leaf, caterpillar, magpie robin, cat. The guava tree is the producer. The caterpillar is a herbivore. Next she sees a squirrel eating the guava fruit, and she knows the cat hunts squirrels too. She adds them, and now she has a small food web.",
+      "si": "සිවානි ගෙවත්තේ පේර ගස දෙස බලා දකින දේ ලියයි. පළමු පියවර: දළඹුවෝ පේර කොළ කති. දෙවන පියවර: පොල්කිච්චෙක් දළඹුවෙකු අල්ලා ගනියි. තුන්වන පියවර: අසල්වැසි නිවසේ පූසා කුරුල්ලා දඩයම් කරයි. ඇය ශාකයෙන් පටන් ගෙන ඊතල අඳියි: පේර කොළය, දළඹුවා, පොල්කිච්චා, පූසා. පේර ගස නිෂ්පාදකයා ය. දළඹුවා ශාකභක්ෂකයෙකි. ඊළඟට ලේනෙක් පේර ගෙඩි කනු ඇය දකියි. පූසා ලේනුන් ද දඩයම් කරන බව ඇය දනියි. ඒවා ද එකතු කළ විට කුඩා ආහාර ජාලයක් ලැබේ.",
+      "ta": "சிவானி தன் தோட்டத்துக் கொய்யா மரத்தைக் கவனித்துக் காண்பவற்றை எழுதுகிறாள். முதலாம் படி: மயிர்க்கொட்டிகள் கொய்யா இலைகளை உண்கின்றன. இரண்டாம் படி: ஒரு குண்டுக்கரிச்சான் குருவி மயிர்க்கொட்டி ஒன்றைப் பிடிக்கிறது. மூன்றாம் படி: அயல்வீட்டுப் பூனை அந்தப் பறவையை வேட்டையாடுகிறது. அவள் தாவரத்தில் தொடங்கி அம்புக்குறி வரைகிறாள்: கொய்யா இலை, மயிர்க்கொட்டி, குண்டுக்கரிச்சான், பூனை. கொய்யா மரம் உற்பத்தியாக்கி. மயிர்க்கொட்டி தாவரவுண்ணி. பின்னர் ஓர் அணில் கொய்யாப் பழத்தை உண்பதைக் காண்கிறாள். பூனை அணில்களையும் வேட்டையாடும் என்பது அவளுக்குத் தெரியும். அவற்றையும் சேர்த்ததும் ஒரு சிறிய உணவுவலை கிடைக்கிறது."
+    },
+    "checks": [
+      {
+        "question": {
+          "en": "A hen eats rice, green leaves and worms. Is it a herbivore, a carnivore or an omnivore?",
+          "si": "කිකිළිය සහල්, කොළ හා පණුවන් කයි. ඇය ශාකභක්ෂකයෙක්ද, මාංසභක්ෂකයෙක්ද, සර්වභක්ෂකයෙක්ද?",
+          "ta": "கோழி அரிசி, பச்சை இலைகள், புழுக்கள் ஆகியவற்றை உண்ணும். அது தாவரவுண்ணியா, ஊனுண்ணியா, அனைத்துமுண்ணியா?"
+        },
+        "answer": {
+          "en": "An omnivore, because it eats both plants and animals.",
+          "si": "සර්වභක්ෂකයෙකි. ශාක ද සතුන් ද ආහාරයට ගන්නා නිසා ය.",
+          "ta": "அனைத்துமுண்ணி. ஏனெனில் அது தாவரங்களையும் விலங்குகளையும் உண்ணும்."
+        },
+        "hint": {
+          "en": "Which of its foods come from plants, and which are animals?",
+          "si": "එහි ආහාරවලින් ශාකවලින් ලැබෙන්නේ මොනවාද? සතුන් වන්නේ මොනවාද?",
+          "ta": "அதன் உணவுகளில் தாவரங்களிலிருந்து கிடைப்பவை எவை? விலங்குகள் எவை?"
+        }
+      },
+      {
+        "question": {
+          "en": "Put these in order to make a food chain: frog, grass, snake, grasshopper.",
+          "si": "මේවා පිළිවෙළට තබා ආහාර දාමයක් සාදන්න: ගෙම්බා, තණකොළ, සර්පයා, තණකොළපෙත්තා.",
+          "ta": "இவற்றை ஒழுங்குபடுத்தி ஓர் உணவுச்சங்கிலியை உருவாக்குங்கள்: தவளை, புல், பாம்பு, வெட்டுக்கிளி."
+        },
+        "answer": {
+          "en": "Grass, grasshopper, frog, snake. The arrows go from the food to the eater.",
+          "si": "තණකොළ, තණකොළපෙත්තා, ගෙම්බා, සර්පයා. ඊතල යන්නේ ආහාරයේ සිට එය කන සතා දෙසට ය.",
+          "ta": "புல், வெட்டுக்கிளி, தவளை, பாம்பு. அம்புக்குறி உணவிலிருந்து அதை உண்பதை நோக்கிச் செல்லும்."
+        },
+        "hint": {
+          "en": "A food chain starts with a producer. Which one is it?",
+          "si": "ආහාර දාමයක් පටන් ගන්නේ නිෂ්පාදකයෙකුගෙනි. මේවායින් ඒ කුමක්ද?",
+          "ta": "உணவுச்சங்கிலி ஓர் உற்பத்தியாக்கியில் தொடங்கும். இவற்றில் அது எது?"
+        }
+      },
+      {
+        "question": {
+          "en": "An eagle eats only animals. How does it still depend on plants?",
+          "si": "රාජාලියා ආහාරයට ගන්නේ සතුන් පමණි. එසේ වුවත් ඌ ශාක මත යැපෙන්නේ කෙසේද?",
+          "ta": "கழுகு விலங்குகளை மட்டுமே உண்ணும். ஆனாலும் அது தாவரங்களில் எப்படித் தங்கியுள்ளது?"
+        },
+        "answer": {
+          "en": "The animals it eats, or the food of those animals, got their food from plants. So the eagle depends on plants indirectly.",
+          "si": "රාජාලියා කන සතුන්ගේ ආහාර දාමය පටන් ගන්නේ ශාකවලිනි. ඒ නිසා රාජාලියා ශාක මත වක්‍රව යැපෙයි.",
+          "ta": "கழுகு உண்ணும் விலங்குகளின் உணவுச்சங்கிலி தாவரங்களில் தொடங்குகிறது. ஆகவே கழுகு தாவரங்களில் மறைமுகமாகத் தங்கியுள்ளது."
+        },
+        "hint": {
+          "en": "Think about what the eagle's prey eats.",
+          "si": "රාජාලියා අල්ලා ගන්නා සතා කන්නේ මොනවාදැයි සිතන්න.",
+          "ta": "கழுகு பிடிக்கும் விலங்கு எதை உண்ணும் என்று நினைத்துப் பாருங்கள்."
+        }
+      }
+    ],
+    "mistake": {
+      "en": "Many children draw the arrow from the snake to the frog, because the snake catches the frog. That is a natural way to think. But the arrow means energy goes to. The frog's energy goes to the snake. So point the arrow at the animal that eats.",
+      "si": "සර්පයා ගෙම්බා අල්ලා ගන්නා නිසා බොහෝ ළමයි සර්පයාගේ සිට ගෙම්බා දෙසට ඊතලය අඳිති. එසේ සිතීම සාමාන්‍ය දෙයකි. එහෙත් ඊතලයෙන් පෙන්වන්නේ ශක්තිය යන දිශාවයි. ගෙම්බාගේ ශක්තිය යන්නේ සර්පයා වෙත ය. ඒ නිසා ඊතලය කන සතා දෙසට යොමු කරන්න.",
+      "ta": "பாம்பு தவளையைப் பிடிப்பதால் பல பிள்ளைகள் பாம்பிலிருந்து தவளையை நோக்கி அம்புக்குறி வரைவார்கள். அப்படி நினைப்பது இயல்பு. ஆனால் அம்புக்குறி சக்தி செல்லும் திசையைக் காட்டுகிறது. தவளையின் சக்தி பாம்புக்குச் செல்கிறது. ஆகவே உண்ணும் விலங்கை நோக்கி அம்புக்குறியை வரையுங்கள்."
+    },
+    "keywords": {
+      "en": [
+        "food chain",
+        "food chains",
+        "food web",
+        "food webs",
+        "herbivore",
+        "herbivores",
+        "carnivore",
+        "carnivores",
+        "omnivore",
+        "omnivores",
+        "producer",
+        "consumer",
+        "balance of nature",
+        "what animals eat",
+        "link"
+      ],
+      "si": [
+        "ආහාර දාමය",
+        "ආහාර දාම",
+        "ආහාර ජාලය",
+        "ශාකභක්ෂක",
+        "ශාකභක්ෂකයා",
+        "මාංසභක්ෂක",
+        "මාංසභක්ෂකයා",
+        "සර්වභක්ෂක",
+        "සර්වභක්ෂකයා",
+        "නිෂ්පාදකයා",
+        "යැපෙන්නා",
+        "පුරුක",
+        "සතුන්ගේ ආහාර",
+        "ස්වභාවධර්මයේ සමතුලිතතාව",
+        "ahara damaya"
+      ],
+      "ta": [
+        "உணவுச்சங்கிலி",
+        "உணவுச் சங்கிலி",
+        "உணவுவலை",
+        "உணவு வலை",
+        "தாவரவுண்ணி",
+        "தாவர உண்ணி",
+        "ஊனுண்ணி",
+        "அனைத்துமுண்ணி",
+        "உற்பத்தியாக்கி",
+        "நுகரி",
+        "இணைப்பு",
+        "விலங்குகளின் உணவு",
+        "இயற்கைச் சமநிலை",
+        "unavu sangili"
+      ]
+    }
+  },
+  {
+    "conceptId": "s6-weather-climate",
+    "goal": {
+      "en": "Tell weather from climate, measure and record the weather, and describe weather-related disasters and how to stay safe.",
+      "si": "කාලගුණය හා දේශගුණය වෙන් කර හඳුනා ගැනීම, කාලගුණය මැන සටහන් කිරීම සහ කාලගුණය ආශ්‍රිත ආපදා හා ඒවායින් ආරක්ෂා වන ආකාරය විස්තර කිරීම.",
+      "ta": "வானிலையையும் காலநிலையையும் வேறுபடுத்தி, வானிலையை அளந்து பதிவுசெய்து, வானிலை தொடர்பான அனர்த்தங்களையும் பாதுகாப்பாக இருக்கும் வழிகளையும் விவரித்தல்."
+    },
+    "parts": [
+      {
+        "say": {
+          "en": "This morning was sunny, and now it is raining. That is weather. Weather is the condition of the air at one place over a short time. Climate is the usual pattern of weather at a place over many years, about thirty years or more. Nuwara Eliya has a cool climate. Hambantota has a warm, dry climate.",
+          "si": "අද උදේ හිරු පායා තිබිණි. දැන් වැස්ස ය. ඒ කාලගුණයයි. කාලගුණය යනු එක් ස්ථානයක කෙටි කාලයක් තුළ වාතයේ පවතින තත්ත්වයයි. දේශගුණය යනු එක් ස්ථානයක වසර තිහක් පමණ හෝ ඊට වැඩි කාලයක් තිස්සේ සාමාන්‍යයෙන් පවතින කාලගුණ රටාවයි. නුවරඑළියේ දේශගුණය සිසිල් ය. හම්බන්තොට දේශගුණය උණුසුම් හා වියළි ය.",
+          "ta": "இன்று காலை வெயில் அடித்தது. இப்போது மழை பெய்கிறது. இது வானிலை. வானிலை என்பது ஓரிடத்தில் குறுகிய காலத்தில் வளிமண்டலத்தில் நிலவும் நிலை. காலநிலை என்பது ஓரிடத்தில் ஏறத்தாழ முப்பது ஆண்டுகள் அல்லது அதற்கு மேலாக வழமையாக நிலவும் வானிலைக் கோலம். நுவரெலியாவின் காலநிலை குளிரானது. அம்பாந்தோட்டையின் காலநிலை சூடானதும் வரண்டதும் ஆகும்."
+        },
+        "show": "Weather · කාලගුණය · வானிலை | Climate · දේශගුණය · காலநிலை"
+      },
+      {
+        "say": {
+          "en": "Four things help us describe the weather. Rain is how much water falls. Wind is moving air, with a speed and a direction. Temperature is how hot or cold the air is. Humidity is how much water vapour is in the air. On a humid day, sweat and wet clothes dry slowly.",
+          "si": "කාලගුණය විස්තර කිරීමට සාධක හතරක් උදව් වේ. වර්ෂාව යනු වැටෙන ජල ප්‍රමාණයයි. සුළඟ යනු චලනය වන වාතයයි. එයට වේගයක් හා දිශාවක් ඇත. උෂ්ණත්වය යනු වාතය කොතරම් උණුසුම්ද සීතලද යන්නයි. ආර්ද්‍රතාව යනු වාතයේ ඇති ජල වාෂ්ප ප්‍රමාණයයි. ආර්ද්‍රතාව වැඩි දවසක දහඩිය හා තෙත් රෙදි වියළෙන්නේ සෙමිනි.",
+          "ta": "வானிலையை விவரிக்க நான்கு காரணிகள் உதவுகின்றன. மழை என்பது விழும் நீரின் அளவு. காற்று என்பது அசையும் வளி. அதற்கு வேகமும் திசையும் உண்டு. வெப்பநிலை என்பது வளி எவ்வளவு சூடாக அல்லது குளிராக உள்ளது என்பது. ஈரப்பதன் என்பது வளியிலுள்ள நீராவியின் அளவு. ஈரப்பதன் கூடிய நாளில் வியர்வையும் ஈரமான உடைகளும் மெதுவாகவே உலரும்."
+        }
+      },
+      {
+        "say": {
+          "en": "Scientists use instruments to measure these. A thermometer measures temperature. A rain gauge measures rainfall in millimetres. An anemometer measures wind speed. A wind vane points to where the wind is coming from. A hygrometer measures humidity.",
+          "si": "මේවා මැනීමට විද්‍යාඥයෝ උපකරණ භාවිත කරති. උෂ්ණත්වමානයෙන් උෂ්ණත්වය මනියි. වර්ෂාමානයෙන් වර්ෂාපතනය මිලිමීටරවලින් මනියි. අනිලමානයෙන් සුළඟේ වේගය මනියි. සුළං දිශා දර්ශකය සුළඟ එන දිශාව පෙන්වයි. ආර්ද්‍රතාමානයෙන් ආර්ද්‍රතාව මනියි.",
+          "ta": "இவற்றை அளக்க விஞ்ஞானிகள் கருவிகளைப் பயன்படுத்துகிறார்கள். வெப்பமானி வெப்பநிலையை அளக்கும். மழைமானி மழைவீழ்ச்சியை மில்லிமீற்றரில் அளக்கும். காற்றுவேகமானி காற்றின் வேகத்தை அளக்கும். காற்றுத்திசைகாட்டி காற்று வரும் திசையைக் காட்டும். ஈரமானி ஈரப்பதனை அளக்கும்."
+        },
+        "show": "°C · mm"
+      },
+      {
+        "say": {
+          "en": "In Sri Lanka two monsoon winds bring much of our rain. From about May to September the south-west monsoon brings rain mainly to the south-west. From about December to February the north-east monsoon brings rain mainly to the north and east. Farmers plan paddy around this rain.",
+          "si": "ශ්‍රී ලංකාවට වැස්සෙන් විශාල කොටසක් ලැබෙන්නේ මෝසම් සුළං දෙකකිනි. මැයි සිට සැප්තැම්බර් දක්වා පමණ නිරිතදිග මෝසමෙන් ප්‍රධාන වශයෙන් නිරිතදිග ප්‍රදේශවලට වැසි ලැබේ. දෙසැම්බර් සිට පෙබරවාරි දක්වා පමණ ඊසානදිග මෝසමෙන් ප්‍රධාන වශයෙන් උතුරු හා නැගෙනහිර ප්‍රදේශවලට වැසි ලැබේ. ගොවීහු මේ වැසි බලා වී වගා කරති.",
+          "ta": "இலங்கைக்கு மழையில் பெரும்பகுதியை இரண்டு பருவக்காற்றுகள் தருகின்றன. ஏறத்தாழ மே முதல் செப்டெம்பர் வரை தென்மேல் பருவக்காற்று முக்கியமாகத் தென்மேற்குப் பகுதிகளுக்கு மழை தரும். ஏறத்தாழ டிசம்பர் முதல் பெப்ரவரி வரை வடகீழ்ப் பருவக்காற்று முக்கியமாக வடக்கு, கிழக்குப் பகுதிகளுக்கு மழை தரும். விவசாயிகள் இந்த மழைக்கேற்ப நெற்செய்கை செய்கிறார்கள்."
+        }
+      },
+      {
+        "say": {
+          "en": "Sometimes weather becomes dangerous. A flood is too much water covering land. A cyclone is a very strong spinning storm. A drought is a long time with too little rain. A landslide is soil and rock sliding down a slope, often after heavy rain. As Earth's climate gets warmer, very heavy rain and some other extreme weather are becoming more common in many places.",
+          "si": "සමහර විට කාලගුණය අනතුරුදායක වේ. ගංවතුර යනු අධික ජලයෙන් ගොඩබිම යට වීමයි. සුළි සුළඟ යනු කැරකෙන ඉතා ප්‍රබල කුණාටුවකි. නියඟය යනු දිගු කාලයක් ඉතා අඩුවෙන් වැසි ලැබීමයි. නාය යාම යනු පස හා ගල් බෑවුමක් දිගේ පහළට ලිස්සා යාමයි. එය බොහෝ විට සිදු වන්නේ අධික වැසිවලින් පසුව ය. පෘථිවියේ දේශගුණය උණුසුම් වන නිසා අධික වැසි වැනි තත්ත්ව බොහෝ ප්‍රදේශවල වැඩි වෙමින් පවතී.",
+          "ta": "சில வேளைகளில் வானிலை ஆபத்தானதாகும். வெள்ளம் என்பது அதிக நீர் நிலத்தை மூடுவது. சூறாவளி என்பது சுழலும் மிகப் பலமான புயல். வரட்சி என்பது நீண்ட காலம் மிகக் குறைந்த மழை பெய்வது. மண்சரிவு என்பது மண்ணும் பாறையும் சரிவில் கீழே சரிவது. இது பெரும்பாலும் கடும் மழைக்குப் பின் நிகழும். பூமியின் காலநிலை வெப்பமடைவதால் கடும் மழை போன்ற நிலைகள் பல இடங்களில் அதிகரித்து வருகின்றன."
+        }
+      },
+      {
+        "say": {
+          "en": "We can prepare and stay safe. Listen to weather news and official warnings with your family. Keep drinking water, medicine, a torch and important papers ready in a bag. Never walk or play in flood water. If the ground on a slope cracks or trees begin to lean, tell an adult and move away at once.",
+          "si": "අපට සූදානම් වී ආරක්ෂා විය හැකි ය. පවුලේ අය සමඟ කාලගුණ පුවත් හා නිල අනතුරු ඇඟවීම් අසන්න. බීමට වතුර, බෙහෙත්, විදුලි පන්දමක් හා වැදගත් ලේඛන බෑගයක සූදානම් කර තබන්න. ගංවතුරේ ඇවිදින්න හෝ සෙල්ලම් කරන්න එපා. බෑවුමක පොළොව ඉරි තැලුණොත් හෝ ගස් ඇල වුණොත් වැඩිහිටියෙකුට කියා වහාම ඉවත් වන්න.",
+          "ta": "நாம் ஆயத்தமாகிப் பாதுகாப்பாக இருக்கலாம். குடும்பத்தினருடன் வானிலைச் செய்திகளையும் உத்தியோகபூர்வ எச்சரிக்கைகளையும் கேளுங்கள். குடிநீர், மருந்து, மின்சூள், முக்கிய ஆவணங்கள் ஆகியவற்றை ஒரு பையில் ஆயத்தமாக வைத்திருங்கள். வெள்ளநீரில் நடக்கவோ விளையாடவோ வேண்டாம். சரிவான நிலத்தில் வெடிப்பு ஏற்பட்டாலோ மரங்கள் சாய்ந்தாலோ பெரியவரிடம் சொல்லி உடனே விலகிச் செல்லுங்கள்."
+        }
+      }
+    ],
+    "example": {
+      "en": "Dilshan makes a rain gauge. Step one: he takes a clear jar with straight sides and a flat bottom, and stands it in the open, away from trees and roofs. Step two: each morning at eight he measures the water with a ruler, writes it down and empties the jar. On Monday he finds five millimetres, on Tuesday none, and on Wednesday twenty millimetres. Step three: he draws a bar chart. Wednesday has the tallest bar, so it was the wettest day. The three days together had twenty-five millimetres.",
+      "si": "දිල්ෂාන් වර්ෂාමානයක් සාදයි. පළමු පියවර: බිත්ති කෙළින් ඇති, පතුල පැතලි, විනිවිද පෙනෙන භාජනයක් ගෙන ගස් හා වහලවලින් ඈත් වූ එළිමහන් තැනක තබයි. දෙවන පියවර: සෑම උදෑසනකම අටට කෝදුවකින් ජලයේ උස මැන, ලියා, භාජනය හිස් කරයි. සඳුදා මිලිමීටර පහකි. අඟහරුවාදා කිසිවක් නැත. බදාදා මිලිමීටර විස්සකි. තුන්වන පියවර: තීරු ප්‍රස්තාරයක් අඳියි. උසම තීරුව බදාදා ය. ඒ නිසා වැඩියෙන්ම වැස්ස ලැබුණේ එදින ය. දින තුනේම එකතුව මිලිමීටර විසිපහකි.",
+      "ta": "டில்ஷான் ஒரு மழைமானியைச் செய்கிறான். முதலாம் படி: நேரான பக்கங்களும் தட்டையான அடியும் கொண்ட தெளிவான சாடியை எடுத்து, மரங்களும் கூரைகளும் இல்லாத திறந்த இடத்தில் வைக்கிறான். இரண்டாம் படி: தினமும் காலை எட்டு மணிக்கு அளவுகோலால் நீரின் உயரத்தை அளந்து எழுதி, சாடியை வெறுமையாக்குகிறான். திங்கள் ஐந்து மில்லிமீற்றர். செவ்வாய் எதுவுமில்லை. புதன் இருபது மில்லிமீற்றர். மூன்றாம் படி: சட்ட வரைபு வரைகிறான். புதனுக்கே உயரமான சட்டம். ஆகவே அன்றே அதிக மழை. மூன்று நாள்களும் சேர்த்து இருபத்தைந்து மில்லிமீற்றர்."
+    },
+    "checks": [
+      {
+        "question": {
+          "en": "Is this weather or climate: Jaffna is usually hot and dry in July?",
+          "si": "මෙය කාලගුණයද, දේශගුණයද: යාපනය සාමාන්‍යයෙන් ජූලි මාසයේ උණුසුම් හා වියළි ය?",
+          "ta": "இது வானிலையா, காலநிலையா: யாழ்ப்பாணம் வழமையாக யூலை மாதத்தில் சூடாகவும் வரண்டும் இருக்கும்?"
+        },
+        "answer": {
+          "en": "Climate, because it tells the usual pattern over many years.",
+          "si": "දේශගුණය. වසර ගණනාවක් තිස්සේ සාමාන්‍යයෙන් පවතින රටාවක් එයින් කියවෙන නිසා ය.",
+          "ta": "காலநிலை. ஏனெனில் பல ஆண்டுகளாக வழமையாக நிலவும் கோலத்தை அது கூறுகிறது."
+        },
+        "hint": {
+          "en": "Look at the word usually. Is this about one day or many years?",
+          "si": "සාමාන්‍යයෙන් යන වචනය බලන්න. මෙය එක දවසක් ගැනද, වසර ගණනාවක් ගැනද?",
+          "ta": "வழமையாக என்ற சொல்லைப் பாருங்கள். இது ஒரு நாளைப் பற்றியதா, பல ஆண்டுகளைப் பற்றியதா?"
+        }
+      },
+      {
+        "question": {
+          "en": "Which instrument measures wind speed, and which one shows wind direction?",
+          "si": "සුළඟේ වේගය මනින උපකරණය කුමක්ද? සුළඟේ දිශාව පෙන්වන උපකරණය කුමක්ද?",
+          "ta": "காற்றின் வேகத்தை அளக்கும் கருவி எது? காற்றின் திசையைக் காட்டும் கருவி எது?"
+        },
+        "answer": {
+          "en": "An anemometer measures wind speed. A wind vane shows wind direction.",
+          "si": "වේගය මනින්නේ අනිලමානයෙනි. දිශාව පෙන්වන්නේ සුළං දිශා දර්ශකයයි.",
+          "ta": "காற்றுவேகமானி வேகத்தை அளக்கும். காற்றுத்திசைகாட்டி திசையைக் காட்டும்."
+        },
+        "hint": {
+          "en": "One spins faster when the wind is stronger. The other has an arrow that turns.",
+          "si": "සුළඟ වැඩි වන විට එකක් වේගයෙන් කැරකේ. අනෙකට හැරෙන ඊතලයක් ඇත.",
+          "ta": "காற்று பலமாகும்போது ஒன்று வேகமாகச் சுழலும். மற்றையதில் திரும்பும் அம்புக்குறி உண்டு."
+        }
+      },
+      {
+        "question": {
+          "en": "Heavy rain has fallen for two days and you see new cracks in the slope behind a house. What danger may be coming, and what should you do?",
+          "si": "දින දෙකක් තිස්සේ අධික වැසි ලැබී ඇත. නිවසක් පිටුපස බෑවුමේ අලුත් ඉරිතැලීම් පෙනේ. එන්නට ඉඩ ඇති අනතුර කුමක්ද? ඔබ කළ යුත්තේ කුමක්ද?",
+          "ta": "இரண்டு நாள்களாகக் கடும் மழை பெய்துள்ளது. ஒரு வீட்டின் பின்னால் உள்ள சரிவில் புதிய வெடிப்புகள் தெரிகின்றன. என்ன ஆபத்து வரலாம்? நீங்கள் என்ன செய்ய வேண்டும்?"
+        },
+        "answer": {
+          "en": "A landslide may happen. Tell an adult and move to a safe place at once.",
+          "si": "නාය යාමක් සිදු විය හැකි ය. වැඩිහිටියෙකුට කියා වහාම ආරක්ෂිත තැනකට යන්න.",
+          "ta": "மண்சரிவு ஏற்படலாம். பெரியவரிடம் சொல்லி உடனே பாதுகாப்பான இடத்துக்குச் செல்லுங்கள்."
+        },
+        "hint": {
+          "en": "What can wet, heavy soil on a slope do?",
+          "si": "බෑවුමක ඇති තෙත්, බර පසට සිදු විය හැක්කේ කුමක්ද?",
+          "ta": "சரிவிலுள்ள ஈரமான, பாரமான மண்ணுக்கு என்ன நடக்கலாம்?"
+        }
+      }
+    ],
+    "mistake": {
+      "en": "After one cold day, someone may say the climate has changed. One day is only weather. To know about climate, scientists look at records from many years. One storm alone does not tell us everything, but a pattern over many years does.",
+      "si": "එක සීතල දවසකින් පසු දේශගුණය වෙනස් වී ඇතැයි යමෙක් කියනු ඇත. එක දවසක් යනු කාලගුණය පමණි. දේශගුණය ගැන දැන ගැනීමට විද්‍යාඥයෝ වසර ගණනාවක වාර්තා බලති. එක කුණාටුවකින් පමණක් සියල්ල කිව නොහැකි ය. වසර ගණනාවක රටාවකින් එය පෙනේ.",
+      "ta": "ஒரு குளிரான நாளின் பின் காலநிலை மாறிவிட்டது என்று யாராவது சொல்லலாம். ஒரு நாள் என்பது வானிலை மட்டுமே. காலநிலையை அறிய விஞ்ஞானிகள் பல ஆண்டுகளின் பதிவுகளைப் பார்க்கிறார்கள். ஒரு புயல் மட்டும் எல்லாவற்றையும் கூறாது. பல ஆண்டுகளின் கோலமே அதைக் காட்டும்."
+    },
+    "keywords": {
+      "en": [
+        "weather",
+        "climate",
+        "climate change",
+        "rain",
+        "rainfall",
+        "wind",
+        "humidity",
+        "rain gauge",
+        "wind vane",
+        "anemometer",
+        "hygrometer",
+        "flood",
+        "cyclone",
+        "drought",
+        "landslide"
+      ],
+      "si": [
+        "කාලගුණය",
+        "දේශගුණය",
+        "වැස්ස",
+        "වර්ෂාපතනය",
+        "සුළඟ",
+        "ආර්ද්‍රතාව",
+        "වර්ෂාමානය",
+        "සුළං දිශා දර්ශකය",
+        "අනිලමානය",
+        "මෝසම්",
+        "ගංවතුර",
+        "සුළි සුළඟ",
+        "නියඟය",
+        "නාය යාම",
+        "kalagunaya"
+      ],
+      "ta": [
+        "வானிலை",
+        "காலநிலை",
+        "மழை",
+        "மழைவீழ்ச்சி",
+        "காற்று",
+        "ஈரப்பதன்",
+        "மழைமானி",
+        "காற்றுத்திசைகாட்டி",
+        "காற்றுவேகமானி",
+        "பருவக்காற்று",
+        "வெள்ளம்",
+        "சூறாவளி",
+        "வரட்சி",
+        "மண்சரிவு",
+        "vaanilai"
+      ]
+    }
+  }
+]

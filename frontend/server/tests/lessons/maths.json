@@ -1,0 +1,97 @@
+[
+ {
+  "conceptId": "m6-fractions",
+  "goal": {
+   "en": "You will find fractions that are equal.",
+   "si": "ඔයාට සමාන භාග සොයාගන්න පුළුවන් වේවි.",
+   "ta": "சமமான பின்னங்களை உங்களால் கண்டுபிடிக்க முடியும்."
+  },
+  "parts": [
+   {
+    "say": {
+     "en": "A fraction is a part of a whole.",
+     "si": "භාගයක් කියන්නේ සම්පූර්ණ දෙයක කොටසක්.",
+     "ta": "பின்னம் என்பது முழுமையின் ஒரு பகுதி."
+    }
+   },
+   {
+    "say": {
+     "en": "The bottom number is the denominator. It says how many equal parts there are.",
+     "si": "යට තියෙන සංඛ්‍යාව හරයයි. සමාන කොටස් කීයක් තියෙනවද කියලා එය කියයි.",
+     "ta": "கீழே உள்ள எண் பகுதி எண். எத்தனை சம பகுதிகள் உள்ளன என்று அது சொல்லும்."
+    }
+   },
+   {
+    "say": {
+     "en": "Equivalent fractions show the same amount.",
+     "si": "සමාන භාග පෙන්වන්නේ එකම ප්‍රමාණයයි.",
+     "ta": "சமவலுப் பின்னங்கள் ஒரே அளவைக் காட்டும்."
+    },
+    "show": "1/2 = 2/4"
+   }
+  ],
+  "example": {
+   "en": "Amma cuts a roti into four equal pieces. You eat two. That is half of the roti.",
+   "si": "අම්මා රොටියක් සමාන කොටස් හතරකට කපනවා. ඔයා දෙකක් කනවා. ඒ රොටියෙන් බාගයක්.",
+   "ta": "அம்மா ஒரு ரொட்டியை நான்கு சம துண்டுகளாக வெட்டுகிறார். நீங்கள் இரண்டு சாப்பிடுகிறீர்கள். அது ரொட்டியில் பாதி."
+  },
+  "checks": [
+   {
+    "question": {
+     "en": "What is 1/2 plus 1/4?",
+     "si": "1/2 ට 1/4 ක් එකතු කළාම කීයද?",
+     "ta": "1/2 உடன் 1/4 ஐக் கூட்டினால் எவ்வளவு?"
+    },
+    "answer": {
+     "en": "It is 3/4, three quarters.",
+     "si": "එය 3/4 යි, හතරෙන් තුනයි.",
+     "ta": "அது 3/4, நான்கில் மூன்று."
+    },
+    "hint": {
+     "en": "First change the half into quarters.",
+     "si": "මුලින්ම බාගය හතරෙන් පංගු බවට හරවන්න.",
+     "ta": "முதலில் பாதியைக் கால்களாக மாற்றுங்கள்."
+    }
+   },
+   {
+    "question": {
+     "en": "Which number tells how many equal parts there are?",
+     "si": "සමාන කොටස් කීයක් තියෙනවද කියන්නේ මොන සංඛ්‍යාවද?",
+     "ta": "எத்தனை சம பகுதிகள் என்று எந்த எண் சொல்லும்?"
+    },
+    "answer": {
+     "en": "The denominator, at the bottom.",
+     "si": "යට තියෙන හරය.",
+     "ta": "கீழே உள்ள பகுதி எண்."
+    },
+    "hint": {
+     "en": "Look under the line.",
+     "si": "ඉරට යටින් බලන්න.",
+     "ta": "கோட்டிற்குக் கீழே பாருங்கள்."
+    }
+   }
+  ],
+  "mistake": {
+   "en": "Some children add the bottom numbers. The parts must be the same size first.",
+   "si": "සමහරු යට සංඛ්‍යා එකතු කරනවා. මුලින්ම කොටස් එක සමාන වෙන්න ඕනෑ.",
+   "ta": "சிலர் கீழ் எண்களைக் கூட்டுவார்கள். முதலில் பகுதிகள் சமமாக வேண்டும்."
+  },
+  "keywords": {
+   "en": [
+    "fraction",
+    "numerator",
+    "denominator"
+   ],
+   "si": [
+    "භාග",
+    "හරය",
+    "ලවය"
+   ],
+   "ta": [
+    "பின்னம்",
+    "பின்னங்கள்",
+    "தொகுதி"
+   ]
+  }
+ }
+]

@@ -1,0 +1,99 @@
+[
+ {
+  "conceptId": "s6-living-characteristics",
+  "goal": {
+   "en": "You will tell living things from non-living things.",
+   "si": "ජීවී දේ සහ අජීවී දේ වෙන් කරන්න පුළුවන් වේවි.",
+   "ta": "உயிருள்ளவற்றையும் உயிரற்றவற்றையும் வேறுபடுத்த முடியும்."
+  },
+  "parts": [
+   {
+    "say": {
+     "en": "Living things grow and move.",
+     "si": "ජීවීන් වැඩෙනවා, චලනය වෙනවා.",
+     "ta": "உயிரினங்கள் வளரும், அசையும்."
+    }
+   },
+   {
+    "say": {
+     "en": "Living things breathe and need food.",
+     "si": "ජීවීන් හුස්ම ගන්නවා, ආහාර ඕනෑ.",
+     "ta": "உயிரினங்கள் சுவாசிக்கும், உணவு தேவை."
+    }
+   },
+   {
+    "say": {
+     "en": "Living things make young ones like themselves.",
+     "si": "ජීවීන් තමන් වගේම පැටව් බිහි කරනවා.",
+     "ta": "உயிரினங்கள் தம்மைப் போன்ற குட்டிகளை உருவாக்கும்."
+    }
+   }
+  ],
+  "example": {
+   "en": "A coconut seedling grows taller each month, so it is living.",
+   "si": "පොල් පැළයක් මාසෙන් මාසෙට උස යනවා, ඒ නිසා එය ජීවියෙක්.",
+   "ta": "தென்னங்கன்று மாதந்தோறும் உயரமாக வளரும், எனவே அது உயிருள்ளது."
+  },
+  "checks": [
+   {
+    "question": {
+     "en": "Is a mango tree living?",
+     "si": "අඹ ගසක් ජීවියෙක්ද?",
+     "ta": "மாமரம் உயிருள்ளதா?"
+    },
+    "answer": {
+     "en": "Yes, because it grows and breathes.",
+     "si": "ඔව්, එය වැඩෙන නිසා.",
+     "ta": "ஆம், அது வளர்வதால்."
+    },
+    "hint": {
+     "en": "Does it change its size over time?",
+     "si": "කාලයත් එක්ක එහි ප්‍රමාණය වෙනස් වෙනවද?",
+     "ta": "காலப்போக்கில் அதன் அளவு மாறுகிறதா?"
+    }
+   },
+   {
+    "question": {
+     "en": "Is a stone living?",
+     "si": "ගලක් ජීවියෙක්ද?",
+     "ta": "கல் உயிருள்ளதா?"
+    },
+    "answer": {
+     "en": "No, it does not grow or breathe.",
+     "si": "නැහැ, එය වැඩෙන්නේ නැහැ.",
+     "ta": "இல்லை, அது வளராது."
+    },
+    "hint": {
+     "en": "Does it need food?",
+     "si": "එයට ආහාර ඕනෑද?",
+     "ta": "அதற்கு உணவு தேவையா?"
+    }
+   }
+  ],
+  "mistake": {
+   "en": "A plant does not walk, but it is living.",
+   "si": "පැළයක් ඇවිදින්නේ නැහැ, ඒත් එය ජීවියෙක්.",
+   "ta": "செடி நடக்காது, ஆனால் அது உயிருள்ளது."
+  },
+  "keywords": {
+   "en": [
+    "living things",
+    "organism",
+    "breathe"
+   ],
+   "si": [
+    "ජීවී",
+    "ජීවීන්",
+    "ජීවියා"
+   ],
+   "ta": [
+    "உயிரினம்",
+    "உயிரினங்கள்",
+    "உயிருள்ள"
+   ]
+  }
+ },
+ {
+  "conceptId": "broken"
+ }
+]

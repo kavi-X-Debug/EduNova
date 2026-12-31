@@ -11,10 +11,13 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "preview": "vite preview",
+    "server": "node --env-file-if-exists=server/.env server/index.ts",
+    "server:dev": "node --env-file-if-exists=server/.env --watch --watch-path=server --watch-path=shared --watch-path=lessons server/index.ts",
     "i18n:check": "node scripts/check-i18n.mjs && node scripts/check-i18n-usage.mjs",
     "gen:grade6": "node scripts/gen-grade6.mjs"
   },
   "dependencies": {
+    "express": "^5.3.0",
     "i18next": "^26.7.2",
     "lucide-react": "^1.70.0",
     "react": "^19.3.1",
@@ -25,7 +28,9 @@
     "zustand": "^5.0.16"
   },
   "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
     "@eslint/js": "^10.0.1",
+    "@types/express": "^5.0.6",
     "@types/node": "^26.6.6",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",

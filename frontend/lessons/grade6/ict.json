@@ -1,0 +1,1647 @@
+[
+  {
+    "conceptId": "ict6-computer-basics",
+    "goal": {
+      "en": "Explain input, process and output, compare computers with people, and sort the parts of a computer.",
+      "si": "ආදානය, සැකසීම හා ප්‍රතිදානය පැහැදිලි කිරීම, පරිගණකය මිනිසා සමඟ සංසන්දනය කිරීම සහ පරිගණකයේ කොටස් වර්ග කිරීම.",
+      "ta": "உள்ளீடு, செயற்படுத்தல், வெளியீடு ஆகியவற்றை விளக்கி, கணினியை மனிதருடன் ஒப்பிட்டு, கணினியின் பாகங்களை வகைப்படுத்தல்."
+    },
+    "parts": [
+      {
+        "say": {
+          "en": "Think of making juice. Fruit goes in, the blender works, and juice comes out. A computer also works in three steps. We give it data and instructions. This is input. It works on them. This is processing. It gives us the result. This is output. If you type two plus three, five appears on the screen.",
+          "si": "පලතුරු යුෂ සාදන අයුරු ගැන සිතන්න. පලතුරු ඇතුළට යයි, යන්ත්‍රය වැඩ කරයි, යුෂ පිටතට එයි. පරිගණකයක් වැඩ කරන්නේ ද පියවර තුනකිනි. අපි එයට දත්ත හා උපදෙස් දෙමු. එය ආදානයයි. පරිගණකය ඒවා මත වැඩ කරයි. එය සැකසීමයි. ඉන්පසු ප්‍රතිඵලය දෙයි. එය ප්‍රතිදානයයි. දෙකයි තුනයි එකතු කිරීමට දුන් විට තිරයේ පහ පෙනේ.",
+          "ta": "பழச்சாறு செய்வதை நினைத்துப் பாருங்கள். பழங்கள் உள்ளே போகும், இயந்திரம் வேலை செய்யும், சாறு வெளியே வரும். கணினியும் மூன்று படிகளில் இயங்கும். நாம் தரவுகளையும் அறிவுறுத்தல்களையும் கொடுக்கிறோம். இது உள்ளீடு. கணினி அவற்றில் வேலை செய்கிறது. இது செயற்படுத்தல். பின்னர் முடிவைத் தருகிறது. இது வெளியீடு. இரண்டையும் மூன்றையும் கூட்டக் கொடுத்தால் திரையில் ஐந்து தோன்றும்."
+        },
+        "show": "Input → Process → Output | ආදානය → සැකසීම → ප්‍රතිදානය | உள்ளீடு → செயற்படுத்தல் → வெளியீடு"
+      },
+      {
+        "say": {
+          "en": "How does a computer compare with a person? It is very fast, accurate and reliable. It does the same job again and again in the same way, without getting tired. It stores a huge amount in a small space. It can cost a lot to buy, but it saves time on long jobs. If we give it wrong data or wrong instructions, it gives a wrong result.",
+          "si": "පරිගණකයක් හා මිනිසෙක් සංසන්දනය කරමු. පරිගණකය ඉතා වේගවත් ය, නිරවද්‍ය ය, විශ්වාසදායක ය. වෙහෙසට පත් නොවී එකම වැඩේ නැවත නැවත එකම ආකාරයට කරයි. කුඩා ඉඩක විශාල තොරතුරු ප්‍රමාණයක් ගබඩා කරයි. මිලදී ගැනීමට වැඩි මුදලක් යා හැකි ය. එහෙත් දිගු වැඩවල දී කාලය ඉතිරි වේ. වැරදි දත්ත හෝ වැරදි උපදෙස් දුන්නොත් ලැබෙන්නේ වැරදි ප්‍රතිඵලයකි.",
+          "ta": "கணினியையும் மனிதரையும் ஒப்பிடுவோம். கணினி மிக வேகமானது, துல்லியமானது, நம்பகமானது. களைப்படையாமல் ஒரே வேலையை மீண்டும் மீண்டும் ஒரே மாதிரிச் செய்யும். சிறிய இடத்தில் பெருமளவு தகவல்களைச் சேமிக்கும். வாங்குவதற்கு அதிக பணம் தேவைப்படலாம். ஆனால் நீண்ட வேலைகளில் நேரத்தை மிச்சப்படுத்தும். தவறான தரவு அல்லது தவறான அறிவுறுத்தல் கொடுத்தால் தவறான முடிவே கிடைக்கும்."
+        }
+      },
+      {
+        "say": {
+          "en": "People are better at deciding what is right, kind or safe. A computer does not understand or care as we do. It follows programs that people made. Some programs can chat, draw or give advice today. This is called artificial intelligence. It can be useful, but it can be wrong. So people must check and decide.",
+          "si": "හරි දේ, කරුණාවන්ත දේ හෝ ආරක්ෂිත දේ තීරණය කිරීමට වඩා හොඳින් හැකි මිනිසුන්ට ය. පරිගණකයට අප මෙන් තේරුම් ගැනීමක් හෝ හැඟීමක් නැත. එය මිනිසුන් සෑදූ වැඩසටහන් අනුව වැඩ කරයි. අද සමහර වැඩසටහන්වලට කතා කිරීමට, චිත්‍ර ඇඳීමට හෝ උපදෙස් දීමට හැකි ය. ඒ කෘත්‍රිම බුද්ධියයි. එය ප්‍රයෝජනවත් වුවත් වැරදි විය හැකි ය. ඒ නිසා පරීක්ෂා කර තීරණය කළ යුත්තේ මිනිසුන් ය.",
+          "ta": "எது சரி, எது அன்பானது, எது பாதுகாப்பானது என்று தீர்மானிப்பதில் மனிதரே சிறந்தவர்கள். கணினி எம்மைப் போலப் புரிந்துகொள்வதோ உணர்வதோ இல்லை. அது மனிதர் உருவாக்கிய நிரல்களின்படி இயங்கும். இன்று சில நிரல்களால் உரையாடவும், வரையவும், ஆலோசனை கூறவும் முடியும். இது செயற்கை நுண்ணறிவு. அது பயனுள்ளது, ஆனால் தவறாகவும் இருக்கலாம். ஆகவே மனிதரே சரிபார்த்துத் தீர்மானிக்க வேண்டும்."
+        }
+      },
+      {
+        "say": {
+          "en": "The parts of a computer that we can touch are called hardware. Input devices put data in: the keyboard, mouse, microphone and camera. Output devices give results: the monitor, printer and speaker. A touch screen does both. You touch it to give input, and it shows output.",
+          "si": "පරිගණකයේ අතින් ඇල්ලිය හැකි කොටස් දෘඩාංග ලෙස හඳුන්වයි. ආදාන උපාංගවලින් දත්ත ඇතුළු කරයි. යතුරුපුවරුව, මූසිකය, මයික්‍රොෆෝනය හා කැමරාව ඒවා ය. ප්‍රතිදාන උපාංගවලින් ප්‍රතිඵල ලැබේ. මොනිටරය, මුද්‍රණ යන්ත්‍රය හා ස්පීකරය ඒවා ය. ස්පර්ශ තිරයකින් දෙකම කළ හැකි ය. ඔබ ස්පර්ශ කළ විට එයට ආදානය ලැබේ. එය ප්‍රතිදානය ද පෙන්වයි.",
+          "ta": "கணினியில் தொடக்கூடிய பாகங்கள் வன்பொருள் எனப்படும். உள்ளீட்டுச் சாதனங்கள் தரவை உள்ளே அனுப்பும். விசைப்பலகை, சுட்டி, ஒலிவாங்கி, கமரா ஆகியவை உள்ளீட்டுச் சாதனங்கள். வெளியீட்டுச் சாதனங்கள் முடிவைத் தரும். திரையகம், அச்சுப்பொறி, ஒலிபெருக்கி ஆகியவை வெளியீட்டுச் சாதனங்கள். தொடுதிரை இரண்டையும் செய்யும். நீங்கள் தொட்டு உள்ளீடு கொடுக்கிறீர்கள். அது வெளியீட்டைக் காட்டுகிறது."
+        }
+      },
+      {
+        "say": {
+          "en": "Inside, the central processing unit does the processing. It is the busiest part. The main memory holds what the computer is working on now, and it is emptied when the power goes off. Storage devices, like a hard disk or a pen drive, keep files for later. Communication devices, like a router, link computers together.",
+          "si": "පරිගණකය තුළ සැකසීම කරන්නේ මධ්‍යම සැකසුම් ඒකකයයි. වැඩිපුරම වැඩ කරන්නේ එයයි. පරිගණකය දැන් කරන වැඩේට අවශ්‍ය දේ ප්‍රධාන මතකයේ රැඳෙයි. විදුලිය නැති වූ විට එය හිස් වේ. දෘඪ තැටිය හා පෙන් ඩ්‍රයිව් වැනි ආචයන උපාංග ගොනු පසුවට තබා ගනියි. රවුටරය වැනි සන්නිවේදන උපාංග පරිගණක එකිනෙක සම්බන්ධ කරයි.",
+          "ta": "கணினியின் உள்ளே செயற்படுத்தலைச் செய்வது மத்திய செயற்பாட்டு அலகு. அதுவே அதிக வேலை செய்யும் பாகம். கணினி இப்போது செய்யும் வேலைக்குத் தேவையானவற்றைப் பிரதான நினைவகம் வைத்திருக்கும். மின்சாரம் நின்றதும் அது வெறுமையாகும். வன்தட்டு, பேனா நினைவகம் போன்ற சேமிப்புச் சாதனங்கள் கோப்புகளைப் பின்னர் பயன்படுத்த வைத்திருக்கும். வழிப்படுத்தி போன்ற தொடர்பாடல் சாதனங்கள் கணினிகளை ஒன்றோடொன்று இணைக்கும்."
+        },
+        "show": "CPU · RAM · SSD"
+      },
+      {
+        "say": {
+          "en": "Not every computer looks like a computer. Small computers are hidden inside washing machines, digital watches, cars, microwave ovens and modern televisions. They are called embedded computers. Each one does a special job for the machine it lives in.",
+          "si": "සෑම පරිගණකයක්ම පරිගණකයක් මෙන් පෙනෙන්නේ නැත. රෙදි සෝදන යන්ත්‍ර, ඩිජිටල් ඔරලෝසු, මෝටර් රථ, මයික්‍රොවේව් උඳුන් හා නවීන රූපවාහිනී තුළ කුඩා පරිගණක සැඟවී ඇත. ඒවා කාවැද්දූ පරිගණක ලෙස හඳුන්වයි. එක් එක් පරිගණකය ඒ යන්ත්‍රයට අවශ්‍ය විශේෂ කාර්යයක් කරයි.",
+          "ta": "எல்லாக் கணினிகளும் கணினி போலத் தோன்றுவதில்லை. சலவை இயந்திரம், இலக்கமுறைக் கைக்கடிகாரம், கார், நுண்ணலை அடுப்பு, நவீன தொலைக்காட்சி ஆகியவற்றின் உள்ளே சிறிய கணினிகள் மறைந்துள்ளன. அவை உட்பொதிந்த கணினிகள் எனப்படும். ஒவ்வொன்றும் தான் இருக்கும் இயந்திரத்துக்குத் தேவையான சிறப்பு வேலையைச் செய்யும்."
+        }
+      }
+    ],
+    "example": {
+      "en": "Kavitha goes to a small supermarket in Matara with her aunt. Step one: the cashier scans the code on a packet of rice. The scanner is an input device. Step two: the computer finds the price and adds it to the bill. This is processing, done by the central processing unit. Step three: the total is shown on the screen and a bill is printed. The screen and the printer are output devices. Step four: the sale is saved on a storage device, so the shop can check it later.",
+      "si": "කවිතා නැන්දා සමඟ මාතර කුඩා සුපිරි වෙළඳසැලකට යයි. පළමු පියවර: අයකැමි සහල් පැකට්ටුවේ කේතය ස්කෑන් කරයි. ස්කෑනරය ආදාන උපාංගයකි. දෙවන පියවර: පරිගණකය මිල සොයා බිලට එකතු කරයි. එය සැකසීමයි. මධ්‍යම සැකසුම් ඒකකය එය කරයි. තුන්වන පියවර: මුළු මුදල තිරයේ පෙනේ. බිල ද මුද්‍රණය වේ. තිරය හා මුද්‍රණ යන්ත්‍රය ප්‍රතිදාන උපාංග ය. හතරවන පියවර: විකුණුම් විස්තර ආචයන උපාංගයක සුරැකේ. ඒ නිසා පසුව ඒවා බැලිය හැකි ය.",
+      "ta": "கவிதா அத்தையுடன் மாத்தறையிலுள்ள சிறிய பல்பொருள் அங்காடிக்குச் செல்கிறாள். முதலாம் படி: காசாளர் அரிசிப் பொதியிலுள்ள குறியீட்டை வருடுகிறார். வருடி ஓர் உள்ளீட்டுச் சாதனம். இரண்டாம் படி: கணினி விலையைக் கண்டறிந்து பற்றுச்சீட்டில் கூட்டுகிறது. இது செயற்படுத்தல். மத்திய செயற்பாட்டு அலகு அதைச் செய்கிறது. மூன்றாம் படி: மொத்தத் தொகை திரையில் தோன்றுகிறது. பற்றுச்சீட்டும் அச்சாகிறது. திரையும் அச்சுப்பொறியும் வெளியீட்டுச் சாதனங்கள். நான்காம் படி: விற்பனை விவரம் சேமிப்புச் சாதனத்தில் சேமிக்கப்படுகிறது. ஆகவே கடையில் அதைப் பின்னர் பார்க்கலாம்."
+    },
+    "checks": [
+      {
+        "question": {
+          "en": "You speak into a microphone, and your voice comes out of a speaker. Which one is the input device and which one is the output device?",
+          "si": "ඔබ මයික්‍රොෆෝනයකට කතා කරන විට ඔබේ හඬ ස්පීකරයෙන් ඇසේ. ආදාන උපාංගය කුමක්ද? ප්‍රතිදාන උපාංගය කුමක්ද?",
+          "ta": "நீங்கள் ஒலிவாங்கியில் பேசும்போது உங்கள் குரல் ஒலிபெருக்கியில் கேட்கிறது. உள்ளீட்டுச் சாதனம் எது? வெளியீட்டுச் சாதனம் எது?"
+        },
+        "answer": {
+          "en": "The microphone is the input device. The speaker is the output device.",
+          "si": "මයික්‍රොෆෝනය ආදාන උපාංගයයි. ස්පීකරය ප්‍රතිදාන උපාංගයයි.",
+          "ta": "ஒலிவாங்கி உள்ளீட்டுச் சாதனம். ஒலிபெருக்கி வெளியீட்டுச் சாதனம்."
+        },
+        "hint": {
+          "en": "Which one sends something in, and which one gives something out?",
+          "si": "යමක් ඇතුළට යවන්නේ කුමකින්ද? යමක් පිටතට දෙන්නේ කුමකින්ද?",
+          "ta": "எது உள்ளே அனுப்புகிறது? எது வெளியே தருகிறது?"
+        }
+      },
+      {
+        "question": {
+          "en": "What is one thing a computer does better than a person, and one thing a person does better?",
+          "si": "පරිගණකයක් මිනිසෙකුට වඩා හොඳින් කරන එක් දෙයක් හා මිනිසෙක් වඩා හොඳින් කරන එක් දෙයක් කියන්න.",
+          "ta": "கணினி மனிதரை விடச் சிறப்பாகச் செய்யும் ஒன்றையும் மனிதர் சிறப்பாகச் செய்யும் ஒன்றையும் கூறுங்கள்."
+        },
+        "answer": {
+          "en": "A computer is faster and does not get tired. A person is better at deciding what is right, kind or safe.",
+          "si": "පරිගණකය වඩා වේගවත් ය, වෙහෙසට පත් වන්නේ නැත. හරි, කරුණාවන්ත හෝ ආරක්ෂිත දේ තීරණය කිරීමට වඩා හොඳින් හැකි මිනිසෙකුට ය.",
+          "ta": "கணினி வேகமானது, களைப்படையாது. எது சரி, அன்பானது, பாதுகாப்பானது என்று மனிதரே சிறப்பாகத் தீர்மானிப்பர்."
+        },
+        "hint": {
+          "en": "Think about adding a thousand numbers. Then think about helping a friend who is sad.",
+          "si": "සංඛ්‍යා දහසක් එකතු කිරීම ගැන සිතන්න. ඊළඟට දුකින් සිටින යහළුවෙකුට උදව් කිරීම ගැන සිතන්න.",
+          "ta": "ஆயிரம் எண்களைக் கூட்டுவதை நினைத்துப் பாருங்கள். பின்னர் கவலையாக இருக்கும் நண்பருக்கு உதவுவதை நினைத்துப் பாருங்கள்."
+        }
+      },
+      {
+        "question": {
+          "en": "The power goes off while a computer is on. Which keeps its data, the main memory or the hard disk?",
+          "si": "පරිගණකය ක්‍රියා කරන විට විදුලිය විසන්ධි වේ. දත්ත රැඳී තිබෙන්නේ ප්‍රධාන මතකයේද, දෘඪ තැටියේද?",
+          "ta": "கணினி இயங்கும்போது மின்சாரம் நிற்கிறது. தரவை வைத்திருப்பது பிரதான நினைவகமா, வன்தட்டா?"
+        },
+        "answer": {
+          "en": "The hard disk. It is a storage device. The main memory is emptied.",
+          "si": "දෘඪ තැටියේ ය. එය ආචයන උපාංගයකි. ප්‍රධාන මතකය හිස් වේ.",
+          "ta": "வன்தட்டு. அது ஒரு சேமிப்புச் சாதனம். பிரதான நினைவகம் வெறுமையாகும்."
+        },
+        "hint": {
+          "en": "One is for work happening now. The other is for keeping files for later.",
+          "si": "එකක් දැන් කරන වැඩේට ය. අනෙක ගොනු පසුවට තබා ගැනීමට ය.",
+          "ta": "ஒன்று இப்போது நடக்கும் வேலைக்கானது. மற்றையது கோப்புகளைப் பின்னர் பயன்படுத்த வைத்திருப்பதற்கானது."
+        }
+      }
+    ],
+    "mistake": {
+      "en": "Some children say the monitor is the computer, because that is what we look at. It is easy to think so. The monitor only shows the results. In a desktop computer the processing happens inside the system unit. In a laptop or a phone, all the parts are together in one case.",
+      "si": "අප බලන්නේ මොනිටරය දෙස නිසා සමහර ළමයි මොනිටරය පරිගණකය යැයි කියති. එසේ සිතීම පහසු ය. මොනිටරය ප්‍රතිඵල පෙන්වයි. මේස පරිගණකයක සැකසීම සිදු වන්නේ පද්ධති ඒකකය තුළ ය. ලැප්ටොප් පරිගණකයක හෝ දුරකථනයක කොටස් සියල්ල එකම කවරයක් තුළ ඇත.",
+      "ta": "நாம் திரையகத்தையே பார்ப்பதால் சில பிள்ளைகள் அதுவே கணினி என்பார்கள். அப்படி நினைப்பது இலகு. திரையகம் முடிவுகளைக் காட்டுகிறது. மேசைக் கணினியில் செயற்படுத்தல் முறைமை அலகின் உள்ளே நடக்கும். மடிக்கணினியிலும் தொலைபேசியிலும் எல்லாப் பாகங்களும் ஒரே கூட்டுக்குள் இருக்கும்."
+    },
+    "keywords": {
+      "en": [
+        "computer",
+        "computers",
+        "input",
+        "output",
+        "process",
+        "input device",
+        "output device",
+        "hardware",
+        "cpu",
+        "memory",
+        "ram",
+        "hard disk",
+        "storage",
+        "embedded computer",
+        "parts of a computer"
+      ],
+      "si": [
+        "පරිගණකය",
+        "පරිගණක",
+        "ආදානය",
+        "ප්‍රතිදානය",
+        "සැකසීම",
+        "ආදාන උපාංග",
+        "ප්‍රතිදාන උපාංග",
+        "දෘඩාංග",
+        "මතකය",
+        "ආචයන",
+        "දෘඪ තැටිය",
+        "කාවැද්දූ පරිගණක",
+        "පරිගණකයේ කොටස්",
+        "cpu",
+        "ram"
+      ],
+      "ta": [
+        "கணினி",
+        "கணனி",
+        "உள்ளீடு",
+        "வெளியீடு",
+        "செயற்படுத்தல்",
+        "உள்ளீட்டுச் சாதனம்",
+        "வெளியீட்டுச் சாதனம்",
+        "வன்பொருள்",
+        "நினைவகம்",
+        "சேமிப்பு",
+        "வன்தட்டு",
+        "உட்பொதிந்த கணினி",
+        "கணினியின் பாகங்கள்",
+        "cpu",
+        "ram"
+      ]
+    }
+  },
+  {
+    "conceptId": "ict6-software-and-uses",
+    "goal": {
+      "en": "Tell hardware from software, give examples of software, and describe how computers help people at work.",
+      "si": "දෘඩාංග හා මෘදුකාංග වෙන් කර හඳුනා ගැනීම, මෘදුකාංගවලට උදාහරණ දීම සහ විවිධ ක්ෂේත්‍රවල පරිගණක උදව් වන ආකාරය විස්තර කිරීම.",
+      "ta": "வன்பொருளையும் மென்பொருளையும் வேறுபடுத்தி, மென்பொருளுக்கு உதாரணங்கள் கூறி, பல துறைகளில் கணினிகள் உதவும் விதத்தை விவரித்தல்."
+    },
+    "parts": [
+      {
+        "say": {
+          "en": "A drum is silent until someone plays a beat on it. You can touch the drum, but you cannot touch the beat. A computer is a little like that. The parts you can touch are hardware. The programs that tell it what to do are software.",
+          "si": "බෙරයක් නිශ්ශබ්ද ය. කෙනෙක් පදයක් වාදනය කළ විට එයින් හඬ නැගේ. බෙරය අතින් ඇල්ලිය හැකි ය. එහෙත් පදය අතින් ඇල්ලිය නොහැකි ය. පරිගණකය ද ටිකක් එවැනි ය. අතින් ඇල්ලිය හැකි කොටස් දෘඩාංග ය. කළ යුතු දේ පරිගණකයට කියා දෙන වැඩසටහන් මෘදුකාංග ය.",
+          "ta": "ஒரு மேளம் யாராவது தாளம் வாசிக்கும் வரை அமைதியாக இருக்கும். மேளத்தைத் தொடலாம். ஆனால் தாளத்தைத் தொட முடியாது. கணினியும் சற்று அப்படித்தான். தொடக்கூடிய பாகங்கள் வன்பொருள். என்ன செய்ய வேண்டும் என்று கணினிக்குச் சொல்லும் நிரல்கள் மென்பொருள்."
+        },
+        "show": "Hardware · දෘඩාංග · வன்பொருள் | Software · මෘදුකාංග · மென்பொருள்"
+      },
+      {
+        "say": {
+          "en": "Why does a computer need software? Hardware alone cannot do useful work. It needs instructions, step by step. Software is a set of these instructions. When you open a drawing program, it tells the computer how to change your mouse movements into lines on the screen.",
+          "si": "පරිගණකයකට මෘදුකාංග අවශ්‍ය ඇයි? දෘඩාංගවලට පමණක් ප්‍රයෝජනවත් වැඩක් කළ නොහැකි ය. ඒවාට පියවරෙන් පියවර උපදෙස් අවශ්‍ය ය. මෘදුකාංගයක් යනු එවැනි උපදෙස් එකතුවකි. ඔබ චිත්‍ර අඳින මෘදුකාංගයක් විවෘත කළ විට, මූසිකයේ චලනය තිරයේ රේඛා බවට පත් කරන ආකාරය එය පරිගණකයට කියා දෙයි.",
+          "ta": "கணினிக்கு மென்பொருள் ஏன் தேவை? வன்பொருளால் மட்டும் பயனுள்ள வேலையைச் செய்ய முடியாது. அதற்குப் படிப்படியான அறிவுறுத்தல்கள் தேவை. மென்பொருள் என்பது அவ்வாறான அறிவுறுத்தல்களின் தொகுதி. நீங்கள் வரைதல் மென்பொருளைத் திறக்கும்போது, சுட்டியின் அசைவைத் திரையில் கோடுகளாக மாற்றும் விதத்தை அது கணினிக்குச் சொல்கிறது."
+        }
+      },
+      {
+        "say": {
+          "en": "There is different software for different jobs. A game lets you play. A media player plays songs and videos. A drawing program makes pictures. A word processor helps you write letters. Apps on a phone are software too. The person who uses a computer is called the user.",
+          "si": "විවිධ වැඩවලට විවිධ මෘදුකාංග ඇත. පරිගණක ක්‍රීඩාවකින් සෙල්ලම් කළ හැකි ය. මාධ්‍ය ධාවකයෙන් ගීත හා වීඩියෝ වාදනය කළ හැකි ය. චිත්‍ර මෘදුකාංගයෙන් චිත්‍ර ඇඳිය හැකි ය. වදන් සැකසුම් මෘදුකාංගයෙන් ලිපි ලිවිය හැකි ය. දුරකථනයේ ඇති ඇප් ද මෘදුකාංග ය. පරිගණකය භාවිත කරන තැනැත්තා පරිශීලකයා ලෙස හඳුන්වයි.",
+          "ta": "வெவ்வேறு வேலைகளுக்கு வெவ்வேறு மென்பொருள்கள் உள்ளன. கணினி விளையாட்டால் விளையாடலாம். ஊடக இயக்கி பாடல்களையும் காணொளிகளையும் இயக்கும். வரைதல் மென்பொருளால் படம் வரையலாம். சொல்முறைவழியாக்க மென்பொருளால் கடிதம் எழுதலாம். தொலைபேசியிலுள்ள செயலிகளும் மென்பொருள்களே. கணினியைப் பயன்படுத்துபவர் பயனர் எனப்படுவார்."
+        }
+      },
+      {
+        "say": {
+          "en": "Computers help in many places. In schools they help us learn, find information and keep records. In banks they keep accounts safe and run the cash machines. In hospitals they store patient records and help doctors watch a patient's heartbeat.",
+          "si": "පරිගණක බොහෝ තැන්වල උදව් වේ. පාසල්වල ඉගෙනීමට, තොරතුරු සෙවීමට හා වාර්තා තබා ගැනීමට ඒවා උදව් වේ. බැංකුවල ගිණුම් පවත්වාගෙන යාමට හා මුදල් ගන්නා යන්ත්‍ර ක්‍රියා කරවීමට ඒවා ගනියි. රෝහල්වල රෝගීන්ගේ වාර්තා ගබඩා කිරීමට හා හෘද ස්පන්දනය නිරීක්ෂණය කිරීමට ඒවා වෛද්‍යවරුන්ට උදව් වේ.",
+          "ta": "கணினிகள் பல இடங்களில் உதவுகின்றன. பாடசாலைகளில் கற்கவும் தகவல் தேடவும் பதிவுகளை வைத்திருக்கவும் உதவுகின்றன. வங்கிகளில் கணக்குகளைப் பேணவும் பணம் பெறும் இயந்திரங்களை இயக்கவும் பயன்படுகின்றன. வைத்தியசாலைகளில் நோயாளரின் பதிவுகளைச் சேமிக்கவும் இதயத் துடிப்பைக் கண்காணிக்கவும் வைத்தியர்களுக்கு உதவுகின்றன."
+        }
+      },
+      {
+        "say": {
+          "en": "In factories computers control machines and robots that cut, join and pack things. On farms a small computer can check how wet the soil is and turn on the water only when it is needed. Farmers also use phones to see weather forecasts and market prices.",
+          "si": "කර්මාන්තශාලාවල කැපීම, එකලස් කිරීම හා ඇසුරුම් කිරීම කරන යන්ත්‍ර හා රොබෝවරුන් පාලනය කරන්නේ පරිගණකවලිනි. ගොවිපළවල කුඩා පරිගණකයකට පසේ තෙතමනය බලා අවශ්‍ය විට පමණක් ජලය දිය හැකි ය. කාලගුණ අනාවැකි හා වෙළඳපොළ මිල බැලීමට ගොවීහු දුරකථන ද භාවිත කරති.",
+          "ta": "தொழிற்சாலைகளில் வெட்டும், பொருத்தும், பொதி செய்யும் இயந்திரங்களையும் ரோபோக்களையும் கணினிகள் கட்டுப்படுத்துகின்றன. பண்ணைகளில் ஒரு சிறிய கணினி மண்ணின் ஈரத்தைச் சோதித்துத் தேவையானபோது மட்டும் நீரைத் திறந்துவிடும். வானிலை எதிர்வுகூறலையும் சந்தை விலைகளையும் பார்க்க விவசாயிகள் தொலைபேசிகளையும் பயன்படுத்துகிறார்கள்."
+        }
+      }
+    ],
+    "example": {
+      "en": "Fathima makes a birthday card for her grandmother on the school computer. Step one: she lists the hardware she uses: the mouse, the keyboard, the monitor and the printer. Step two: she lists the software: a drawing program for the picture and a word processor for the greeting. Step three: she thinks what would happen without the software. The machine would be there, but she could not draw or write anything. So she needs both hardware and software to make the card.",
+      "si": "ෆාතිමා පාසල් පරිගණකයෙන් ආච්චිට උපන්දින පතක් සාදයි. පළමු පියවර: භාවිත කරන දෘඩාංග ලියයි. ඒ මූසිකය, යතුරුපුවරුව, මොනිටරය හා මුද්‍රණ යන්ත්‍රය ය. දෙවන පියවර: මෘදුකාංග ලියයි. පින්තූරයට චිත්‍ර මෘදුකාංගයක් ද සුබ පැතුමට වදන් සැකසුම් මෘදුකාංගයක් ද ගනියි. තුන්වන පියවර: මෘදුකාංග නැත්නම් කුමක් වේදැයි සිතයි. යන්ත්‍රය තිබුණත් ඇයට කිසිවක් ඇඳීමට හෝ ලිවීමට නොහැකි ය. ඒ නිසා පත සෑදීමට දෘඩාංග ද මෘදුකාංග ද දෙකම අවශ්‍ය ය.",
+      "ta": "பாத்திமா பாடசாலைக் கணினியில் பாட்டிக்குப் பிறந்தநாள் வாழ்த்து அட்டை செய்கிறாள். முதலாம் படி: பயன்படுத்தும் வன்பொருள்களை எழுதுகிறாள். அவை சுட்டி, விசைப்பலகை, திரையகம், அச்சுப்பொறி. இரண்டாம் படி: மென்பொருள்களை எழுதுகிறாள். படத்துக்கு வரைதல் மென்பொருள், வாழ்த்துக்குச் சொல்முறைவழியாக்க மென்பொருள். மூன்றாம் படி: மென்பொருள் இல்லாவிட்டால் என்ன நடக்கும் என நினைக்கிறாள். இயந்திரம் இருந்தாலும் அவளால் எதையும் வரையவோ எழுதவோ முடியாது. ஆகவே அட்டை செய்ய வன்பொருள், மென்பொருள் இரண்டும் தேவை."
+    },
+    "checks": [
+      {
+        "question": {
+          "en": "Sort these into hardware and software: a mouse, a computer game, a printer, a drawing program.",
+          "si": "මේවා දෘඩාංග හා මෘදුකාංග ලෙස වර්ග කරන්න: මූසිකයක්, පරිගණක ක්‍රීඩාවක්, මුද්‍රණ යන්ත්‍රයක්, චිත්‍ර අඳින වැඩසටහනක්.",
+          "ta": "இவற்றை வன்பொருள், மென்பொருள் என வகைப்படுத்துங்கள்: சுட்டி, கணினி விளையாட்டு, அச்சுப்பொறி, வரைதல் நிரல்."
+        },
+        "answer": {
+          "en": "The mouse and the printer are hardware. The computer game and the drawing program are software.",
+          "si": "මූසිකය හා මුද්‍රණ යන්ත්‍රය දෘඩාංග ය. පරිගණක ක්‍රීඩාව හා චිත්‍ර අඳින වැඩසටහන මෘදුකාංග ය.",
+          "ta": "சுட்டியும் அச்சுப்பொறியும் வன்பொருள். கணினி விளையாட்டும் வரைதல் நிரலும் மென்பொருள்."
+        },
+        "hint": {
+          "en": "Ask yourself which ones you can hold in your hand.",
+          "si": "අතින් අල්ලා ගත හැක්කේ මොනවාදැයි සිතන්න.",
+          "ta": "கையில் பிடிக்கக்கூடியவை எவை என்று நினைத்துப் பாருங்கள்."
+        }
+      },
+      {
+        "question": {
+          "en": "Give one way a computer helps in a hospital and one way it helps on a farm.",
+          "si": "පරිගණකයක් රෝහලක දී උදව් වන එක් ආකාරයක් හා ගොවිපළක දී උදව් වන එක් ආකාරයක් කියන්න.",
+          "ta": "ஒரு கணினி வைத்தியசாலையில் உதவும் ஒரு விதத்தையும் பண்ணையில் உதவும் ஒரு விதத்தையும் கூறுங்கள்."
+        },
+        "answer": {
+          "en": "In a hospital it can store patient records. On a farm it can check the soil and control the water.",
+          "si": "රෝහලක රෝගීන්ගේ වාර්තා ගබඩා කළ හැකි ය. ගොවිපළක පසේ තෙතමනය බලා ජලය පාලනය කළ හැකි ය.",
+          "ta": "வைத்தியசாலையில் நோயாளர் பதிவுகளைச் சேமிக்கும். பண்ணையில் மண்ணின் ஈரத்தைச் சோதித்து நீரைக் கட்டுப்படுத்தும்."
+        },
+        "hint": {
+          "en": "What must doctors remember about each person? What do crops need every day?",
+          "si": "එක් එක් කෙනා ගැන වෛද්‍යවරු මතක තබා ගත යුත්තේ මොනවාද? බෝගවලට දිනපතා අවශ්‍ය දේ කුමක්ද?",
+          "ta": "ஒவ்வொருவரைப் பற்றியும் வைத்தியர்கள் எவற்றை நினைவில் வைத்திருக்க வேண்டும்? பயிர்களுக்குத் தினமும் என்ன தேவை?"
+        }
+      },
+      {
+        "question": {
+          "en": "Why can a computer not do useful work with hardware alone?",
+          "si": "දෘඩාංගවලින් පමණක් පරිගණකයකට ප්‍රයෝජනවත් වැඩක් කළ නොහැක්කේ ඇයි?",
+          "ta": "வன்பொருளால் மட்டும் கணினி ஏன் பயனுள்ள வேலையைச் செய்ய முடியாது?"
+        },
+        "answer": {
+          "en": "It needs instructions that tell it what to do. Software gives those instructions.",
+          "si": "කළ යුතු දේ කියන උපදෙස් එයට අවශ්‍ය ය. ඒ උපදෙස් ලැබෙන්නේ මෘදුකාංගවලිනි.",
+          "ta": "என்ன செய்ய வேண்டும் என்று சொல்லும் அறிவுறுத்தல்கள் அதற்குத் தேவை. அவற்றை மென்பொருள் தருகிறது."
+        },
+        "hint": {
+          "en": "Remember the drum that is silent until someone plays a beat.",
+          "si": "කෙනෙක් පදයක් වාදනය කරන තුරු නිශ්ශබ්ද වූ බෙරය මතක් කරන්න.",
+          "ta": "யாராவது தாளம் வாசிக்கும் வரை அமைதியாக இருந்த மேளத்தை நினைத்துப் பாருங்கள்."
+        }
+      }
+    ],
+    "mistake": {
+      "en": "Many people call a pen drive software because it can carry programs. It is a fair guess. The pen drive itself can be touched, so it is hardware. The programs saved inside it are software.",
+      "si": "පෙන් ඩ්‍රයිව් එකක වැඩසටහන් ගෙන යා හැකි නිසා බොහෝ අය එය මෘදුකාංගයක් යැයි කියති. එසේ සිතීම අමුත්තක් නොවේ. පෙන් ඩ්‍රයිව් එක අතින් ඇල්ලිය හැකි නිසා එය දෘඩාංගයකි. එහි සුරැකි වැඩසටහන් මෘදුකාංග ය.",
+      "ta": "பேனா நினைவகம் நிரல்களைக் கொண்டு செல்வதால் பலர் அதை மென்பொருள் என்பார்கள். அப்படி நினைப்பது இயல்பு. பேனா நினைவகத்தைத் தொட முடியும். ஆகவே அது வன்பொருள். அதனுள் சேமித்த நிரல்களே மென்பொருள்."
+    },
+    "keywords": {
+      "en": [
+        "software",
+        "hardware and software",
+        "program",
+        "programs",
+        "app",
+        "apps",
+        "game",
+        "media player",
+        "word processor",
+        "user",
+        "uses of computers",
+        "computers in banks",
+        "computers in hospitals",
+        "computers in farming",
+        "robots"
+      ],
+      "si": [
+        "මෘදුකාංග",
+        "මෘදුකාංගය",
+        "දෘඩාංග හා මෘදුකාංග",
+        "වැඩසටහන්",
+        "ඇප්",
+        "පරිගණක ක්‍රීඩා",
+        "මාධ්‍ය ධාවකය",
+        "පරිශීලකයා",
+        "පරිගණකයේ භාවිත",
+        "බැංකු",
+        "රෝහල්",
+        "කර්මාන්තශාලා",
+        "ගොවිපළ",
+        "රොබෝ",
+        "software"
+      ],
+      "ta": [
+        "மென்பொருள்",
+        "மென்பொருள்கள்",
+        "வன்பொருளும் மென்பொருளும்",
+        "நிரல்",
+        "செயலி",
+        "கணினி விளையாட்டு",
+        "ஊடக இயக்கி",
+        "பயனர்",
+        "கணினியின் பயன்கள்",
+        "வங்கி",
+        "வைத்தியசாலை",
+        "தொழிற்சாலை",
+        "பண்ணை",
+        "ரோபோ",
+        "software"
+      ]
+    }
+  },
+  {
+    "conceptId": "ict6-safe-lab-use",
+    "goal": {
+      "en": "Use the computer laboratory safely, start and shut down a computer in order, sit well, and deal with electronic waste and passwords properly.",
+      "si": "පරිගණක විද්‍යාගාරය ආරක්ෂිතව භාවිත කිරීම, පිළිවෙළට පරිගණකය පණ ගැන්වීම හා වසා දැමීම, නිවැරදි ඉරියව්ව, විද්‍යුත් අපද්‍රව්‍ය හා මුරපද ගැන දැන ගැනීම.",
+      "ta": "கணினி ஆய்வுகூடத்தைப் பாதுகாப்பாகப் பயன்படுத்தி, கணினியை ஒழுங்கான முறையில் இயக்கி நிறுத்தி, சரியாக அமர்ந்து, மின்கழிவையும் கடவுச்சொல்லையும் முறையாகக் கையாளுதல்."
+    },
+    "parts": [
+      {
+        "say": {
+          "en": "The computer laboratory is shared by the whole school. Leave food and drinks outside, because crumbs and water can spoil the machines and wet things near electricity are dangerous. Keep bags out of the way. Walk, do not run. Know where the exit is. Never touch wires, sockets or the inside of a computer.",
+          "si": "පරිගණක විද්‍යාගාරය මුළු පාසලේම පොදු තැනකි. කෑම බීම පිටත තබන්න. ආහාර කැබලි හා වතුර නිසා උපකරණ නරක් විය හැකි ය. විදුලිය අසල තෙත් දේ අනතුරුදායක ය. ගමනට බාධා නොවන සේ බෑග් තබන්න. දුවන්නේ නැතිව ඇවිදින්න. පිටවීමේ දොර කොහේදැයි දැන ගන්න. කම්බි, කෙවෙනි හෝ පරිගණකයේ ඇතුළත අල්ලන්න එපා.",
+          "ta": "கணினி ஆய்வுகூடம் முழுப் பாடசாலைக்கும் பொதுவானது. உணவையும் பானத்தையும் வெளியே வையுங்கள். உணவுத் துகள்களும் நீரும் கருவிகளைப் பழுதாக்கும். மின்சாரத்துக்கு அருகே ஈரமான பொருள்கள் ஆபத்தானவை. பைகளை வழியில் வைக்க வேண்டாம். ஓடாமல் நடங்கள். வெளியேறும் வாசலை அறிந்திருங்கள். கம்பிகள், மின்குதைகள், கணினியின் உட்பகுதி ஆகியவற்றைத் தொட வேண்டாம்."
+        }
+      },
+      {
+        "say": {
+          "en": "How do we start a desktop computer? The teacher makes sure the wall switch is on. If there is a backup power unit, switch that on next. Then switch on the system unit. Last, switch on the monitor. A laptop has just one power button. If your laboratory has a different order, follow your teacher.",
+          "si": "මේස පරිගණකයක් පණ ගන්වන්නේ කෙසේද? බිත්තියේ ස්විච්චය දමා ඇති බව ගුරුතුමා හෝ ගුරුතුමිය බලයි. විදුලිය රඳවා දෙන යූ පී එස් ඒකකයක් ඇත්නම් ඊළඟට එය දමන්න. ඉන්පසු පද්ධති ඒකකය දමන්න. අවසානයට මොනිටරය දමන්න. ලැප්ටොප් පරිගණකයක ඇත්තේ එක් බොත්තමකි. ඔබේ විද්‍යාගාරයේ පිළිවෙළ වෙනස් නම් ගුරු උපදෙස් පිළිපදින්න.",
+          "ta": "மேசைக் கணினியை எப்படி இயக்குவது? சுவர் ஆளி போடப்பட்டுள்ளதை ஆசிரியர் உறுதிப்படுத்துவார். தடையில்லா மின்வழங்கி இருந்தால் அடுத்து அதை இயக்குங்கள். பின்னர் முறைமை அலகை இயக்குங்கள். இறுதியாகத் திரையகத்தை இயக்குங்கள். மடிக்கணினிக்கு ஒரே ஒரு மின்பொத்தான் உண்டு. உங்கள் ஆய்வுகூடத்தில் ஒழுங்கு வேறுபட்டால் ஆசிரியர் சொல்வதைப் பின்பற்றுங்கள்."
+        },
+        "show": "1 → 2 → 3 → 4"
+      },
+      {
+        "say": {
+          "en": "To shut down, first save your work and close every program. Next choose the shut down command and wait until the computer has switched itself off. Then switch off the monitor, the backup power unit and the wall switch. If you just cut the power, you may lose work and damage files.",
+          "si": "පරිගණකය වසා දැමීමට පළමුව වැඩ සුරකින්න. විවෘත කළ වැඩසටහන් සියල්ල වසන්න. ඊළඟට වසා දැමීමේ විධානය තෝරා පරිගණකය නිවෙන තුරු ඉන්න. ඉන්පසු මොනිටරය, යූ පී එස් ඒකකය හා බිත්තියේ ස්විච්චය මේ පිළිවෙළට නිවා දමන්න. එකවර විදුලිය විසන්ධි කළොත් ඔබේ වැඩ නැති විය හැකි ය, ගොනු ද නරක් විය හැකි ය.",
+          "ta": "நிறுத்துவதற்கு முதலில் உங்கள் வேலையைச் சேமியுங்கள். திறந்துள்ள எல்லா நிரல்களையும் மூடுங்கள். அடுத்து நிறுத்தும் கட்டளையைத் தெரிவு செய்து, கணினி தானாக அணையும் வரை காத்திருங்கள். பின்னர் திரையகம், தடையில்லா மின்வழங்கி, சுவர் ஆளி ஆகியவற்றை இந்த ஒழுங்கில் அணையுங்கள். திடீரென மின்சாரத்தை நிறுத்தினால் வேலை அழியலாம், கோப்புகளும் பழுதாகலாம்."
+        }
+      },
+      {
+        "say": {
+          "en": "Sit up straight with your back against the chair and your feet flat on the floor. Keep the screen about an arm's length away, with its top at eye level or a little below. Keep your elbows near the height of the keyboard. Rest your eyes often by looking at something far away, and get up and stretch.",
+          "si": "කොන්ද කෙළින් තබා පුටුවට හේත්තු වී වාඩි වන්න. දෙපා බිම හොඳින් තබන්න. තිරය අතක් දිග තරම් දුරින් තබන්න. තිරයේ ඉහළ කෙළවර ඇස් මට්ටමේ හෝ ටිකක් පහළින් තිබිය යුතු ය. වැලමිට යතුරුපුවරුවේ මට්ටමට තබන්න. විටින් විට ඈත දෙයක් දෙස බලා ඇසට විවේක දෙන්න. නැගිට ඇඟපත දිග හරින්න.",
+          "ta": "முதுகை நேராக வைத்து நாற்காலியில் சாய்ந்து அமருங்கள். பாதங்களைத் தரையில் நன்றாக வையுங்கள். திரையை ஒரு கை நீளத் தூரத்தில் வையுங்கள். திரையின் மேற்பகுதி கண் மட்டத்திலோ சற்றுக் கீழேயோ இருக்க வேண்டும். முழங்கைகளை விசைப்பலகையின் மட்டத்தில் வையுங்கள். அடிக்கடி தூரத்திலுள்ள ஒன்றைப் பார்த்துக் கண்களுக்கு ஓய்வு கொடுங்கள். எழுந்து உடலை நீட்டுங்கள்."
+        }
+      },
+      {
+        "say": {
+          "en": "Old computers, phones and batteries are electronic waste. They contain harmful metals such as lead and mercury. Never burn them, break them open or throw them in a field. Reduce: look after things so they last. Reuse: give working things to someone who needs them. Recycle: hand the rest to an electronic waste collection centre.",
+          "si": "පරණ පරිගණක, දුරකථන හා බැටරි විද්‍යුත් අපද්‍රව්‍ය ය. ඒවායේ ඊයම් හා රසදිය වැනි හානිකර ලෝහ ඇත. ඒවා පුළුස්සන්න, කඩන්න හෝ ඉඩමකට විසි කරන්න එපා. අඩු කරන්න: බඩු කල් පවතින සේ රැක ගන්න. නැවත භාවිත කරන්න: ක්‍රියා කරන දේ අවශ්‍ය කෙනෙකුට දෙන්න. ප්‍රතිචක්‍රීකරණය කරන්න: ඉතිරි දේ විද්‍යුත් අපද්‍රව්‍ය එකතු කරන මධ්‍යස්ථානයකට දෙන්න.",
+          "ta": "பழைய கணினிகள், தொலைபேசிகள், பற்றரிகள் ஆகியவை மின்கழிவு. அவற்றில் ஈயம், இரசம் போன்ற தீங்கான உலோகங்கள் உள்ளன. அவற்றை எரிக்கவோ, உடைக்கவோ, காணியில் வீசவோ வேண்டாம். குறைத்தல்: பொருள்களை நீண்ட காலம் உழைக்கும்படி பேணுங்கள். மீள்பயன்பாடு: இயங்கும் பொருள்களைத் தேவையானவருக்குக் கொடுங்கள். மீள்சுழற்சி: மற்றவற்றை மின்கழிவு சேகரிக்கும் நிலையத்தில் ஒப்படையுங்கள்."
+        },
+        "show": "3R"
+      },
+      {
+        "say": {
+          "en": "A password is like the key to your house. It stops other people from opening the computer or your files without permission. Keep it secret from classmates. Using computers well also means being fair. Do not open, copy, change or delete another person's work. Ask the teacher before you plug in a pen drive.",
+          "si": "මුරපදයක් යනු ඔබේ නිවසේ යතුර වැනි ය. අවසර නැතිව වෙනත් අය පරිගණකය හෝ ඔබේ ගොනු විවෘත කිරීම එයින් වැළකේ. පන්තියේ අයට එය කියන්න එපා. පරිගණකය හොඳින් භාවිත කිරීම යනු සාධාරණව හැසිරීම ද වේ. වෙන කෙනෙකුගේ වැඩ විවෘත කරන්න, පිටපත් කරන්න, වෙනස් කරන්න හෝ මකන්න එපා. පෙන් ඩ්‍රයිව් එකක් සවි කිරීමට පෙර ගුරුවරයාගෙන් අසන්න.",
+          "ta": "கடவுச்சொல் உங்கள் வீட்டுச் சாவியைப் போன்றது. அனுமதியின்றி மற்றவர்கள் கணினியையோ உங்கள் கோப்புகளையோ திறப்பதை அது தடுக்கும். அதை வகுப்புத் தோழர்களிடம் சொல்ல வேண்டாம். கணினியை நன்றாகப் பயன்படுத்துவது என்பது நேர்மையாக நடப்பதும் ஆகும். மற்றவரின் வேலையைத் திறக்கவோ, பிரதி செய்யவோ, மாற்றவோ, அழிக்கவோ வேண்டாம். பேனா நினைவகத்தைச் செருகுவதற்கு முன் ஆசிரியரிடம் கேளுங்கள்."
+        }
+      }
+    ],
+    "example": {
+      "en": "Ruwan has finished his picture and the bell is about to ring. Step one: he saves the picture. Step two: he closes the drawing program. Step three: he chooses the shut down command and waits until the computer is off. Step four: he switches off the monitor and then the backup power unit. Step five: the teacher switches off the wall switch. Step six: he pushes his chair in. Nothing is lost, and the next class finds a tidy laboratory.",
+      "si": "රුවන් චිත්‍රය අඳින්නට අවසන් කර ඇත. සීනුව වදින්නට ආසන්න ය. පළමු පියවර: චිත්‍රය සුරකියි. දෙවන පියවර: චිත්‍ර මෘදුකාංගය වසයි. තුන්වන පියවර: වසා දැමීමේ විධානය තෝරා පරිගණකය නිවෙන තුරු සිටියි. හතරවන පියවර: මොනිටරය ද ඉන්පසු යූ පී එස් ඒකකය ද නිවා දමයි. පස්වන පියවර: ගුරුතුමිය බිත්තියේ ස්විච්චය නිවා දමයි. හයවන පියවර: රුවන් පුටුව ඇතුළට තල්ලු කරයි. කිසිවක් නැති වූයේ නැත. ඊළඟ පන්තියට පිළිවෙළකට ඇති විද්‍යාගාරයක් ලැබේ.",
+      "ta": "ருவன் தன் படத்தை வரைந்து முடித்துவிட்டான். மணி அடிக்கப் போகிறது. முதலாம் படி: படத்தைச் சேமிக்கிறான். இரண்டாம் படி: வரைதல் மென்பொருளை மூடுகிறான். மூன்றாம் படி: நிறுத்தும் கட்டளையைத் தெரிவு செய்து கணினி அணையும் வரை காத்திருக்கிறான். நான்காம் படி: திரையகத்தையும் பின்னர் தடையில்லா மின்வழங்கியையும் அணைக்கிறான். ஐந்தாம் படி: ஆசிரியர் சுவர் ஆளியை அணைக்கிறார். ஆறாம் படி: அவன் நாற்காலியை உள்ளே தள்ளி வைக்கிறான். எதுவும் அழியவில்லை. அடுத்த வகுப்புக்கு ஒழுங்கான ஆய்வுகூடம் கிடைக்கிறது."
+    },
+    "checks": [
+      {
+        "question": {
+          "en": "Why should we not bring drinks into the computer laboratory?",
+          "si": "පරිගණක විද්‍යාගාරයට බීම ගෙන නොයා යුත්තේ ඇයි?",
+          "ta": "கணினி ஆய்வுகூடத்துக்குள் ஏன் பானங்களைக் கொண்டு செல்லக்கூடாது?"
+        },
+        "answer": {
+          "en": "A spilled drink can spoil the machines, and wet things near electricity are dangerous.",
+          "si": "බීම ඉහිරුණොත් උපකරණ නරක් විය හැකි ය. විදුලිය අසල තෙත් දේ අනතුරුදායක ද වේ.",
+          "ta": "பானம் சிந்தினால் கருவிகள் பழுதாகலாம். மின்சாரத்துக்கு அருகே ஈரமான பொருள்கள் ஆபத்தானவை."
+        },
+        "hint": {
+          "en": "Imagine a cup falling over on a keyboard.",
+          "si": "යතුරුපුවරුවක් මත කෝප්පයක් පෙරළෙන අයුරු සිතන්න.",
+          "ta": "விசைப்பலகையின் மேல் ஒரு கோப்பை கவிழ்வதை நினைத்துப் பாருங்கள்."
+        }
+      },
+      {
+        "question": {
+          "en": "What must you do before you choose the shut down command?",
+          "si": "වසා දැමීමේ විධානය තේරීමට පෙර ඔබ කළ යුත්තේ කුමක්ද?",
+          "ta": "நிறுத்தும் கட்டளையைத் தெரிவு செய்வதற்கு முன் என்ன செய்ய வேண்டும்?"
+        },
+        "answer": {
+          "en": "Save your work and close all the open programs.",
+          "si": "වැඩ සුරැක, විවෘත කළ වැඩසටහන් සියල්ල වැසිය යුතු ය.",
+          "ta": "வேலையைச் சேமித்து, திறந்துள்ள எல்லா நிரல்களையும் மூட வேண்டும்."
+        },
+        "hint": {
+          "en": "What could be lost if you hurry?",
+          "si": "ඔබ හදිසි වුවහොත් නැති විය හැක්කේ කුමක්ද?",
+          "ta": "அவசரப்பட்டால் எதை இழக்க நேரிடும்?"
+        }
+      },
+      {
+        "question": {
+          "en": "Your family has a broken old phone. What is a safe way to get rid of it?",
+          "si": "ඔබේ නිවසේ කැඩුණු පරණ දුරකථනයක් ඇත. එය ඉවත් කළ යුතු ආරක්ෂිත ක්‍රමය කුමක්ද?",
+          "ta": "உங்கள் வீட்டில் உடைந்த பழைய தொலைபேசி உள்ளது. அதைப் பாதுகாப்பாக அகற்றும் வழி எது?"
+        },
+        "answer": {
+          "en": "With an adult, hand it to an electronic waste collection centre for recycling. Do not burn it or open it.",
+          "si": "වැඩිහිටියෙකු සමඟ එය ප්‍රතිචක්‍රීකරණයට විද්‍යුත් අපද්‍රව්‍ය එකතු කරන මධ්‍යස්ථානයකට දෙන්න. පුළුස්සන්න හෝ කඩන්න එපා.",
+          "ta": "பெரியவருடன் சென்று மீள்சுழற்சிக்காக மின்கழிவு சேகரிக்கும் நிலையத்தில் ஒப்படையுங்கள். எரிக்கவோ உடைக்கவோ வேண்டாம்."
+        },
+        "hint": {
+          "en": "It has harmful metals inside, so ordinary rubbish and fire are not safe.",
+          "si": "එහි හානිකර ලෝහ ඇත. ඒ නිසා සාමාන්‍ය කුණු බඳුන හෝ ගින්න ආරක්ෂිත නැත.",
+          "ta": "அதனுள் தீங்கான உலோகங்கள் உள்ளன. ஆகவே சாதாரண குப்பையும் நெருப்பும் பாதுகாப்பானவை அல்ல."
+        }
+      }
+    ],
+    "mistake": {
+      "en": "Some children switch off only the monitor and think the computer is off. The screen goes dark, so it is an easy mistake. The computer is still running. Use the shut down command first and wait for it to finish.",
+      "si": "සමහර ළමයි මොනිටරය පමණක් නිවා පරිගණකය නිවී ඇතැයි සිතති. තිරය අඳුරු වන නිසා එසේ සිතීම පහසු ය. එහෙත් පරිගණකය තවම ක්‍රියා කරයි. පළමුව වසා දැමීමේ විධානය තෝරා එය අවසන් වන තුරු ඉන්න.",
+      "ta": "சில பிள்ளைகள் திரையகத்தை மட்டும் அணைத்துவிட்டு கணினி நின்றுவிட்டது என்று நினைப்பார்கள். திரை இருளாவதால் இந்தத் தவறு இலகுவாக ஏற்படும். ஆனால் கணினி இன்னும் இயங்குகிறது. முதலில் நிறுத்தும் கட்டளையைத் தெரிவு செய்து அது முடியும் வரை காத்திருங்கள்."
+    },
+    "keywords": {
+      "en": [
+        "computer lab",
+        "computer laboratory",
+        "lab rules",
+        "start computer",
+        "shut down",
+        "shutdown",
+        "turn off computer",
+        "posture",
+        "sitting",
+        "e-waste",
+        "electronic waste",
+        "recycle",
+        "reuse",
+        "computer ethics",
+        "ups"
+      ],
+      "si": [
+        "පරිගණක විද්‍යාගාරය",
+        "විද්‍යාගාර නීති",
+        "පරිගණකය පණ ගැන්වීම",
+        "පරිගණකය වසා දැමීම",
+        "පරිගණකය ඕෆ් කිරීම",
+        "ඉරියව්ව",
+        "වාඩි වීම",
+        "විද්‍යුත් අපද්‍රව්‍ය",
+        "ඉ අපද්‍රව්‍ය",
+        "ප්‍රතිචක්‍රීකරණය",
+        "නැවත භාවිතය",
+        "පරිගණක ආචාරධර්ම",
+        "shutdown",
+        "ups",
+        "lab"
+      ],
+      "ta": [
+        "கணினி ஆய்வுகூடம்",
+        "ஆய்வுகூட விதிகள்",
+        "கணினியை இயக்குதல்",
+        "கணினியை நிறுத்துதல்",
+        "கணினியை அணைத்தல்",
+        "அமரும் முறை",
+        "உடல் நிலைப்பாடு",
+        "மின்கழிவு",
+        "இலத்திரனியல் கழிவு",
+        "மீள்சுழற்சி",
+        "மீள்பயன்பாடு",
+        "கணினி ஒழுக்கநெறி",
+        "shutdown",
+        "ups",
+        "lab"
+      ]
+    }
+  },
+  {
+    "conceptId": "ict6-os-file-handling",
+    "goal": {
+      "en": "Explain what an operating system does, control windows, and create, save, open, edit and organise files in folders.",
+      "si": "මෙහෙයුම් පද්ධතියක් කරන දේ පැහැදිලි කිරීම, කවුළු හැසිරවීම සහ ගොනු සාදා, සුරැක, විවෘත කර, සංස්කරණය කර ෆෝල්ඩරවල පිළිවෙළට තැබීම.",
+      "ta": "இயக்க முறைமை செய்வதை விளக்கி, சாளரங்களைக் கையாண்டு, கோப்புகளை உருவாக்கி, சேமித்து, திறந்து, திருத்தி, கோப்புறைகளில் ஒழுங்குபடுத்தல்."
+    },
+    "parts": [
+      {
+        "say": {
+          "en": "In a busy kitchen one person listens to the orders, tells each cook what to do and shares out the pots. An operating system does this kind of job in a computer. It links you, the hardware and the other software. It starts when you turn the computer on. Windows, Linux and Android are examples.",
+          "si": "කාර්යබහුල කුස්සියක එක් කෙනෙක් ඇණවුම් අසා, එක් එක් අරක්කැමියාට වැඩ බෙදා දී, භාජන ද බෙදා දෙයි. පරිගණකයේ එවැනි වැඩක් කරන්නේ මෙහෙයුම් පද්ධතියයි. එය ඔබ, දෘඩාංග හා අනෙක් මෘදුකාංග එකිනෙක සම්බන්ධ කරයි. පරිගණකය දැමූ විට එය ආරම්භ වේ. වින්ඩෝස්, ලිනක්ස් හා ඇන්ඩ්‍රොයිඩ් උදාහරණ ය.",
+          "ta": "வேலை நிறைந்த சமையலறையில் ஒருவர் கட்டளைகளைக் கேட்டு, ஒவ்வொரு சமையல்காரருக்கும் வேலை கொடுத்து, பாத்திரங்களையும் பகிர்ந்து கொடுப்பார். கணினியில் இவ்வாறான வேலையைச் செய்வது இயக்க முறைமை. அது உங்களையும் வன்பொருளையும் மற்ற மென்பொருள்களையும் இணைக்கிறது. கணினியை இயக்கும்போது அது தொடங்கும். விண்டோஸ், லினக்ஸ், அன்ரொயிட் ஆகியவை உதாரணங்கள்."
+        },
+        "show": "Operating system · මෙහෙයුම් පද්ධතිය · இயக்க முறைமை"
+      },
+      {
+        "say": {
+          "en": "When the computer is ready you see the desktop. The small pictures on it are icons. Each icon stands for a program, a file or a folder. On most computers you double-click an icon to open it. On a touch screen you tap it.",
+          "si": "පරිගණකය සූදානම් වූ විට ඔබට වැඩතලය පෙනේ. එහි ඇති කුඩා පින්තූර අයිකන ය. එක් එක් අයිකනයෙන් වැඩසටහනක්, ගොනුවක් හෝ ෆෝල්ඩරයක් නිරූපණය වේ. බොහෝ පරිගණකවල අයිකනයක් විවෘත කිරීමට එය මත ද්විත්ව ක්ලික් කරයි. ස්පර්ශ තිරයක නම් එය මත තට්ටු කරයි.",
+          "ta": "கணினி ஆயத்தமானதும் திரைமுகப்பு தெரியும். அதிலுள்ள சிறிய படங்கள் படவுருக்கள். ஒவ்வொரு படவுருவும் ஒரு நிரலை, கோப்பை அல்லது கோப்புறையைக் குறிக்கும். பெரும்பாலான கணினிகளில் படவுருவைத் திறக்க அதன்மேல் இரட்டைச் சொடுக்கு செய்வோம். தொடுதிரையில் ஒருமுறை தட்டுவோம்."
+        }
+      },
+      {
+        "say": {
+          "en": "A program opens in a window. Minimise hides the window but keeps it running, and you can bring it back from the task bar. Maximise makes it fill the screen. Drag an edge to change its size. If several windows are open, click their buttons on the task bar to switch between them. Close ends your work with that window.",
+          "si": "වැඩසටහනක් විවෘත වන්නේ කවුළුවක ය. හැකිළීමෙන් කවුළුව සැඟවේ. එහෙත් වැඩසටහන ක්‍රියා කරයි. කාර්ය තීරුවෙන් එය නැවත ගත හැකි ය. උපරිම කිරීමෙන් කවුළුව තිරය පුරා පැතිරේ. දාරයක් අල්ලා ඇදීමෙන් ප්‍රමාණය වෙනස් කළ හැකි ය. කවුළු කිහිපයක් විවෘත නම් කාර්ය තීරුවේ බොත්තම් ක්ලික් කර මාරු වන්න. වැඩ අවසන් වූ විට කවුළුව වසන්න.",
+          "ta": "நிரல் ஒரு சாளரத்தில் திறக்கும். சிறிதாக்கினால் சாளரம் மறையும், ஆனால் நிரல் இயங்கும். பணிப்பட்டையிலிருந்து அதை மீண்டும் கொண்டு வரலாம். பெரிதாக்கினால் சாளரம் திரை முழுவதும் நிறையும். ஓரத்தை இழுத்து அளவை மாற்றலாம். பல சாளரங்கள் திறந்திருந்தால் பணிப்பட்டையிலுள்ள பொத்தான்களைச் சொடுக்கி மாறுங்கள். வேலை முடிந்ததும் சாளரத்தை மூடுங்கள்."
+        },
+        "show": "─ · □ · ✕"
+      },
+      {
+        "say": {
+          "en": "Your drawing or story is kept in a file. To make one, choose new, do your work, and choose save. Give it a clear name, and choose the place where it will be kept. Later you can open it, edit it, which means change it, save it again, and close it. Save often. If the power goes off, unsaved work can be lost.",
+          "si": "ඔබේ චිත්‍රය හෝ කතාව තැබෙන්නේ ගොනුවක ය. ගොනුවක් සෑදීමට අලුත් යන්න තෝරා, වැඩ කර, සුරකින්න යන්න තෝරන්න. එයට පැහැදිලි නමක් දී තබන තැන තෝරන්න. පසුව එය විවෘත කර, සංස්කරණය කර, එනම් වෙනස් කර, නැවත සුරැක, වැසිය හැකි ය. නිතර සුරකින්න. විදුලිය විසන්ධි වුවහොත් නොසුරැකි වැඩ නැති විය හැකි ය.",
+          "ta": "உங்கள் படம் அல்லது கதை ஒரு கோப்பில் வைக்கப்படும். கோப்பை உருவாக்கப் புதியது என்பதைத் தெரிவு செய்து, வேலை செய்து, சேமி என்பதைத் தெரிவு செய்யுங்கள். தெளிவான பெயர் கொடுத்து, வைக்கும் இடத்தைத் தெரிவு செய்யுங்கள். பின்னர் அதைத் திறந்து, திருத்தி, மீண்டும் சேமித்து, மூடலாம். அடிக்கடி சேமியுங்கள். மின்சாரம் நின்றால் சேமிக்காத வேலை அழியலாம்."
+        }
+      },
+      {
+        "say": {
+          "en": "A folder keeps files together, like a bag keeps your books. You can make a folder called Science and put all your science files in it. You can even make a folder inside a folder. With clear names and tidy folders you find your work quickly.",
+          "si": "පොත් එකට තබා ගන්නා බෑගයක් මෙන් ෆෝල්ඩරයක් ගොනු එකට තබා ගනියි. විද්‍යාව නමින් ෆෝල්ඩරයක් සාදා විද්‍යා ගොනු සියල්ල එහි තැබිය හැකි ය. ෆෝල්ඩරයක් තුළ තවත් ෆෝල්ඩරයක් ද සෑදිය හැකි ය. පැහැදිලි නම් හා පිළිවෙළකට ඇති ෆෝල්ඩර නිසා ඔබේ වැඩ ඉක්මනින් සොයා ගත හැකි ය.",
+          "ta": "புத்தகங்களை ஒன்றாக வைக்கும் பையைப் போல ஒரு கோப்புறை கோப்புகளை ஒன்றாக வைத்திருக்கும். விஞ்ஞானம் என்ற பெயரில் ஒரு கோப்புறை செய்து எல்லா விஞ்ஞானக் கோப்புகளையும் அதில் வைக்கலாம். ஒரு கோப்புறையின் உள்ளே இன்னொரு கோப்புறையும் செய்யலாம். தெளிவான பெயர்களும் ஒழுங்கான கோப்புறைகளும் இருந்தால் உங்கள் வேலையை விரைவாகக் கண்டுபிடிக்கலாம்."
+        },
+        "show": "File · ගොනුව · கோப்பு | Folder · ෆෝල්ඩරය · கோப்புறை"
+      }
+    ],
+    "example": {
+      "en": "Arjun draws a tea estate for the school art day. Step one: he makes a new folder and names it Art Day. Step two: he opens the drawing program, draws the hills and chooses save. He names the file tea-estate and picks the Art Day folder. Step three: he closes the program. Step four: the next day he opens the folder, double-clicks tea-estate, adds a train, and saves again. Now the file has both the hills and the train.",
+      "si": "අර්ජුන් පාසල් චිත්‍ර දිනයට තේ වත්තක් අඳියි. පළමු පියවර: අලුත් ෆෝල්ඩරයක් සාදා චිත්‍ර දිනය යැයි නම් කරයි. දෙවන පියවර: චිත්‍ර මෘදුකාංගය විවෘත කර කඳු ඇඳ සුරකින්න යන්න තෝරයි. ගොනුව තේ වත්ත යැයි නම් කර චිත්‍ර දිනය ෆෝල්ඩරය තෝරයි. තුන්වන පියවර: මෘදුකාංගය වසයි. හතරවන පියවර: පසුදා ෆෝල්ඩරය විවෘත කර, තේ වත්ත ගොනුව මත ද්විත්ව ක්ලික් කර, දුම්රියක් ද ඇඳ, නැවත සුරකියි. දැන් ගොනුවේ කඳු ද දුම්රිය ද දෙකම ඇත.",
+      "ta": "அர்ஜுன் பாடசாலைச் சித்திர தினத்துக்குத் தேயிலைத் தோட்டம் வரைகிறான். முதலாம் படி: புதிய கோப்புறை செய்து அதற்குச் சித்திர தினம் என்று பெயரிடுகிறான். இரண்டாம் படி: வரைதல் மென்பொருளைத் திறந்து மலைகளை வரைந்து சேமி என்பதைத் தெரிவு செய்கிறான். கோப்புக்குத் தேயிலைத் தோட்டம் என்று பெயரிட்டுச் சித்திர தினம் கோப்புறையைத் தெரிவு செய்கிறான். மூன்றாம் படி: மென்பொருளை மூடுகிறான். நான்காம் படி: மறுநாள் கோப்புறையைத் திறந்து, அந்தக் கோப்பின் மேல் இரட்டைச் சொடுக்கு செய்து, ஒரு புகையிரதத்தையும் வரைந்து, மீண்டும் சேமிக்கிறான். இப்போது கோப்பில் மலைகளும் புகையிரதமும் உள்ளன."
+    },
+    "checks": [
+      {
+        "question": {
+          "en": "What does an operating system link together?",
+          "si": "මෙහෙයුම් පද්ධතියක් එකිනෙක සම්බන්ධ කරන්නේ මොනවාද?",
+          "ta": "இயக்க முறைமை எவற்றை ஒன்றோடொன்று இணைக்கிறது?"
+        },
+        "answer": {
+          "en": "It links the user, the hardware and the other software.",
+          "si": "පරිශීලකයා, දෘඩාංග හා අනෙක් මෘදුකාංග.",
+          "ta": "பயனர், வன்பொருள், மற்ற மென்பொருள்கள் ஆகியவற்றை இணைக்கிறது."
+        },
+        "hint": {
+          "en": "One is you. One can be touched. One is made of programs.",
+          "si": "එකක් ඔබයි. එකක් අතින් ඇල්ලිය හැකි ය. අනෙක වැඩසටහන් ය.",
+          "ta": "ஒன்று நீங்கள். ஒன்றைத் தொடலாம். மற்றையது நிரல்கள்."
+        }
+      },
+      {
+        "question": {
+          "en": "You want to hide a window for a moment but keep the program running. Which button do you use?",
+          "si": "කවුළුවක් මොහොතකට සඟවා වැඩසටහන දිගටම ක්‍රියා කරවීමට ඔබට අවශ්‍ය ය. ඔබ භාවිත කරන බොත්තම කුමක්ද?",
+          "ta": "ஒரு சாளரத்தைச் சிறிது நேரம் மறைத்து, நிரலைத் தொடர்ந்து இயங்க விட வேண்டும். எந்தப் பொத்தானைப் பயன்படுத்துவீர்கள்?"
+        },
+        "answer": {
+          "en": "Minimise. The window goes to the task bar and the program keeps running.",
+          "si": "හැකිළීමේ බොත්තම. කවුළුව කාර්ය තීරුවට යයි. වැඩසටහන දිගටම ක්‍රියා කරයි.",
+          "ta": "சிறிதாக்கும் பொத்தான். சாளரம் பணிப்பட்டைக்குச் செல்லும். நிரல் தொடர்ந்து இயங்கும்."
+        },
+        "hint": {
+          "en": "It is not close, because close would end the program.",
+          "si": "එය වැසීමේ බොත්තම නොවේ. වැසුවොත් වැඩසටහන අවසන් වේ.",
+          "ta": "அது மூடும் பொத்தான் அல்ல. மூடினால் நிரல் முடிந்துவிடும்."
+        }
+      },
+      {
+        "question": {
+          "en": "What is the difference between a file and a folder?",
+          "si": "ගොනුවක් හා ෆෝල්ඩරයක් අතර වෙනස කුමක්ද?",
+          "ta": "கோப்புக்கும் கோப்புறைக்கும் உள்ள வேறுபாடு என்ன?"
+        },
+        "answer": {
+          "en": "A file holds one piece of work, like a picture or a story. A folder keeps files together.",
+          "si": "ගොනුවක එක් වැඩක් ඇත. චිත්‍රයක් හෝ කතාවක් උදාහරණ ය. ෆෝල්ඩරයක් ගොනු එකට තබා ගනියි.",
+          "ta": "கோப்பில் ஒரு படம் அல்லது கதை போன்ற ஒரு வேலை இருக்கும். கோப்புறை கோப்புகளை ஒன்றாக வைத்திருக்கும்."
+        },
+        "hint": {
+          "en": "Think of one exercise book, and then a school bag.",
+          "si": "එක් අභ්‍යාස පොතක් ගැන සිතන්න. ඊළඟට පාසල් බෑගයක් ගැන සිතන්න.",
+          "ta": "ஓர் அப்பியாசக் கொப்பியை நினைத்துப் பாருங்கள். பின்னர் ஒரு பாடசாலைப் பையை நினைத்துப் பாருங்கள்."
+        }
+      }
+    ],
+    "mistake": {
+      "en": "When you close without saving, the computer asks if you want to save. Many children quickly choose no and lose their work. It happens to grown-ups too. Read the question slowly. Choose save, or yes, if you want to keep your work.",
+      "si": "සුරකින්නේ නැතිව වසන විට, සුරකින්න අවශ්‍යදැයි පරිගණකය අසයි. බොහෝ ළමයි ඉක්මනින් නැත යන්න තෝරා වැඩ නැති කර ගනිති. වැඩිහිටියන්ට ද එසේ සිදු වේ. ප්‍රශ්නය සෙමින් කියවන්න. වැඩ තබා ගැනීමට අවශ්‍ය නම් සුරකින්න හෝ ඔව් යන්න තෝරන්න.",
+      "ta": "சேமிக்காமல் மூடும்போது, சேமிக்க வேண்டுமா என்று கணினி கேட்கும். பல பிள்ளைகள் அவசரமாக இல்லை என்பதைத் தெரிவு செய்து தங்கள் வேலையை இழக்கிறார்கள். பெரியவர்களுக்கும் இப்படி நடப்பதுண்டு. கேள்வியை மெதுவாக வாசியுங்கள். வேலையை வைத்திருக்க விரும்பினால் சேமி அல்லது ஆம் என்பதைத் தெரிவு செய்யுங்கள்."
+    },
+    "keywords": {
+      "en": [
+        "operating system",
+        "os",
+        "desktop",
+        "icon",
+        "icons",
+        "window",
+        "windows",
+        "minimise",
+        "minimize",
+        "maximise",
+        "file",
+        "files",
+        "folder",
+        "folders",
+        "save"
+      ],
+      "si": [
+        "මෙහෙයුම් පද්ධතිය",
+        "වැඩතලය",
+        "අයිකනය",
+        "අයිකන",
+        "කවුළුව",
+        "කවුළු",
+        "හැකිළීම",
+        "උපරිම කිරීම",
+        "ගොනුව",
+        "ගොනු",
+        "ෆෝල්ඩරය",
+        "ෆෝල්ඩර",
+        "සුරැකීම",
+        "සේව් කරන්නේ",
+        "folder"
+      ],
+      "ta": [
+        "இயக்க முறைமை",
+        "பணிசெயல் முறைமை",
+        "திரைமுகப்பு",
+        "படவுரு",
+        "சாளரம்",
+        "சாளரங்கள்",
+        "சிறிதாக்கல்",
+        "பெரிதாக்கல்",
+        "கோப்பு",
+        "கோப்புகள்",
+        "கோப்புறை",
+        "கோப்புறைகள்",
+        "சேமித்தல்",
+        "சேமி",
+        "folder"
+      ]
+    }
+  },
+  {
+    "conceptId": "ict6-mouse-keyboard-drawing",
+    "goal": {
+      "en": "Match application software to tasks, use the mouse and keyboard correctly, and draw a simple picture.",
+      "si": "කාර්යයට ගැළපෙන යෙදුම් මෘදුකාංග තේරීම, මූසිකය හා යතුරුපුවරුව නිවැරදිව භාවිත කිරීම සහ සරල චිත්‍රයක් ඇඳීම.",
+      "ta": "வேலைக்குப் பொருத்தமான பிரயோக மென்பொருளைத் தெரிவு செய்து, சுட்டியையும் விசைப்பலகையையும் சரியாகப் பயன்படுத்தி, எளிய படம் வரைதல்."
+    },
+    "parts": [
+      {
+        "say": {
+          "en": "To cut paper you pick scissors, and to stick it you pick glue. Software is the same. For a letter, use a word processor. For adding up costs in a table, use a spreadsheet. For a picture, use a drawing program. To visit a website, use a web browser. Software made for tasks like these is application software. On phones we say app.",
+          "si": "කඩදාසි කැපීමට කතුරක් ගනියි. ඇලවීමට මැලියම් ගනියි. මෘදුකාංග ද එසේ ය. ලිපියකට වදන් සැකසුම් මෘදුකාංගයක් ගන්න. වගුවක වියදම් එකතු කිරීමට පැතුරුම්පත් මෘදුකාංගයක් ගන්න. චිත්‍රයකට චිත්‍ර මෘදුකාංගයක් ගන්න. වෙබ් අඩවි බැලීමට වෙබ් අතරික්සුවක් ගන්න. මෙවැනි කාර්යවලට සෑදූ මෘදුකාංග යෙදුම් මෘදුකාංග ය. දුරකථනයේ දී අපි ඇප් යැයි කියමු.",
+          "ta": "தாளை வெட்டக் கத்தரிக்கோலை எடுக்கிறோம். ஒட்டப் பசையை எடுக்கிறோம். மென்பொருளும் அப்படித்தான். கடிதம் எழுதச் சொல்முறைவழியாக்க மென்பொருள். அட்டவணையில் செலவுகளைக் கூட்ட விரிதாள் மென்பொருள். படம் வரைய வரைதல் மென்பொருள். இணையத்தளம் பார்க்க இணைய உலாவி. இவ்வாறான வேலைகளுக்கான மென்பொருள் பிரயோக மென்பொருள். தொலைபேசியில் இதைச் செயலி என்கிறோம்."
+        }
+      },
+      {
+        "say": {
+          "en": "Hold the mouse lightly, with a relaxed hand. It moves the pointer on the screen. Click the left button once to select something. Double-click, two quick clicks, to open it. Click the right button to see a menu of choices. To drag, hold the left button down, move the mouse, and let go. Turn the wheel to move a page up or down.",
+          "si": "අත ලිහිල්ව තබා මූසිකය සැහැල්ලුවෙන් අල්ලන්න. එයින් තිරයේ දර්ශකය චලනය වේ. යමක් තේරීමට වම් බොත්තම එක් වරක් ක්ලික් කරන්න. විවෘත කිරීමට ඉක්මනින් දෙවරක් ක්ලික් කරන්න. එය ද්විත්ව ක්ලික් කිරීමයි. තේරීම් ලැයිස්තුවක් බැලීමට දකුණු බොත්තම ක්ලික් කරන්න. ඇදීමට වම් බොත්තම ඔබාගෙන මූසිකය ගෙන ගොස් අත හරින්න. පිටුව ඉහළ පහළ ගෙන යාමට රෝදය කරකවන්න.",
+          "ta": "கையைத் தளர்வாக வைத்துச் சுட்டியை மெதுவாகப் பிடியுங்கள். அது திரையிலுள்ள காட்டியை அசைக்கும். ஒன்றைத் தெரிவு செய்ய இடது பொத்தானை ஒருமுறை சொடுக்குங்கள். திறக்க விரைவாக இருமுறை சொடுக்குங்கள். இது இரட்டைச் சொடுக்கு. தெரிவுப் பட்டியலைப் பார்க்க வலது பொத்தானைச் சொடுக்குங்கள். இழுக்க இடது பொத்தானை அழுத்தியபடி சுட்டியை நகர்த்திப் பின் விடுங்கள். பக்கத்தை மேலும் கீழும் நகர்த்தச் சில்லைச் சுழற்றுங்கள்."
+        }
+      },
+      {
+        "say": {
+          "en": "The keyboard has letter keys, number keys, arrow keys and special keys. The space bar makes a space. Enter starts a new line. Backspace removes the letter to the left of the cursor. Hold Shift with a letter to type one capital. Press Caps Lock to type many capitals, and press it again to stop.",
+          "si": "යතුරුපුවරුවේ අකුරු යතුරු, අංක යතුරු, ඊතල යතුරු හා විශේෂ යතුරු ඇත. ස්පේස් යතුරෙන් හිස් ඉඩක් ලැබේ. එන්ටර් යතුරෙන් අලුත් පේළියක් පටන් ගනියි. බැක්ස්පේස් යතුරෙන් කර්සරයට වම් පැත්තේ අකුර මැකේ. ඉංග්‍රීසි ලොකු අකුරක් ගැසීමට ෂිෆ්ට් යතුර ඔබාගෙන අකුර ඔබන්න. ලොකු අකුරු රැසකට කැප්ස් ලොක් යතුර ඔබන්න. නැවැත්වීමට එය නැවත ඔබන්න.",
+          "ta": "விசைப்பலகையில் எழுத்து விசைகள், எண் விசைகள், அம்புக்குறி விசைகள், சிறப்பு விசைகள் உள்ளன. ஸ்பேஸ் விசை இடைவெளி தரும். என்டர் விசை புதிய வரியைத் தொடங்கும். பேக்ஸ்பேஸ் விசை காட்டிக்கு இடப்பக்கமுள்ள எழுத்தை அழிக்கும். ஓர் ஆங்கிலப் பெரிய எழுத்துக்கு ஷிப்ட் விசையை அழுத்தியபடி எழுத்தை அழுத்துங்கள். பல பெரிய எழுத்துகளுக்குக் கப்ஸ் லொக் விசையை அழுத்துங்கள். நிறுத்த அதை மீண்டும் அழுத்துங்கள்."
+        },
+        "show": "Shift + a = A"
+      },
+      {
+        "say": {
+          "en": "To type well, rest your fingers on the middle row of letters. Your left first finger goes on F and your right first finger goes on J. Feel the small bumps on these two keys. Your thumbs rest over the space bar. Reach for other keys and come back to this home row. Go slowly at first. Speed comes with practice.",
+          "si": "හොඳින් යතුරුලියනය කිරීමට මැද අකුරු පේළිය මත ඇඟිලි තබන්න. වම් අතේ දබර ඇඟිල්ල එෆ් යතුර මත ද දකුණු අතේ දබර ඇඟිල්ල ජේ යතුර මත ද තබන්න. ඒ යතුරු දෙකේ කුඩා නෙරීම් දැනේ. මහපටැඟිලි ස්පේස් යතුර මත තබන්න. වෙනත් යතුරු ඔබා නැවත මේ පේළියට එන්න. මුලින් සෙමින් කරන්න. පුහුණු වන විට වේගය ලැබේ.",
+          "ta": "நன்றாகத் தட்டச்சு செய்ய நடு எழுத்து வரிசையில் விரல்களை வையுங்கள். இடக்கைச் சுட்டுவிரலை எஃப் விசையிலும் வலக்கைச் சுட்டுவிரலை ஜே விசையிலும் வையுங்கள். அந்த இரண்டு விசைகளிலும் சிறிய மேடுகளை உணரலாம். பெருவிரல்களை ஸ்பேஸ் விசையின் மேல் வையுங்கள். மற்ற விசைகளை அழுத்திவிட்டு இந்த வரிசைக்கே திரும்புங்கள். முதலில் மெதுவாகச் செய்யுங்கள். பயிற்சியால் வேகம் வரும்."
+        },
+        "show": "A S D F · J K L ;"
+      },
+      {
+        "say": {
+          "en": "Now draw. A drawing program has a tool box. Choose a shape tool to make squares, circles and triangles. Use the pencil or brush for free lines. Pick a colour, and use the fill tool to colour a closed shape. If you make a mistake, use undo or the eraser. Save your picture when you like it, and also along the way.",
+          "si": "දැන් චිත්‍රයක් අඳිමු. චිත්‍ර මෘදුකාංගයක මෙවලම් පෙට්ටියක් ඇත. කොටු, රවුම් හා ත්‍රිකෝණ ඇඳීමට හැඩ මෙවලමක් තෝරන්න. නිදහස් රේඛාවලට පැන්සල හෝ බුරුසුව ගන්න. වර්ණයක් තෝරා, වැසුණු හැඩයක් පාට කිරීමට පිරවුම් මෙවලම ගන්න. වැරදුණොත් අහෝසි කිරීම හෝ මකනය භාවිත කරන්න. අඳින අතරතුරත් අවසානයේත් චිත්‍රය සුරකින්න.",
+          "ta": "இப்போது வரைவோம். வரைதல் மென்பொருளில் ஒரு கருவிப்பெட்டி உண்டு. சதுரம், வட்டம், முக்கோணம் வரைய வடிவக் கருவியைத் தெரிவு செய்யுங்கள். சுதந்திரமான கோடுகளுக்குப் பென்சில் அல்லது தூரிகையை எடுங்கள். நிறத்தைத் தெரிவு செய்து, மூடிய வடிவத்துக்கு நிறமிட நிரப்பும் கருவியைப் பயன்படுத்துங்கள். தவறினால் செயல்நீக்கம் அல்லது அழிப்பானைப் பயன்படுத்துங்கள். வரையும்போதும் முடிவிலும் படத்தைச் சேமியுங்கள்."
+        }
+      }
+    ],
+    "example": {
+      "en": "Nimali draws a house by the sea. Step one: she chooses the rectangle tool and drags on the page to make the wall. Step two: she uses the triangle tool for the roof. Step three: she drags a small rectangle for the door. Step four: she picks brown, chooses the fill tool, and clicks inside the roof. Step five: she uses the brush to paint blue waves. Step six: she types the title, My Home. Step seven: she saves the file.",
+      "si": "නිමාලි මුහුද අසල ගෙයක් අඳියි. පළමු පියවර: ඍජුකෝණාස්‍ර මෙවලම තෝරා පිටුව මත ඇද බිත්තිය අඳියි. දෙවන පියවර: ත්‍රිකෝණ මෙවලමෙන් වහලය අඳියි. තුන්වන පියවර: කුඩා ඍජුකෝණාස්‍රයක් ඇද දොර අඳියි. හතරවන පියවර: දුඹුරු පාට තෝරා, පිරවුම් මෙවලම ගෙන, වහලය තුළ ක්ලික් කරයි. පස්වන පියවර: බුරුසුවෙන් නිල් රළ අඳියි. හයවන පියවර: මගේ නිවස යන මාතෘකාව යතුරුලියනය කරයි. හත්වන පියවර: ගොනුව සුරකියි.",
+      "ta": "நிமாலி கடலருகே ஒரு வீட்டை வரைகிறாள். முதலாம் படி: செவ்வகக் கருவியைத் தெரிவு செய்து பக்கத்தில் இழுத்துச் சுவரை வரைகிறாள். இரண்டாம் படி: முக்கோணக் கருவியால் கூரையை வரைகிறாள். மூன்றாம் படி: சிறிய செவ்வகத்தை இழுத்துக் கதவை வரைகிறாள். நான்காம் படி: கபில நிறத்தைத் தெரிவு செய்து, நிரப்பும் கருவியை எடுத்து, கூரையின் உள்ளே சொடுக்குகிறாள். ஐந்தாம் படி: தூரிகையால் நீல அலைகளை வரைகிறாள். ஆறாம் படி: எனது வீடு என்ற தலைப்பைத் தட்டச்சு செய்கிறாள். ஏழாம் படி: கோப்பைச் சேமிக்கிறாள்."
+    },
+    "checks": [
+      {
+        "question": {
+          "en": "Which software would you choose to write a letter to your principal?",
+          "si": "විදුහල්පතිට ලිපියක් ලිවීමට ඔබ තෝරන්නේ කුමන මෘදුකාංගයද?",
+          "ta": "அதிபருக்குக் கடிதம் எழுத எந்த மென்பொருளைத் தெரிவு செய்வீர்கள்?"
+        },
+        "answer": {
+          "en": "A word processor.",
+          "si": "වදන් සැකසුම් මෘදුකාංගයක්.",
+          "ta": "சொல்முறைவழியாக்க மென்பொருள்."
+        },
+        "hint": {
+          "en": "Which one is made for working with words?",
+          "si": "වචන සමඟ වැඩ කිරීමට සෑදී ඇත්තේ කුමක්ද?",
+          "ta": "சொற்களுடன் வேலை செய்ய உருவாக்கப்பட்டது எது?"
+        }
+      },
+      {
+        "question": {
+          "en": "How do you move a picture from one side of the page to the other with the mouse?",
+          "si": "මූසිකයෙන් පින්තූරයක් පිටුවේ එක් පැත්තක සිට අනෙක් පැත්තට ගෙන යන්නේ කෙසේද?",
+          "ta": "சுட்டியால் ஒரு படத்தைப் பக்கத்தின் ஒரு பக்கத்திலிருந்து மறுபக்கத்துக்கு எப்படி நகர்த்துவீர்கள்?"
+        },
+        "answer": {
+          "en": "Drag it. Put the pointer on it, hold the left button down, move the mouse, and let go.",
+          "si": "එය අදින්න. දර්ශකය පින්තූරය මත තබා, වම් බොත්තම ඔබාගෙන, මූසිකය ගෙන ගොස් අත හරින්න.",
+          "ta": "அதை இழுங்கள். காட்டியைப் படத்தின் மேல் வைத்து, இடது பொத்தானை அழுத்தியபடி, சுட்டியை நகர்த்திப் பின் விடுங்கள்."
+        },
+        "hint": {
+          "en": "It is not a quick click this time. What does your finger do while your hand moves?",
+          "si": "මේ වතාවේ එය ඉක්මන් ක්ලික් කිරීමක් නොවේ. අත චලනය වන අතර ඇඟිල්ල කළ යුත්තේ කුමක්ද?",
+          "ta": "இது விரைவான சொடுக்கு அல்ல. கை நகரும்போது உங்கள் விரல் என்ன செய்ய வேண்டும்?"
+        }
+      },
+      {
+        "question": {
+          "en": "You typed a wrong letter just now. Which key removes it?",
+          "si": "ඔබ දැන් වැරදි අකුරක් යතුරුලියනය කළා. එය මකන යතුර කුමක්ද?",
+          "ta": "நீங்கள் இப்போது ஒரு தவறான எழுத்தைத் தட்டச்சு செய்தீர்கள். அதை அழிக்கும் விசை எது?"
+        },
+        "answer": {
+          "en": "The Backspace key. It removes the letter to the left of the cursor.",
+          "si": "බැක්ස්පේස් යතුර. එයින් කර්සරයට වම් පැත්තේ අකුර මැකේ.",
+          "ta": "பேக்ஸ்பேஸ் விசை. அது காட்டிக்கு இடப்பக்கமுள்ள எழுத்தை அழிக்கும்."
+        },
+        "hint": {
+          "en": "The wrong letter is on the left of the cursor. Which key works backwards?",
+          "si": "වැරදි අකුර ඇත්තේ කර්සරයට වම් පැත්තේ ය. පසුපසට වැඩ කරන යතුර කුමක්ද?",
+          "ta": "தவறான எழுத்து காட்டிக்கு இடப்பக்கம் உள்ளது. பின்னோக்கி வேலை செய்யும் விசை எது?"
+        }
+      }
+    ],
+    "mistake": {
+      "en": "Sometimes a double-click does not open anything. Children then click harder. You do not need more force. The two clicks were probably too slow, or the mouse moved between them. Hold the mouse still and click twice quickly.",
+      "si": "සමහර විට ද්විත්ව ක්ලික් කළත් කිසිවක් විවෘත වන්නේ නැත. එවිට ළමයි තද කර ක්ලික් කරති. තද කිරීම අවශ්‍ය නැත. බොහෝ විට ක්ලික් දෙක සෙමින් සිදු වූවා විය හැකි ය. නැත්නම් මූසිකය එහා මෙහා වූවා විය හැකි ය. මූසිකය නොසොල්වා ඉක්මනින් දෙවරක් ක්ලික් කරන්න.",
+      "ta": "சில வேளைகளில் இரட்டைச் சொடுக்கு எதையும் திறக்காது. அப்போது பிள்ளைகள் பலமாகச் சொடுக்குவார்கள். பலம் தேவையில்லை. இரண்டு சொடுக்குகளும் மெதுவாக இருந்திருக்கலாம் அல்லது இடையில் சுட்டி அசைந்திருக்கலாம். சுட்டியை அசைக்காமல் விரைவாக இருமுறை சொடுக்குங்கள்."
+    },
+    "keywords": {
+      "en": [
+        "application software",
+        "mouse",
+        "click",
+        "double-click",
+        "double click",
+        "right-click",
+        "drag",
+        "keyboard",
+        "keys",
+        "typing",
+        "shift key",
+        "caps lock",
+        "backspace",
+        "drawing software",
+        "paint"
+      ],
+      "si": [
+        "යෙදුම් මෘදුකාංග",
+        "මූසිකය",
+        "මවුස්",
+        "ක්ලික් කිරීම",
+        "ද්විත්ව ක්ලික්",
+        "ඇදීම",
+        "යතුරුපුවරුව",
+        "කීබෝඩ්",
+        "යතුරු",
+        "යතුරුලියනය",
+        "ටයිප් කිරීම",
+        "චිත්‍ර ඇඳීම",
+        "චිත්‍ර මෘදුකාංග",
+        "keyboard",
+        "mouse"
+      ],
+      "ta": [
+        "பிரயோக மென்பொருள்",
+        "சுட்டி",
+        "மவுஸ்",
+        "சொடுக்குதல்",
+        "இரட்டைச் சொடுக்கு",
+        "இழுத்தல்",
+        "விசைப்பலகை",
+        "கீபோர்ட்",
+        "விசைகள்",
+        "தட்டச்சு",
+        "டைப் செய்தல்",
+        "வரைதல் மென்பொருள்",
+        "படம் வரைதல்",
+        "keyboard",
+        "mouse"
+      ]
+    }
+  },
+  {
+    "conceptId": "ict6-audio-video",
+    "goal": {
+      "en": "Record and save a short sound clip, put together a short video, and respect the people we record.",
+      "si": "කෙටි හඬ පටයක් පටිගත කර සුරැකීම, කෙටි වීඩියෝවක් සකස් කිරීම සහ අප පටිගත කරන අයට ගරු කිරීම.",
+      "ta": "குறுகிய ஒலித்துண்டைப் பதிவுசெய்து சேமித்து, குறுகிய காணொளியை உருவாக்கி, நாம் பதிவுசெய்யும் மனிதரை மதித்தல்."
+    },
+    "parts": [
+      {
+        "say": {
+          "en": "On the radio you only hear the programme. On television you see and hear it. Sound recordings are called audio. Moving pictures, usually with sound, are called video. A phone or a computer with a microphone and a camera can record both.",
+          "si": "ගුවන්විදුලි වැඩසටහනක් ඔබට ඇසෙනවා පමණි. රූපවාහිනී වැඩසටහනක් ඇසෙන අතර පෙනේ. හඬ පටිගත කිරීම් ශ්‍රව්‍ය ලෙස හඳුන්වයි. බොහෝ විට හඬ සමඟ ඇති චලනය වන රූප වීඩියෝ ලෙස හඳුන්වයි. මයික්‍රොෆෝනයක් හා කැමරාවක් ඇති දුරකථනයකින් හෝ පරිගණකයකින් දෙකම පටිගත කළ හැකි ය.",
+          "ta": "வானொலி நிகழ்ச்சியைக் கேட்க மட்டுமே முடியும். தொலைக்காட்சி நிகழ்ச்சியைப் பார்க்கவும் கேட்கவும் முடியும். ஒலிப்பதிவுகள் ஒலி அல்லது ஓடியோ எனப்படும். பெரும்பாலும் ஒலியுடன் வரும் அசையும் படங்கள் காணொளி எனப்படும். ஒலிவாங்கியும் கமராவும் உள்ள தொலைபேசி அல்லது கணினியால் இரண்டையும் பதிவுசெய்யலாம்."
+        },
+        "show": "Audio · ශ්‍රව්‍ය · ஒலி | Video · දෘශ්‍ය · காணொளி"
+      },
+      {
+        "say": {
+          "en": "A recording is rarely perfect the first time. There may be a cough or a long silence. Editing means changing a recording to make it better, by cutting, joining and arranging. We use audio editing software for sound, such as Audacity. We use video editing software for video, such as OpenShot. Many phones have simple editing apps too.",
+          "si": "පළමු වතාවේම පටිගත කිරීමක් සම්පූර්ණයෙන් හොඳ වන්නේ කලාතුරකිනි. කැස්සක් හෝ දිගු නිහඬතාවක් තිබිය හැකි ය. සංස්කරණය යනු කපා, එකතු කර, පිළිවෙළට සකසා පටිගත කිරීම වඩා හොඳ කිරීමයි. හඬට ශ්‍රව්‍ය සංස්කරණ මෘදුකාංග ගනිමු. ඔඩැසිටි උදාහරණයකි. වීඩියෝවලට වීඩියෝ සංස්කරණ මෘදුකාංග ගනිමු. ඕපන්ෂොට් උදාහරණයකි. බොහෝ දුරකථනවල ද සරල සංස්කරණ ඇප් ඇත.",
+          "ta": "முதல் முறையிலேயே பதிவு சரியாக அமைவது அரிது. ஓர் இருமலோ நீண்ட அமைதியோ இருக்கலாம். தொகுத்தல் என்பது வெட்டி, இணைத்து, ஒழுங்குபடுத்திப் பதிவை மேம்படுத்துவது. ஒலிக்கு ஒலித் தொகுப்பு மென்பொருளைப் பயன்படுத்துகிறோம். ஓடாசிட்டி ஓர் உதாரணம். காணொளிக்குக் காணொளித் தொகுப்பு மென்பொருளைப் பயன்படுத்துகிறோம். ஓபன்ஷொட் ஓர் உதாரணம். பல தொலைபேசிகளிலும் எளிய தொகுப்புச் செயலிகள் உள்ளன."
+        },
+        "show": "Audacity · OpenShot"
+      },
+      {
+        "say": {
+          "en": "To record sound, choose a quiet place and check the microphone. Press record, wait a second, and speak clearly. Press stop when you finish. Play it back and listen. Cut out the parts you do not want. Then save it with a clear name. If your software keeps its own project file, also export the clip as a sound file that others can play.",
+          "si": "හඬ පටිගත කිරීමට නිහඬ තැනක් තෝරා මයික්‍රොෆෝනය බලන්න. පටිගත කිරීමේ බොත්තම ඔබා, තත්පරයක් ඉඳ, පැහැදිලිව කතා කරන්න. අවසන් වූ විට නැවැත්වීමේ බොත්තම ඔබන්න. නැවත වාදනය කර සවන් දෙන්න. අනවශ්‍ය කොටස් කපන්න. ඉන්පසු පැහැදිලි නමකින් සුරකින්න. මෘදුකාංගය තමන්ගේම ව්‍යාපෘති ගොනුවක් සුරකින්නේ නම්, අන් අයට වාදනය කළ හැකි හඬ ගොනුවක් ලෙස ද අපනයනය කරන්න.",
+          "ta": "ஒலியைப் பதிவுசெய்ய அமைதியான இடத்தைத் தெரிவு செய்து ஒலிவாங்கியைச் சரிபாருங்கள். பதிவுப் பொத்தானை அழுத்தி, ஒரு விநாடி காத்திருந்து, தெளிவாகப் பேசுங்கள். முடிந்ததும் நிறுத்தும் பொத்தானை அழுத்துங்கள். மீண்டும் ஒலிக்கச் செய்து கேளுங்கள். தேவையற்ற பகுதிகளை வெட்டுங்கள். பின்னர் தெளிவான பெயரில் சேமியுங்கள். மென்பொருள் தனது செயற்றிட்டக் கோப்பையே சேமித்தால், மற்றவர்கள் கேட்கக்கூடிய ஒலிக் கோப்பாகவும் ஏற்றுமதி செய்யுங்கள்."
+        },
+        "show": "● · ■ · ▶"
+      },
+      {
+        "say": {
+          "en": "To make a short video, first plan the story. Bring your pictures or recordings into the video software. Drag them on to the time line in the right order. Choose how long each picture stays. Add your voice and a title. Watch it all, fix what is not clear, and then save it as a video file.",
+          "si": "කෙටි වීඩියෝවක් සෑදීමට පළමුව කතාව සැලසුම් කරන්න. පින්තූර හෝ පටිගත කිරීම් වීඩියෝ මෘදුකාංගයට ගන්න. ඒවා නිවැරදි පිළිවෙළට කාල රේඛාව මතට අදින්න. එක් එක් පින්තූරය පෙනෙන කාලය තෝරන්න. ඔබේ හඬ හා මාතෘකාවක් එකතු කරන්න. මුල සිට අග දක්වා බලා, පැහැදිලි නැති තැන් හදා, වීඩියෝ ගොනුවක් ලෙස සුරකින්න.",
+          "ta": "குறுகிய காணொளியைச் செய்ய முதலில் கதையைத் திட்டமிடுங்கள். உங்கள் படங்களை அல்லது பதிவுகளைக் காணொளி மென்பொருளுக்குள் கொண்டு வாருங்கள். அவற்றைச் சரியான ஒழுங்கில் காலக்கோட்டில் இழுத்து வையுங்கள். ஒவ்வொரு படமும் எவ்வளவு நேரம் தெரிய வேண்டும் என்று தீர்மானியுங்கள். உங்கள் குரலையும் தலைப்பையும் சேருங்கள். முழுவதையும் பார்த்து, தெளிவில்லாதவற்றைத் திருத்தி, காணொளிக் கோப்பாகச் சேமியுங்கள்."
+        }
+      },
+      {
+        "say": {
+          "en": "A recording of a person belongs to their life, so be kind. Ask before you record anyone. For children, a parent or the school must also agree. Never edit a clip to make someone look foolish or seem to say something they did not say. Do not post it online or send it to others unless they and a trusted adult agree. If someone says no, the answer is no.",
+          "si": "කෙනෙකුගේ හඬ හා රූපය අයිති ඒ කෙනාට ය. ඒ නිසා කරුණාවෙන් හැසිරෙන්න. පටිගත කිරීමට පෙර අවසර ගන්න. ළමයින් නම් දෙමාපියන්ගේ හෝ පාසලේ අවසර ද අවශ්‍ය ය. කෙනෙකු විහිළුවට ලක් වන සේ හෝ නොකී දෙයක් කියූ සේ පෙනෙන පරිදි කිසි විටෙක සංස්කරණය නොකරන්න. ඒ අය හා විශ්වාසවන්ත වැඩිහිටියෙකු එකඟ නොවී අන්තර්ජාලයට දමන්න හෝ අන් අයට යවන්න එපා. එපා කීවොත් එපා ම ය.",
+          "ta": "ஒருவரின் குரலும் உருவமும் அவருக்கே உரியவை. ஆகவே அன்பாக நடந்துகொள்ளுங்கள். பதிவுசெய்யும் முன் அனுமதி கேளுங்கள். பிள்ளைகள் என்றால் பெற்றோர் அல்லது பாடசாலையும் சம்மதிக்க வேண்டும். ஒருவரைக் கேலி செய்யும்படியோ, சொல்லாததைச் சொன்னது போலவோ ஒருபோதும் தொகுக்க வேண்டாம். அவரும் நம்பிக்கையான பெரியவரும் சம்மதிக்காமல் இணையத்தில் இடவோ மற்றவர்களுக்கு அனுப்பவோ வேண்டாம். வேண்டாம் என்றால் வேண்டாம்தான்."
+        }
+      }
+    ],
+    "example": {
+      "en": "Zainab's group makes a one minute video about the school garden. Step one: they ask the gardener if they may film him, and he says yes. Their teacher agrees too. Step two: they take six pictures of plants and record the gardener's voice in a quiet corner. Step three: they cut out a cough. Step four: they drag the pictures on to the time line, ten seconds each, and add the voice and a title. Six pictures of ten seconds make sixty seconds, which is one minute. Step five: they show it to the gardener before the class sees it.",
+      "si": "සයිනබ්ගේ කණ්ඩායම පාසල් වත්ත ගැන විනාඩියක වීඩියෝවක් සාදති. පළමු පියවර: පටිගත කළ හැකිදැයි උද්‍යාන සේවකයාගෙන් අසති. ඔහු කැමති වෙයි. ගුරුතුමිය ද එකඟ වෙයි. දෙවන පියවර: ශාකවල පින්තූර හයක් ගෙන, නිහඬ තැනක දී ඔහුගේ හඬ පටිගත කරති. තුන්වන පියවර: කැස්සක් කපා ඉවත් කරති. හතරවන පියවර: පින්තූර කාල රේඛාවට ඇද එකකට තත්පර දහය බැගින් දී, හඬ හා මාතෘකාවක් එකතු කරති. තත්පර දහයේ පින්තූර හයකින් තත්පර හැටකි. එය විනාඩියකි. පස්වන පියවර: පන්තියට පෙන්වීමට පෙර ඔහුට පෙන්වති.",
+      "ta": "சைனப்பின் குழு பாடசாலைத் தோட்டம் பற்றி ஒரு நிமிடக் காணொளி செய்கிறது. முதலாம் படி: பதிவுசெய்யலாமா என்று தோட்டக்காரரிடம் கேட்கிறார்கள். அவர் சம்மதிக்கிறார். ஆசிரியரும் சம்மதிக்கிறார். இரண்டாம் படி: தாவரங்களின் ஆறு படங்களை எடுத்து, அமைதியான இடத்தில் தோட்டக்காரரின் குரலைப் பதிவுசெய்கிறார்கள். மூன்றாம் படி: ஓர் இருமலை வெட்டி நீக்குகிறார்கள். நான்காம் படி: படங்களைக் காலக்கோட்டில் இழுத்து ஒவ்வொன்றுக்கும் பத்து விநாடி கொடுத்து, குரலையும் தலைப்பையும் சேர்க்கிறார்கள். பத்து விநாடிப் படங்கள் ஆறு என்றால் அறுபது விநாடி. அது ஒரு நிமிடம். ஐந்தாம் படி: வகுப்புக்குக் காட்டும் முன் தோட்டக்காரருக்குக் காட்டுகிறார்கள்."
+    },
+    "checks": [
+      {
+        "question": {
+          "en": "What does editing a recording mean?",
+          "si": "පටිගත කිරීමක් සංස්කරණය කිරීම යනු කුමක්ද?",
+          "ta": "ஒரு பதிவைத் தொகுத்தல் என்றால் என்ன?"
+        },
+        "answer": {
+          "en": "Changing it to make it better, for example by cutting, joining and arranging parts.",
+          "si": "එය වඩා හොඳ වන සේ වෙනස් කිරීමයි. කොටස් කැපීම, එකතු කිරීම හා පිළිවෙළට සැකසීම උදාහරණ ය.",
+          "ta": "அதை மேம்படுத்த மாற்றுவது. பகுதிகளை வெட்டுதல், இணைத்தல், ஒழுங்குபடுத்தல் ஆகியவை உதாரணங்கள்."
+        },
+        "hint": {
+          "en": "What would you do about a cough in the middle of your recording?",
+          "si": "පටිගත කිරීමේ මැද කැස්සක් තිබුණොත් ඔබ කරන්නේ කුමක්ද?",
+          "ta": "உங்கள் பதிவின் நடுவில் ஓர் இருமல் இருந்தால் என்ன செய்வீர்கள்?"
+        }
+      },
+      {
+        "question": {
+          "en": "You want to film your friend singing. What must you do first?",
+          "si": "යහළුවෙක් ගීතයක් ගයනු වීඩියෝ කිරීමට ඔබට අවශ්‍ය ය. පළමුව කළ යුත්තේ කුමක්ද?",
+          "ta": "நண்பர் பாடுவதைக் காணொளியாகப் பதிவுசெய்ய விரும்புகிறீர்கள். முதலில் என்ன செய்ய வேண்டும்?"
+        },
+        "answer": {
+          "en": "Ask your friend, and make sure a parent or the school agrees.",
+          "si": "යහළුවාගෙන් අවසර ගෙන, දෙමාපියන් හෝ පාසල එකඟදැයි තහවුරු කර ගන්න.",
+          "ta": "நண்பரிடம் அனுமதி கேட்டு, பெற்றோர் அல்லது பாடசாலை சம்மதிப்பதை உறுதிப்படுத்துங்கள்."
+        },
+        "hint": {
+          "en": "How would you like to be treated if someone wanted to film you?",
+          "si": "කෙනෙකුට ඔබව වීඩියෝ කිරීමට අවශ්‍ය නම් ඔබට කෙසේ සලකනවාට ඔබ කැමතිද?",
+          "ta": "யாராவது உங்களைப் பதிவுசெய்ய விரும்பினால் உங்களை எப்படி நடத்த வேண்டும் என விரும்புவீர்கள்?"
+        }
+      },
+      {
+        "question": {
+          "en": "Which kind of software do you use to put pictures and a voice together into a short film?",
+          "si": "පින්තූර හා හඬක් එකතු කර කෙටි චිත්‍රපටයක් සෑදීමට ඔබ භාවිත කරන්නේ කුමන වර්ගයේ මෘදුකාංගයක්ද?",
+          "ta": "படங்களையும் குரலையும் சேர்த்துக் குறும்படம் செய்ய எவ்வகை மென்பொருளைப் பயன்படுத்துவீர்கள்?"
+        },
+        "answer": {
+          "en": "Video editing software.",
+          "si": "වීඩියෝ සංස්කරණ මෘදුකාංගයක්.",
+          "ta": "காணொளித் தொகுப்பு மென்பொருள்."
+        },
+        "hint": {
+          "en": "Your film has things to see as well as things to hear.",
+          "si": "ඔබේ චිත්‍රපටයේ අසන්නට දේ මෙන්ම බලන්නට දේ ද ඇත.",
+          "ta": "உங்கள் படத்தில் கேட்பதற்கு மட்டுமல்ல, பார்ப்பதற்கும் உண்டு."
+        }
+      }
+    ],
+    "mistake": {
+      "en": "Many children think that deleting a clip from their phone removes it everywhere. If it was already sent or posted, other people may have copies. So decide before you share, not after. If something you shared worries you, tell a trusted adult. They can help.",
+      "si": "තමන්ගේ දුරකථනයෙන් වීඩියෝවක් මැකූ විට එය සෑම තැනකින්ම මැකෙන බව බොහෝ ළමයි සිතති. එය දැනටමත් යවා හෝ පළ කර ඇත්නම් අන් අය ළඟ පිටපත් තිබිය හැකි ය. ඒ නිසා තීරණය කළ යුත්තේ බෙදා ගැනීමට පෙර ය. ඔබ බෙදා ගත් දෙයක් ගැන හිතේ බරක් ඇත්නම් විශ්වාසවන්ත වැඩිහිටියෙකුට කියන්න. එවිට උදව් ලැබේ.",
+      "ta": "தமது தொலைபேசியிலிருந்து ஒரு காணொளியை அழித்தால் அது எல்லா இடத்திலும் அழிந்துவிடும் என்று பல பிள்ளைகள் நினைப்பதுண்டு. ஏற்கெனவே அனுப்பியிருந்தால் அல்லது பதிவிட்டிருந்தால் மற்றவர்களிடம் பிரதிகள் இருக்கலாம். ஆகவே பகிரும் முன் தீர்மானியுங்கள். நீங்கள் பகிர்ந்த ஒன்று கவலை தந்தால் நம்பிக்கையான பெரியவரிடம் சொல்லுங்கள். அவர் உதவுவார்."
+    },
+    "keywords": {
+      "en": [
+        "audio",
+        "video",
+        "record",
+        "recording",
+        "record sound",
+        "edit video",
+        "video editing",
+        "audio editing",
+        "microphone",
+        "audacity",
+        "openshot",
+        "sound clip",
+        "make a video",
+        "permission to film",
+        "time line"
+      ],
+      "si": [
+        "ශ්‍රව්‍ය",
+        "වීඩියෝ",
+        "දෘශ්‍ය",
+        "පටිගත කිරීම",
+        "රෙකෝඩ් කිරීම",
+        "හඬ පටිගත කිරීම",
+        "වීඩියෝ සංස්කරණය",
+        "සංස්කරණය",
+        "එඩිට් කිරීම",
+        "මයික්‍රොෆෝනය",
+        "කාල රේඛාව",
+        "හඬ පටය",
+        "වීඩියෝවක් සෑදීම",
+        "video",
+        "audacity"
+      ],
+      "ta": [
+        "காணொளி",
+        "வீடியோ",
+        "ஒலிப்பதிவு",
+        "ஓடியோ",
+        "பதிவுசெய்தல்",
+        "ரெக்கோர்ட்",
+        "காணொளித் தொகுப்பு",
+        "ஒலித் தொகுப்பு",
+        "எடிட் செய்தல்",
+        "ஒலிவாங்கி",
+        "காலக்கோடு",
+        "ஒலித்துண்டு",
+        "காணொளி செய்வது",
+        "video",
+        "audacity"
+      ]
+    }
+  },
+  {
+    "conceptId": "ict6-problem-solving-algorithms",
+    "goal": {
+      "en": "Break an everyday problem into ordered steps and write them as an algorithm.",
+      "si": "එදිනෙදා ගැටලුවක් පිළිවෙළට ඇති පියවරවලට කඩා ඇල්ගොරිතමයක් ලෙස ලිවීම.",
+      "ta": "அன்றாடப் பிரச்சினை ஒன்றை ஒழுங்கான படிகளாகப் பிரித்து, படிமுறையாக எழுதுதல்."
+    },
+    "parts": [
+      {
+        "say": {
+          "en": "You want to post a letter to your grandfather. It is a small problem to solve. You write the letter, put it in an envelope, write the address, stick a stamp and post it. You solved the problem by doing small steps, one after another.",
+          "si": "ඔබට සීයාට ලිපියක් තැපැල් කිරීමට අවශ්‍ය ය. එය විසඳිය යුතු කුඩා ගැටලුවකි. ඔබ ලිපිය ලියා, ලියුම් කවරයට දමා, ලිපිනය ලියා, මුද්දරයක් අලවා, තැපැල් කළ යුතු ය. මෙහි දී ඔබ ගැටලුව විසඳන්නේ කුඩා පියවර එකින් එක කිරීමෙනි.",
+          "ta": "நீங்கள் தாத்தாவுக்கு ஒரு கடிதம் அனுப்ப விரும்புகிறீர்கள். இது தீர்க்க வேண்டிய ஒரு சிறிய பிரச்சினை. கடிதத்தை எழுதி, உறையில் இட்டு, முகவரி எழுதி, முத்திரை ஒட்டி, தபாலில் சேர்க்கிறீர்கள். சிறிய படிகளை ஒன்றன்பின் ஒன்றாகச் செய்து பிரச்சினையைத் தீர்த்தீர்கள்."
+        }
+      },
+      {
+        "say": {
+          "en": "Before you start, study the problem. Ask three questions. What do I have? That is the input. What result do I want? That is the output. What must I do to get from one to the other? That is the process. For the letter, paper, envelope and stamp are the input, and a posted letter is the output.",
+          "si": "පටන් ගැනීමට පෙර ගැටලුව හොඳින් බලන්න. ප්‍රශ්න තුනක් අසන්න. මා ළඟ ඇත්තේ මොනවාද? ඒ ආදානයයි. මට අවශ්‍ය ප්‍රතිඵලය කුමක්ද? ඒ ප්‍රතිදානයයි. එය ලබා ගැනීමට කළ යුත්තේ මොනවාද? ඒ ක්‍රියාවලියයි. ලිපියේ දී කඩදාසිය, ලියුම් කවරය හා මුද්දරය ආදානය ය. තැපැල් කළ ලිපිය ප්‍රතිදානයයි.",
+          "ta": "தொடங்கும் முன் பிரச்சினையை நன்றாக ஆராயுங்கள். மூன்று கேள்விகளைக் கேளுங்கள். என்னிடம் என்ன உள்ளது? அது உள்ளீடு. எனக்கு என்ன முடிவு வேண்டும்? அது வெளியீடு. அதைப் பெற என்ன செய்ய வேண்டும்? அது செயன்முறை. கடிதத்தில் தாள், உறை, முத்திரை ஆகியவை உள்ளீடு. தபாலில் சேர்த்த கடிதம் வெளியீடு."
+        },
+        "show": "Input → Process → Output | ආදානය → ක්‍රියාවලිය → ප්‍රතිදානය | உள்ளீடு → செயன்முறை → வெளியீடு"
+      },
+      {
+        "say": {
+          "en": "An algorithm is a clear list of steps, in the right order, that solves a problem or finishes a task. A recipe is like an algorithm. So are the steps for tying a school tie. Computers need algorithms too. People write the steps, and a program tells the computer to follow them.",
+          "si": "ඇල්ගොරිතමයක් යනු ගැටලුවක් විසඳීමට හෝ කාර්යයක් නිම කිරීමට නිවැරදි පිළිවෙළට ලියූ පැහැදිලි පියවර මාලාවකි. ආහාර වට්ටෝරුවක් ඇල්ගොරිතමයක් වැනි ය. පාසල් ටයි පටිය බඳින පියවර ද එසේ ය. පරිගණකවලට ද ඇල්ගොරිතම අවශ්‍ය ය. මිනිස්සු පියවර ලියති. ඒවා පිළිපදින ලෙස වැඩසටහනක් පරිගණකයට කියයි.",
+          "ta": "படிமுறை என்பது ஒரு பிரச்சினையைத் தீர்க்க அல்லது ஒரு வேலையை முடிக்கச் சரியான ஒழுங்கில் எழுதிய தெளிவான படிகளின் தொடர். சமையற்குறிப்பு ஒரு படிமுறை போன்றது. பாடசாலைக் கழுத்துப்பட்டி கட்டும் படிகளும் அப்படித்தான். கணினிகளுக்கும் படிமுறைகள் தேவை. மனிதர் படிகளை எழுதுகிறார்கள். அவற்றைப் பின்பற்றும்படி ஒரு நிரல் கணினிக்குச் சொல்கிறது."
+        },
+        "show": "Algorithm · ඇල්ගොරිතමය · படிமுறை"
+      },
+      {
+        "say": {
+          "en": "Order matters. If you close the envelope before you put the letter in, you must open it again. Clear words matter too. Put it there is not clear. Put the letter in the envelope is clear. And do not leave out a step. A computer cannot guess what you forgot.",
+          "si": "පිළිවෙළ වැදගත් ය. ලිපිය දැමීමට පෙර ලියුම් කවරය ඇලෙව්වොත් එය නැවත විවෘත කිරීමට සිදු වේ. පැහැදිලි වචන ද වැදගත් ය. එය එතැනට දමන්න යන්න පැහැදිලි නැත. ලිපිය ලියුම් කවරයට දමන්න යන්න පැහැදිලි ය. පියවරක් මඟ හරින්න ද එපා. ඔබට අමතක වූ දේ පරිගණකයට අනුමාන කළ නොහැකි ය.",
+          "ta": "ஒழுங்கு முக்கியம். கடிதத்தை இடும் முன் உறையை ஒட்டினால் அதை மீண்டும் திறக்க வேண்டும். தெளிவான சொற்களும் முக்கியம். அதை அங்கே இடுங்கள் என்பது தெளிவில்லை. கடிதத்தை உறையில் இடுங்கள் என்பது தெளிவு. எந்தப் படியையும் விட வேண்டாம். நீங்கள் மறந்ததைக் கணினியால் ஊகிக்க முடியாது."
+        }
+      },
+      {
+        "say": {
+          "en": "How do you write one? Begin with the word Start and finish with the word End. Number the steps in between and write one small action in each. Then test it. Ask a friend to follow your steps exactly. If your friend gets stuck, mend that step and try again. Even experts test and mend their algorithms.",
+          "si": "ඇල්ගොරිතමයක් ලියන්නේ කෙසේද? ආරම්භය යන වචනයෙන් පටන් ගෙන අවසානය යන වචනයෙන් නිම කරන්න. අතර ඇති පියවරවලට අංක යොදන්න. එක් පියවරකට එක් කුඩා ක්‍රියාවක් ලියන්න. ඉන්පසු එය පරීක්ෂා කරන්න. ඔබ ලියූ ආකාරයටම කරන ලෙස යහළුවෙකුට කියන්න. ඔහු හෝ ඇය නතර වුණොත් ඒ පියවර හදා නැවත උත්සාහ කරන්න. දක්ෂයෝ ද තම ඇල්ගොරිතම පරීක්ෂා කර හදති.",
+          "ta": "ஒரு படிமுறையை எப்படி எழுதுவது? தொடக்கம் என்ற சொல்லில் ஆரம்பித்து முடிவு என்ற சொல்லில் முடியுங்கள். இடையிலுள்ள படிகளுக்கு எண் இடுங்கள். ஒவ்வொரு படியிலும் ஒரு சிறிய செயலை எழுதுங்கள். பின்னர் அதைச் சோதியுங்கள். நீங்கள் எழுதியபடியே செய்யும்படி ஒரு நண்பரிடம் சொல்லுங்கள். அவர் தடுமாறினால் அந்தப் படியைத் திருத்தி மீண்டும் முயலுங்கள். நிபுணர்களும் தம் படிமுறைகளைச் சோதித்துத் திருத்துகிறார்கள்."
+        },
+        "show": "1 → 2 → 3"
+      }
+    ],
+    "example": {
+      "en": "Dinithi writes an algorithm to serve curd and treacle. Start. Step one: wash your hands. Step two: take a clean cup and a spoon. Step three: put three spoons of curd in the cup. Step four: pour one spoon of treacle over the curd. Step five: serve the cup. End. Her brother follows the steps exactly, and it works. The input is curd and treacle. The process is steps one to four. The output is a cup of curd and treacle. If he did step four before step two, the treacle would have no cup to go into.",
+      "si": "දිනිති මුදවපු කිරි හා පැණි පිළිගැන්වීමට ඇල්ගොරිතමයක් ලියයි. ආරම්භය. පළමු පියවර: අත් සෝදන්න. දෙවන පියවර: පිරිසිදු කෝප්පයක් හා හැන්දක් ගන්න. තුන්වන පියවර: මුදවපු කිරි හැඳි තුනක් කෝප්පයට දමන්න. හතරවන පියවර: එය මතට පැණි හැන්දක් වත් කරන්න. පස්වන පියවර: කෝප්පය පිළිගන්වන්න. අවසානය. මල්ලී පියවර ඒ ආකාරයටම කරයි. එය සාර්ථක ය. ආදානය මුදවපු කිරි හා පැණි ය. ක්‍රියාවලිය එකේ සිට හතර දක්වා පියවර ය. ප්‍රතිදානය පැණි දැමූ මුදවපු කිරි කෝප්පයයි. දෙවන පියවරට පෙර හතරවන පියවර කළොත් පැණි දැමීමට කෝප්පයක් නැත.",
+      "ta": "தினிதி தயிரும் பாணியும் பரிமாற ஒரு படிமுறை எழுதுகிறாள். தொடக்கம். முதலாம் படி: கைகளைக் கழுவுங்கள். இரண்டாம் படி: சுத்தமான கோப்பையும் கரண்டியும் எடுங்கள். மூன்றாம் படி: கோப்பையில் மூன்று கரண்டி தயிர் இடுங்கள். நான்காம் படி: அதன்மேல் ஒரு கரண்டி பாணி ஊற்றுங்கள். ஐந்தாம் படி: கோப்பையைப் பரிமாறுங்கள். முடிவு. தம்பி அப்படியே செய்கிறான். அது சரியாக வேலை செய்கிறது. உள்ளீடு தயிரும் பாணியும். செயன்முறை ஒன்று முதல் நான்கு வரையான படிகள். வெளியீடு பாணி இட்ட ஒரு கோப்பைத் தயிர். இரண்டாம் படிக்கு முன் நான்காம் படியைச் செய்தால் பாணியை ஊற்றக் கோப்பை இருக்காது."
+    },
+    "checks": [
+      {
+        "question": {
+          "en": "What is an algorithm?",
+          "si": "ඇල්ගොරිතමයක් යනු කුමක්ද?",
+          "ta": "படிமுறை என்றால் என்ன?"
+        },
+        "answer": {
+          "en": "A clear list of steps, in the right order, that solves a problem or finishes a task.",
+          "si": "ගැටලුවක් විසඳීමට හෝ කාර්යයක් නිම කිරීමට නිවැරදි පිළිවෙළට ලියූ පැහැදිලි පියවර මාලාවකි.",
+          "ta": "ஒரு பிரச்சினையைத் தீர்க்க அல்லது ஒரு வேலையை முடிக்கச் சரியான ஒழுங்கில் எழுதிய தெளிவான படிகளின் தொடர்."
+        },
+        "hint": {
+          "en": "Think of what a recipe gives you.",
+          "si": "ආහාර වට්ටෝරුවකින් ඔබට ලැබෙන්නේ කුමක්දැයි සිතන්න.",
+          "ta": "ஒரு சமையற்குறிப்பு உங்களுக்கு என்ன தருகிறது என்று நினைத்துப் பாருங்கள்."
+        }
+      },
+      {
+        "question": {
+          "en": "Put these steps for planting a chilli seed in order: water it, put the seed in the hole, make a small hole in the soil, cover the seed.",
+          "si": "මිරිස් ඇටයක් සිටුවීමේ මේ පියවර පිළිවෙළට තබන්න: වතුර දමන්න, ඇටය වළට දමන්න, පසේ කුඩා වළක් සාදන්න, ඇටය පස්වලින් වසන්න.",
+          "ta": "மிளகாய் விதை நடும் இந்தப் படிகளை ஒழுங்குபடுத்துங்கள்: நீர் ஊற்றுங்கள், விதையைக் குழியில் இடுங்கள், மண்ணில் சிறிய குழி செய்யுங்கள், விதையை மண்ணால் மூடுங்கள்."
+        },
+        "answer": {
+          "en": "Make a small hole, put the seed in, cover it, and water it.",
+          "si": "කුඩා වළක් සාදන්න, ඇටය දමන්න, පස්වලින් වසන්න, වතුර දමන්න.",
+          "ta": "சிறிய குழி செய்யுங்கள், விதையை இடுங்கள், மண்ணால் மூடுங்கள், நீர் ஊற்றுங்கள்."
+        },
+        "hint": {
+          "en": "Where will the seed go if there is nothing dug yet?",
+          "si": "තවම කිසිවක් හාරා නැත්නම් ඇටය දමන්නේ කොහේටද?",
+          "ta": "இன்னும் எதுவும் தோண்டவில்லை என்றால் விதை எங்கே போகும்?"
+        }
+      },
+      {
+        "question": {
+          "en": "You make lime juice from limes, water and sugar. What is the input and what is the output?",
+          "si": "ඔබ දෙහි, වතුර හා සීනිවලින් දෙහි බීම සාදන බව සිතන්න. ආදානය කුමක්ද? ප්‍රතිදානය කුමක්ද?",
+          "ta": "நீங்கள் தேசிக்காய், நீர், சீனி ஆகியவற்றால் தேசிக்காய்ச் சாறு செய்கிறீர்கள். உள்ளீடு எது? வெளியீடு எது?"
+        },
+        "answer": {
+          "en": "The limes, water and sugar are the input. The lime juice is the output.",
+          "si": "දෙහි, වතුර හා සීනි ආදානයයි. දෙහි බීම ප්‍රතිදානයයි.",
+          "ta": "தேசிக்காய், நீர், சீனி ஆகியவை உள்ளீடு. தேசிக்காய்ச் சாறு வெளியீடு."
+        },
+        "hint": {
+          "en": "What do you have at the beginning, and what do you have at the end?",
+          "si": "පටන් ගන්නා විට ඔබ ළඟ ඇත්තේ මොනවාද? අවසානයේ ඇත්තේ කුමක්ද?",
+          "ta": "தொடக்கத்தில் உங்களிடம் என்ன உள்ளது? முடிவில் என்ன உள்ளது?"
+        }
+      }
+    ],
+    "mistake": {
+      "en": "Children often skip steps that seem too easy, like open the lid. You know it in your head, so it is natural to leave it out. But a computer does only what the steps say. Read your algorithm again as if you knew nothing, and add what is missing.",
+      "si": "පියන අරින්න වැනි පහසු පියවර ළමයි නිතර මඟ හරිති. ඔබ එය දන්නා නිසා එසේ වීම සාමාන්‍ය දෙයකි. එහෙත් පරිගණකයක් කරන්නේ පියවරවල ඇති දේ පමණි. කිසිවක් නොදන්නා කෙනෙකු මෙන් ඔබේ ඇල්ගොරිතමය නැවත කියවා, අඩු දේ එකතු කරන්න.",
+      "ta": "மூடியைத் திறவுங்கள் போன்ற இலகுவான படிகளைப் பிள்ளைகள் அடிக்கடி விட்டுவிடுவார்கள். உங்களுக்கு அது தெரியும் என்பதால் அப்படி நடப்பது இயல்பு. ஆனால் கணினி படிகளில் உள்ளதை மட்டுமே செய்யும். எதுவும் தெரியாதவரைப் போல உங்கள் படிமுறையை மீண்டும் வாசித்து, விடுபட்டதைச் சேருங்கள்."
+    },
+    "keywords": {
+      "en": [
+        "algorithm",
+        "algorithms",
+        "algorithem",
+        "steps",
+        "step by step",
+        "problem solving",
+        "solve a problem",
+        "order of steps",
+        "sequence",
+        "recipe",
+        "write an algorithm",
+        "input process output"
+      ],
+      "si": [
+        "ඇල්ගොරිතමය",
+        "ඇල්ගොරිතම",
+        "පියවර",
+        "පියවරෙන් පියවර",
+        "ගැටලු විසඳීම",
+        "ගැටළු විසඳීම",
+        "ගැටලුව",
+        "පිළිවෙළ",
+        "අනුපිළිවෙළ",
+        "වට්ටෝරුව",
+        "ඇල්ගොරිතමයක් ලිවීම",
+        "algorithm"
+      ],
+      "ta": [
+        "படிமுறை",
+        "படிமுறைகள்",
+        "அல்கோரிதம்",
+        "படிகள்",
+        "படிப்படியாக",
+        "பிரசினம் தீர்த்தல்",
+        "பிரச்சினை தீர்த்தல்",
+        "ஒழுங்கு",
+        "சமையற்குறிப்பு",
+        "படிமுறை எழுதுதல்",
+        "algorithm"
+      ]
+    }
+  },
+  {
+    "conceptId": "ict6-flowcharts",
+    "goal": {
+      "en": "Recognise the main flowchart symbols and turn a list of steps into a flowchart.",
+      "si": "ගැලීම් සටහන්වල ප්‍රධාන සංකේත හඳුනා ගැනීම සහ පියවර මාලාවක් ගැලීම් සටහනක් බවට පත් කිරීම.",
+      "ta": "பாய்ச்சல் கோட்டுப்படத்தின் முக்கிய குறியீடுகளை அறிந்து, படிகளின் பட்டியலைப் பாய்ச்சல் கோட்டுப்படமாக மாற்றுதல்."
+    },
+    "parts": [
+      {
+        "say": {
+          "en": "When you visit a new town, a map is easier to follow than a long page of directions. An algorithm can be shown as a kind of map too. A flowchart is a picture of an algorithm. It uses shapes for the steps and arrows to show which step comes next.",
+          "si": "අලුත් නගරයකට ගිය විට දිගු විස්තරයකට වඩා සිතියමක් බලා යාම පහසු ය. ඇල්ගොරිතමයක් ද සිතියමක් මෙන් පෙන්විය හැකි ය. ගැලීම් සටහනක් යනු ඇල්ගොරිතමයක රූප සටහනකි. එහි පියවර පෙන්වීමට හැඩ ද, ඊළඟ පියවර පෙන්වීමට ඊතල ද යොදා ගනියි.",
+          "ta": "புதிய நகரத்துக்குச் செல்லும்போது நீண்ட விளக்கத்தை விட வரைபடத்தைப் பின்பற்றுவது இலகு. ஒரு படிமுறையையும் வரைபடம் போலக் காட்டலாம். பாய்ச்சல் கோட்டுப்படம் என்பது ஒரு படிமுறையின் படம். அதில் படிகளைக் காட்ட வடிவங்களும், அடுத்த படியைக் காட்ட அம்புக்குறிகளும் பயன்படும்."
+        }
+      },
+      {
+        "say": {
+          "en": "Everyone uses the same standard shapes, so everyone can read the chart. The first shape is the oval, or a box with round ends. It shows the start and the end. Every flowchart begins with a Start and finishes with an End.",
+          "si": "සැමට කියවිය හැකි වන සේ සියලු දෙනා එකම සම්මත හැඩ භාවිත කරති. පළමු හැඩය ඕවලාකාර හැඩයයි. දෙකෙළවර රවුම් කොටුවක් ද විය හැකි ය. එයින් ආරම්භය හා අවසානය පෙන්වයි. සෑම ගැලීම් සටහනක්ම ආරම්භයෙන් පටන් ගෙන අවසානයෙන් නිම වේ.",
+          "ta": "எல்லோரும் வாசிக்கக்கூடியதாக இருக்க அனைவரும் ஒரே நியம வடிவங்களைப் பயன்படுத்துகிறார்கள். முதல் வடிவம் நீள்வட்டம். இரு முனைகளும் வட்டமான பெட்டியாகவும் இருக்கலாம். அது தொடக்கத்தையும் முடிவையும் காட்டும். ஒவ்வொரு பாய்ச்சல் கோட்டுப்படமும் தொடக்கத்தில் ஆரம்பித்து முடிவில் நிறைவடையும்."
+        },
+        "show": "⬭ Start / End · ආරම්භය / අවසානය · தொடக்கம் / முடிவு"
+      },
+      {
+        "say": {
+          "en": "The second shape is a parallelogram. It looks like a rectangle that someone has pushed to one side. We use it for input and output. Get the number of mangoes is an input. Show the total is an output.",
+          "si": "දෙවන හැඩය සමාන්තරාස්‍රයයි. එය පැත්තකට තල්ලු කළ ඍජුකෝණාස්‍රයක් මෙන් පෙනේ. ආදාන හා ප්‍රතිදාන පෙන්වීමට එය ගනිමු. අඹ ගණන ලබා ගන්න යනු ආදානයකි. එකතුව පෙන්වන්න යනු ප්‍රතිදානයකි.",
+          "ta": "இரண்டாவது வடிவம் இணைகரம். ஒரு செவ்வகத்தைப் பக்கவாட்டில் தள்ளியது போலத் தோன்றும். உள்ளீட்டையும் வெளியீட்டையும் காட்ட அதைப் பயன்படுத்துகிறோம். மாம்பழங்களின் எண்ணிக்கையைப் பெறுக என்பது உள்ளீடு. மொத்தத்தைக் காட்டுக என்பது வெளியீடு."
+        },
+        "show": "▱ Input / Output · ආදාන / ප්‍රතිදාන · உள்ளீடு / வெளியீடு"
+      },
+      {
+        "say": {
+          "en": "The third shape is a rectangle. It shows a process, which is something that is done, like add the numbers or mix the juice. Write one short action in each rectangle. Later you will also meet a diamond shape. It is used for a decision, with a yes path and a no path.",
+          "si": "තුන්වන හැඩය ඍජුකෝණාස්‍රයයි. එයින් පෙන්වන්නේ ක්‍රියාවලියකි. එනම් සිදු කරන දෙයකි. සංඛ්‍යා එකතු කිරීම හා බීම කලවම් කිරීම උදාහරණ ය. එක් ඍජුකෝණාස්‍රයක එක් කෙටි ක්‍රියාවක් ලියන්න. පසුව ඔබට රොම්බස හැඩයක් ද හමු වනු ඇත. එය තීරණයක් සඳහා ය. එහි ඔව් මඟක් හා නැත මඟක් ඇත.",
+          "ta": "மூன்றாவது வடிவம் செவ்வகம். அது ஒரு செயன்முறையைக் காட்டும். அதாவது செய்யப்படும் ஒரு செயல். எண்களைக் கூட்டுதல், சாற்றைக் கலக்குதல் ஆகியவை உதாரணங்கள். ஒவ்வொரு செவ்வகத்திலும் ஒரு குறுகிய செயலை எழுதுங்கள். பின்னர் சாய்சதுர வடிவத்தையும் சந்திப்பீர்கள். அது ஒரு தீர்மானத்துக்கானது. அதில் ஆம் வழியும் இல்லை வழியும் இருக்கும்."
+        },
+        "show": "▭ Process · ක්‍රියාවලිය · செயன்முறை"
+      },
+      {
+        "say": {
+          "en": "Now turn a list of steps into a chart. Write the algorithm first. For each step ask: is it start or end, input or output, or a process? Draw the right shape and write the step inside. Draw them from top to bottom and join them with arrows. Then trace the arrows with your finger to check.",
+          "si": "දැන් පියවර මාලාවක් ගැලීම් සටහනක් කරමු. පළමුව ඇල්ගොරිතමය ලියන්න. එක් එක් පියවර ගැන අසන්න: එය ආරම්භයක් හෝ අවසානයක්ද, ආදානයක් හෝ ප්‍රතිදානයක්ද, ක්‍රියාවලියක්ද? නිවැරදි හැඩය ඇඳ එය තුළ පියවර ලියන්න. ඉහළ සිට පහළට ඇඳ ඊතලවලින් යා කරන්න. ඉන්පසු ඇඟිල්ලෙන් ඊතල දිගේ ගොස් පරීක්ෂා කරන්න.",
+          "ta": "இப்போது படிகளின் பட்டியலைக் கோட்டுப்படமாக மாற்றுவோம். முதலில் படிமுறையை எழுதுங்கள். ஒவ்வொரு படிக்கும் கேளுங்கள்: இது தொடக்கமா முடிவா, உள்ளீடா வெளியீடா, செயன்முறையா? சரியான வடிவத்தை வரைந்து அதன் உள்ளே படியை எழுதுங்கள். மேலிருந்து கீழாக வரைந்து அம்புக்குறிகளால் இணையுங்கள். பின்னர் விரலால் அம்புக்குறிகளைப் பின்பற்றிச் சரிபாருங்கள்."
+        },
+        "show": "↓"
+      }
+    ],
+    "example": {
+      "en": "Kumari wants the total number of mangoes from two trees. Step one: an oval with Start. Step two: a parallelogram, get the number from the first tree. Step three: a parallelogram, get the number from the second tree. Step four: a rectangle, add the two numbers. Step five: a parallelogram, show the total. Step six: an oval with End. She joins them with arrows and tests it. The first tree gives twelve and the second gives eight. She adds them and shows twenty. The flowchart works.",
+      "si": "කුමාරිට ගස් දෙකකින් ලැබුණු අඹ ගණනේ එකතුව අවශ්‍ය ය. පළමු පියවර: ඕවලයක් ඇඳ ආරම්භය යැයි ලියයි. දෙවන පියවර: සමාන්තරාස්‍රයක, පළමු ගසේ අඹ ගණන ලබා ගන්න. තුන්වන පියවර: සමාන්තරාස්‍රයක, දෙවන ගසේ අඹ ගණන ලබා ගන්න. හතරවන පියවර: ඍජුකෝණාස්‍රයක, සංඛ්‍යා දෙක එකතු කරන්න. පස්වන පියවර: සමාන්තරාස්‍රයක, එකතුව පෙන්වන්න. හයවන පියවර: ඕවලයක් ඇඳ අවසානය යැයි ලියයි. ඇය ඊතලවලින් යා කර පරීක්ෂා කරයි. පළමු ගසෙන් දොළහකි. දෙවන ගසෙන් අටකි. එකතුව විස්සකි. ගැලීම් සටහන නිවැරදි ය.",
+      "ta": "குமாரி இரண்டு மரங்களில் கிடைத்த மாம்பழங்களின் மொத்தத்தை அறிய விரும்புகிறாள். முதலாம் படி: ஒரு நீள்வட்டத்தில் தொடக்கம் என்று எழுதுகிறாள். இரண்டாம் படி: ஓர் இணைகரத்தில், முதல் மரத்தின் எண்ணிக்கையைப் பெறுக. மூன்றாம் படி: ஓர் இணைகரத்தில், இரண்டாவது மரத்தின் எண்ணிக்கையைப் பெறுக. நான்காம் படி: ஒரு செவ்வகத்தில், இரண்டு எண்களையும் கூட்டுக. ஐந்தாம் படி: ஓர் இணைகரத்தில், மொத்தத்தைக் காட்டுக. ஆறாம் படி: ஒரு நீள்வட்டத்தில் முடிவு என்று எழுதுகிறாள். அம்புக்குறிகளால் இணைத்துச் சோதிக்கிறாள். முதல் மரத்தில் பன்னிரண்டு, இரண்டாவதில் எட்டு. கூட்டினால் இருபது. கோட்டுப்படம் சரியாக உள்ளது."
+    },
+    "checks": [
+      {
+        "question": {
+          "en": "Which shape shows the start and the end of a flowchart?",
+          "si": "ගැලීම් සටහනක ආරම්භය හා අවසානය පෙන්වන හැඩය කුමක්ද?",
+          "ta": "பாய்ச்சல் கோட்டுப்படத்தின் தொடக்கத்தையும் முடிவையும் காட்டும் வடிவம் எது?"
+        },
+        "answer": {
+          "en": "The oval, or a box with round ends.",
+          "si": "ඕවලාකාර හැඩය. දෙකෙළවර රවුම් කොටුවක් ද විය හැකි ය.",
+          "ta": "நீள்வட்டம். இரு முனைகளும் வட்டமான பெட்டியாகவும் இருக்கலாம்."
+        },
+        "hint": {
+          "en": "It is the shape with no corners.",
+          "si": "එය කොන් නැති හැඩයයි.",
+          "ta": "அது மூலைகள் இல்லாத வடிவம்."
+        }
+      },
+      {
+        "question": {
+          "en": "Which shape would you use for the step, multiply the length by the width?",
+          "si": "දිග පළලින් ගුණ කරන්න යන පියවරට ඔබ ගන්නේ කුමන හැඩයද?",
+          "ta": "நீளத்தை அகலத்தால் பெருக்குக என்ற படிக்கு எந்த வடிவத்தைப் பயன்படுத்துவீர்கள்?"
+        },
+        "answer": {
+          "en": "A rectangle, because it is a process.",
+          "si": "ඍජුකෝණාස්‍රයක්. එය ක්‍රියාවලියක් නිසා ය.",
+          "ta": "செவ்வகம். ஏனெனில் அது ஒரு செயன்முறை."
+        },
+        "hint": {
+          "en": "Is something going in, coming out, or being worked out?",
+          "si": "යමක් ඇතුළු වෙනවාද, පිට වෙනවාද, නැත්නම් යමක් ගණනය වෙනවාද?",
+          "ta": "ஏதாவது உள்ளே செல்கிறதா, வெளியே வருகிறதா, அல்லது கணிக்கப்படுகிறதா?"
+        }
+      },
+      {
+        "question": {
+          "en": "What do the arrows in a flowchart tell us?",
+          "si": "ගැලීම් සටහනක ඊතලවලින් අපට කියන්නේ කුමක්ද?",
+          "ta": "பாய்ச்சல் கோட்டுப்படத்திலுள்ள அம்புக்குறிகள் எமக்கு என்ன சொல்கின்றன?"
+        },
+        "answer": {
+          "en": "They show which step comes next.",
+          "si": "ඊළඟට එන පියවර කුමක්දැයි පෙන්වයි.",
+          "ta": "அடுத்து வரும் படி எது என்பதைக் காட்டுகின்றன."
+        },
+        "hint": {
+          "en": "Imagine the chart without them. What would you not know?",
+          "si": "ඊතල නැති සටහනක් ගැන සිතන්න. එවිට ඔබ නොදන්නේ කුමක්ද?",
+          "ta": "அவை இல்லாத கோட்டுப்படத்தை நினைத்துப் பாருங்கள். உங்களுக்கு எது தெரியாது?"
+        }
+      }
+    ],
+    "mistake": {
+      "en": "Many children put every step in a rectangle. The order may be right, but the reader cannot see what goes in and what comes out. Look at the first word of the step. Get and show usually need a parallelogram. Add, mix and cut need a rectangle.",
+      "si": "බොහෝ ළමයි සෑම පියවරක්ම ඍජුකෝණාස්‍රයක ලියති. පිළිවෙළ නිවැරදි විය හැකි ය. එහෙත් ඇතුළු වන දේ හා පිට වන දේ කියවන කෙනාට පෙනෙන්නේ නැත. පියවරේ කියන ක්‍රියාව බලන්න. ලබා ගන්න හා පෙන්වන්න යන ඒවාට බොහෝ විට සමාන්තරාස්‍රයක් ගැළපේ. එකතු කරන්න, කලවම් කරන්න හා කපන්න යන ඒවාට ඍජුකෝණාස්‍රයක් ගැළපේ.",
+      "ta": "பல பிள்ளைகள் ஒவ்வொரு படியையும் செவ்வகத்தில் எழுதுகிறார்கள். ஒழுங்கு சரியாக இருக்கலாம். ஆனால் எது உள்ளே செல்கிறது, எது வெளியே வருகிறது என்பது வாசிப்பவருக்குத் தெரியாது. படியிலுள்ள வினைச்சொல்லைப் பாருங்கள். பெறுக, காட்டுக என்பவற்றுக்குப் பெரும்பாலும் இணைகரம் பொருந்தும். கூட்டுக, கலக்குக, வெட்டுக என்பவற்றுக்குச் செவ்வகம் பொருந்தும்."
+    },
+    "keywords": {
+      "en": [
+        "flowchart",
+        "flowcharts",
+        "flow chart",
+        "flow charts",
+        "flowchart symbols",
+        "start symbol",
+        "oval",
+        "parallelogram",
+        "rectangle",
+        "diamond",
+        "arrow",
+        "arrows",
+        "process symbol",
+        "draw a flowchart"
+      ],
+      "si": [
+        "ගැලීම් සටහන",
+        "ගැලීම් සටහන්",
+        "ගැලීම් සටහන් සංකේත",
+        "ඕවලය",
+        "ඕවලාකාර",
+        "සමාන්තරාස්‍රය",
+        "ඍජුකෝණාස්‍රය",
+        "රොම්බසය",
+        "ඊතල",
+        "ආරම්භය අවසානය",
+        "ෆ්ලෝ චාට්",
+        "flowchart"
+      ],
+      "ta": [
+        "பாய்ச்சல் கோட்டுப்படம்",
+        "பாய்ச்சல் கோட்டுப்படங்கள்",
+        "பாய்ச்சற்கோட்டுப்படம்",
+        "குறியீடுகள்",
+        "நீள்வட்டம்",
+        "இணைகரம்",
+        "செவ்வகம்",
+        "சாய்சதுரம்",
+        "அம்புக்குறி",
+        "தொடக்கம் முடிவு",
+        "ப்ளோ சார்ட்",
+        "flowchart"
+      ]
+    }
+  },
+  {
+    "conceptId": "ict6-internet-search",
+    "goal": {
+      "en": "Explain what the Internet is, use a web browser, and search well with good keywords.",
+      "si": "අන්තර්ජාලය යනු කුමක්දැයි පැහැදිලි කිරීම, වෙබ් අතරික්සුවක් භාවිත කිරීම සහ හොඳ මූල පදවලින් තොරතුරු සෙවීම.",
+      "ta": "இணையம் என்றால் என்ன என விளக்கி, இணைய உலாவியைப் பயன்படுத்தி, நல்ல முக்கிய சொற்களால் தகவல் தேடுதல்."
+    },
+    "parts": [
+      {
+        "say": {
+          "en": "Roads join villages, towns and cities, so people and goods can travel. The Internet is a little like that. It is a worldwide network that joins computers, phones and other devices, so information can travel between them. A child in Mannar can read a page kept on a computer in another country.",
+          "si": "ගම්, නගර හා මහා නගර පාරවලින් සම්බන්ධ වී ඇත. ඒ නිසා මිනිසුන්ට හා බඩුවලට ගමන් කළ හැකි ය. අන්තර්ජාලය ද ටිකක් එවැනි ය. එය පරිගණක, දුරකථන හා වෙනත් උපාංග සම්බන්ධ කරන ලෝක ව්‍යාප්ත ජාලයකි. තොරතුරු ඒවා අතර ගමන් කරයි. මන්නාරමේ ළමයෙකුට වෙනත් රටක පරිගණකයක ඇති පිටුවක් කියවිය හැකි ය.",
+          "ta": "கிராமங்களையும் நகரங்களையும் வீதிகள் இணைக்கின்றன. அதனால் மனிதரும் பொருள்களும் பயணம் செய்ய முடிகிறது. இணையமும் சற்று அப்படித்தான். அது கணினிகள், தொலைபேசிகள், வேறு சாதனங்கள் ஆகியவற்றை இணைக்கும் உலகளாவிய வலையமைப்பு. தகவல்கள் அவற்றிடையே பயணம் செய்கின்றன. மன்னாரிலுள்ள ஒரு பிள்ளை வேறொரு நாட்டுக் கணினியிலுள்ள பக்கத்தை வாசிக்கலாம்."
+        }
+      },
+      {
+        "say": {
+          "en": "To visit websites we use a program called a web browser. At the top is the address bar. Type the exact address of a website there and press Enter. The Back button takes you to the page you saw before. Forward takes you on again. Reload gets the page once more if it did not open properly.",
+          "si": "වෙබ් අඩවි බැලීමට අපි වෙබ් අතරික්සුවක් නම් මෘදුකාංගයක් භාවිත කරමු. එහි ඉහළින් ලිපින තීරුව ඇත. වෙබ් අඩවියක නිවැරදි ලිපිනය එහි ගසා එන්ටර් යතුර ඔබන්න. ආපසු බොත්තමෙන් කලින් බැලූ පිටුවට යයි. ඉදිරියට බොත්තමෙන් නැවත ඉදිරියට යයි. පිටුව හරියට විවෘත නොවුණොත් නැවත පූරණය කිරීමේ බොත්තම ඔබන්න.",
+          "ta": "இணையத்தளங்களைப் பார்க்க இணைய உலாவி எனும் மென்பொருளைப் பயன்படுத்துகிறோம். அதன் மேற்பகுதியில் முகவரிப் பட்டை உள்ளது. இணையத்தளத்தின் சரியான முகவரியை அங்கே தட்டச்சு செய்து என்டர் விசையை அழுத்துங்கள். பின்செல் பொத்தான் முன்பு பார்த்த பக்கத்துக்குக் கொண்டு செல்லும். முன்செல் பொத்தான் மீண்டும் முன்னே கொண்டு செல்லும். பக்கம் சரியாகத் திறக்காவிட்டால் மீளேற்றும் பொத்தானை அழுத்துங்கள்."
+        },
+        "show": "← · → · ⟳"
+      },
+      {
+        "say": {
+          "en": "Some websites are made for learning. In Sri Lanka the Ministry of Education has a site called e-thaksalawa, with lessons for school subjects. Ask your teacher or a parent to show you good educational sites, and save them as bookmarks so that you can find them again.",
+          "si": "සමහර වෙබ් අඩවි ඉගෙනීම සඳහා සාදා ඇත. ශ්‍රී ලංකාවේ අධ්‍යාපන අමාත්‍යාංශයට ඊ තක්සලාව නම් වෙබ් අඩවියක් ඇත. එහි පාසල් විෂයවල පාඩම් ඇත. හොඳ අධ්‍යාපනික වෙබ් අඩවි පෙන්වන ලෙස ගුරුවරයාගෙන් හෝ දෙමාපියන්ගෙන් ඉල්ලන්න. නැවත සොයා ගත හැකි වන සේ ඒවා පිටුසන් ලෙස තබා ගන්න.",
+          "ta": "சில இணையத்தளங்கள் கற்றலுக்காக உருவாக்கப்பட்டவை. இலங்கையில் கல்வி அமைச்சுக்கு ஈ தக்சலாவ எனும் இணையத்தளம் உண்டு. அதில் பாடசாலைப் பாடங்கள் உள்ளன. நல்ல கல்வி இணையத்தளங்களைக் காட்டும்படி ஆசிரியரிடமோ பெற்றோரிடமோ கேளுங்கள். மீண்டும் கண்டுபிடிக்க அவற்றைப் புத்தகக்குறிகளாகச் சேமித்து வையுங்கள்."
+        },
+        "show": "e-thaksalawa.moe.gov.lk"
+      },
+      {
+        "say": {
+          "en": "If you do not know the address, use a search engine. It is a website that looks for pages about your topic. Google, Bing, DuckDuckGo and Yahoo are search engines. You type keywords and get a list of links with short notes. The first links may be advertisements, so read the notes before you choose.",
+          "si": "ලිපිනය නොදන්නේ නම් සෙවුම් යන්ත්‍රයක් භාවිත කරන්න. එය ඔබේ මාතෘකාවට අදාළ පිටු සොයා දෙන වෙබ් අඩවියකි. ගූගල්, බිං, ඩක්ඩක්ගෝ හා යාහූ සෙවුම් යන්ත්‍ර ය. මූල පද ගැසූ විට කෙටි විස්තර සහිත සබැඳි ලැයිස්තුවක් ලැබේ. මුලින්ම එන සබැඳි වෙළඳ දැන්වීම් විය හැකි ය. ඒ නිසා තේරීමට පෙර විස්තර කියවන්න.",
+          "ta": "முகவரி தெரியாவிட்டால் ஒரு தேடுபொறியைப் பயன்படுத்துங்கள். அது உங்கள் தலைப்பு தொடர்பான பக்கங்களைத் தேடித் தரும் இணையத்தளம். கூகுள், பிங், டக்டக்கோ, யாஹூ ஆகியவை தேடுபொறிகள். முக்கிய சொற்களைத் தட்டச்சு செய்தால் சிறு குறிப்புகளுடன் இணைப்புகளின் பட்டியல் கிடைக்கும். முதலில் வரும் இணைப்புகள் விளம்பரங்களாக இருக்கலாம். ஆகவே தெரிவு செய்யும் முன் குறிப்புகளை வாசியுங்கள்."
+        },
+        "show": "Google · Bing · DuckDuckGo · Yahoo"
+      },
+      {
+        "say": {
+          "en": "Good keywords are the important words of your question. For what do sea turtles in Sri Lanka eat, type sea turtle food Sri Lanka. If you get too many pages, add a word. If you get too few, take a word away or try another word. Check the spelling as well.",
+          "si": "හොඳ මූල පද යනු ඔබේ ප්‍රශ්නයේ වැදගත් වචන ය. ශ්‍රී ලංකාවේ මුහුදු කැස්බෑවන් කන්නේ මොනවාද යන්න සෙවීමට මුහුදු කැස්බෑවා ආහාර ශ්‍රී ලංකාව යැයි ගසන්න. පිටු වැඩි නම් තවත් වචනයක් එකතු කරන්න. පිටු අඩු නම් වචනයක් ඉවත් කරන්න හෝ වෙනත් වචනයක් ගන්න. අක්ෂර වින්‍යාසය ද බලන්න.",
+          "ta": "நல்ல முக்கிய சொற்கள் என்பவை உங்கள் கேள்வியின் முக்கியமான சொற்கள். இலங்கையிலுள்ள கடலாமைகள் எதை உண்ணும் என்பதைத் தேடக் கடலாமை உணவு இலங்கை என்று தட்டச்சு செய்யுங்கள். பக்கங்கள் அதிகமாக இருந்தால் ஒரு சொல்லைச் சேருங்கள். குறைவாக இருந்தால் ஒரு சொல்லை நீக்குங்கள் அல்லது வேறு சொல்லை முயலுங்கள். எழுத்துப்பிழைகளையும் சரிபாருங்கள்."
+        }
+      },
+      {
+        "say": {
+          "en": "Not everything on the Internet is true. Some search engines also show an answer written by artificial intelligence, and it can be wrong too. Check the fact on two or more trusted sites. Write notes in your own words and say where you found them. If a page upsets you, close it and tell a trusted adult.",
+          "si": "අන්තර්ජාලයේ ඇති සියල්ල ඇත්ත නොවේ. සමහර සෙවුම් යන්ත්‍ර කෘත්‍රිම බුද්ධියෙන් ලියූ පිළිතුරක් ද පෙන්වයි. එය ද වැරදි විය හැකි ය. විශ්වාසවන්ත වෙබ් අඩවි දෙකක් හෝ වැඩි ගණනක කරුණ පරීක්ෂා කරන්න. ඔබේම වචනවලින් සටහන් ලියා ඒවා ලැබුණු තැන ද ලියන්න. පිටුවකින් ඔබේ සිතට කරදරයක් වුණොත් එය වසා විශ්වාසවන්ත වැඩිහිටියෙකුට කියන්න.",
+          "ta": "இணையத்திலுள்ள எல்லாம் உண்மையல்ல. சில தேடுபொறிகள் செயற்கை நுண்ணறிவு எழுதிய விடையையும் காட்டும். அதுவும் தவறாக இருக்கலாம். இரண்டு அல்லது அதற்கு மேற்பட்ட நம்பகமான தளங்களில் தகவலைச் சரிபாருங்கள். உங்கள் சொந்தச் சொற்களில் குறிப்பெழுதி, எங்கே கிடைத்தது என்பதையும் எழுதுங்கள். ஒரு பக்கம் உங்களைச் சங்கடப்படுத்தினால் அதை மூடிவிட்டு நம்பிக்கையான பெரியவரிடம் சொல்லுங்கள்."
+        }
+      }
+    ],
+    "example": {
+      "en": "Sahan must find out how tall Pidurutalagala is. His mother sits with him. Step one: he opens the browser and goes to a search engine. Step two: he types only the word mountain. He gets far too many pages about the whole world. Step three: he types better keywords, Pidurutalagala height metres. Step four: he opens two trusted sites. Both say about two thousand five hundred and twenty-four metres. Step five: he writes the answer in his own words, with the names of the sites.",
+      "si": "සහන්ට පිදුරුතලාගල කන්දේ උස සොයා ගැනීමට අවශ්‍ය ය. අම්මා ඔහු ළඟ වාඩි වී සිටියි. පළමු පියවර: අතරික්සුව විවෘත කර සෙවුම් යන්ත්‍රයකට යයි. දෙවන පියවර: කන්ද යන වචනය පමණක් ගසයි. මුළු ලෝකයම ගැන පිටු ඉතා විශාල ගණනක් ලැබේ. තුන්වන පියවර: පිදුරුතලාගල උස මීටර් යන වඩා හොඳ මූල පද ගසයි. හතරවන පියවර: විශ්වාසවන්ත වෙබ් අඩවි දෙකක් බලයි. දෙකේම උස මීටර් දෙදහස් පන්සිය විසිහතරක් පමණ ලෙස ඇත. පස්වන පියවර: ඔහු තමන්ගේම වචනවලින් පිළිතුර ද වෙබ් අඩවිවල නම් ද ලියයි.",
+      "ta": "பிதுருதலாகலை மலையின் உயரத்தைச் சகன் கண்டறிய வேண்டும். அம்மா அவனருகே அமர்ந்திருக்கிறார். முதலாம் படி: உலாவியைத் திறந்து ஒரு தேடுபொறிக்குச் செல்கிறான். இரண்டாம் படி: மலை என்ற சொல்லை மட்டும் தட்டச்சு செய்கிறான். உலகம் முழுவதையும் பற்றிய மிக அதிகமான பக்கங்கள் கிடைக்கின்றன. மூன்றாம் படி: பிதுருதலாகலை உயரம் மீற்றர் என்ற நல்ல முக்கிய சொற்களைத் தட்டச்சு செய்கிறான். நான்காம் படி: நம்பகமான இரண்டு தளங்களைப் பார்க்கிறான். இரண்டிலும் ஏறத்தாழ இரண்டாயிரத்து ஐந்நூற்று இருபத்து நான்கு மீற்றர் என்று உள்ளது. ஐந்தாம் படி: தனது சொந்தச் சொற்களில் விடையையும் தளங்களின் பெயர்களையும் எழுதுகிறான்."
+    },
+    "checks": [
+      {
+        "question": {
+          "en": "Where do you type the address of a website that you already know?",
+          "si": "ඔබ දැනටමත් දන්නා වෙබ් අඩවියක ලිපිනය ගසන්නේ කොහේද?",
+          "ta": "உங்களுக்கு ஏற்கெனவே தெரிந்த இணையத்தளத்தின் முகவரியை எங்கே தட்டச்சு செய்வீர்கள்?"
+        },
+        "answer": {
+          "en": "In the address bar of the web browser.",
+          "si": "වෙබ් අතරික්සුවේ ලිපින තීරුවේ ය.",
+          "ta": "இணைய உலாவியின் முகவரிப் பட்டையில்."
+        },
+        "hint": {
+          "en": "Look near the top of the browser window.",
+          "si": "අතරික්සු කවුළුවේ ඉහළ කොටස බලන්න.",
+          "ta": "உலாவிச் சாளரத்தின் மேற்பகுதியைப் பாருங்கள்."
+        }
+      },
+      {
+        "question": {
+          "en": "You want to know what butterflies live in Sinharaja. Which keywords would you type?",
+          "si": "සිංහරාජයේ සිටින සමනලයන් ගැන දැන ගැනීමට ඔබට අවශ්‍ය ය. ඔබ ගසන මූල පද මොනවාද?",
+          "ta": "சிங்கராஜ வனத்தில் வாழும் வண்ணத்துப்பூச்சிகளைப் பற்றி அறிய விரும்புகிறீர்கள். எந்த முக்கிய சொற்களைத் தட்டச்சு செய்வீர்கள்?"
+        },
+        "answer": {
+          "en": "For example: Sinharaja butterflies.",
+          "si": "උදාහරණයක්: සිංහරාජය සමනලයන්.",
+          "ta": "உதாரணமாக: சிங்கராஜ வண்ணத்துப்பூச்சிகள்."
+        },
+        "hint": {
+          "en": "Keep the important words, the place and the animal. Leave out the small words.",
+          "si": "වැදගත් වචන තබා ගන්න. ඒ තැන හා සතා ය. අනෙක් කුඩා වචන අත හරින්න.",
+          "ta": "முக்கியமான சொற்களை வைத்திருங்கள். அவை இடமும் உயிரினமும். மற்றச் சிறிய சொற்களை விடுங்கள்."
+        }
+      },
+      {
+        "question": {
+          "en": "One website says something surprising. What should you do before you believe it?",
+          "si": "එක් වෙබ් අඩවියක පුදුම සහගත දෙයක් ඇත. එය විශ්වාස කිරීමට පෙර ඔබ කළ යුත්තේ කුමක්ද?",
+          "ta": "ஓர் இணையத்தளத்தில் ஆச்சரியமான ஒன்று உள்ளது. அதை நம்பும் முன் என்ன செய்ய வேண்டும்?"
+        },
+        "answer": {
+          "en": "Check it on other trusted websites, or ask a teacher or a parent.",
+          "si": "වෙනත් විශ්වාසවන්ත වෙබ් අඩවිවල එය පරීක්ෂා කරන්න. නැත්නම් ගුරුවරයෙකුගෙන් හෝ දෙමාපියන්ගෙන් අසන්න.",
+          "ta": "வேறு நம்பகமான இணையத்தளங்களில் சரிபாருங்கள். அல்லது ஆசிரியரிடமோ பெற்றோரிடமோ கேளுங்கள்."
+        },
+        "hint": {
+          "en": "Would you trust one person's story, or would you ask others too?",
+          "si": "ඔබ එක් කෙනෙකුගේ කතාව පමණක් විශ්වාස කරනවාද, අන් අයගෙන් ද අසනවාද?",
+          "ta": "ஒருவரின் கதையை மட்டும் நம்புவீர்களா, மற்றவர்களிடமும் கேட்பீர்களா?"
+        }
+      }
+    ],
+    "mistake": {
+      "en": "Many people say a web browser and a search engine are the same. They work together, so it is easy to mix them up. The browser is the program on your computer that opens websites. A search engine is a website that you open inside the browser to find other pages.",
+      "si": "වෙබ් අතරික්සුව හා සෙවුම් යන්ත්‍රය එකක් යැයි බොහෝ අය කියති. ඒවා එකට වැඩ කරන නිසා පටලවා ගැනීම පහසු ය. අතරික්සුව යනු වෙබ් අඩවි විවෘත කරන, ඔබේ පරිගණකයේ ඇති මෘදුකාංගයයි. සෙවුම් යන්ත්‍රය යනු වෙනත් පිටු සොයා ගැනීමට අතරික්සුව තුළ විවෘත කරන වෙබ් අඩවියකි.",
+      "ta": "இணைய உலாவியும் தேடுபொறியும் ஒன்று என்று பலர் சொல்வதுண்டு. அவை சேர்ந்து வேலை செய்வதால் குழப்பிக்கொள்வது இலகு. உலாவி என்பது இணையத்தளங்களைத் திறக்கும், உங்கள் கணினியிலுள்ள மென்பொருள். தேடுபொறி என்பது மற்றப் பக்கங்களைத் தேட உலாவியின் உள்ளே திறக்கும் ஓர் இணையத்தளம்."
+    },
+    "keywords": {
+      "en": [
+        "internet",
+        "web browser",
+        "browser",
+        "website",
+        "web page",
+        "address bar",
+        "search engine",
+        "search engines",
+        "search",
+        "google",
+        "keywords",
+        "back button",
+        "educational websites",
+        "e-thaksalawa",
+        "find information"
+      ],
+      "si": [
+        "අන්තර්ජාලය",
+        "වෙබ් අතරික්සුව",
+        "බ්‍රවුසරය",
+        "වෙබ් අඩවි",
+        "වෙබ් අඩවිය",
+        "ලිපින තීරුව",
+        "සෙවුම් යන්ත්‍රය",
+        "සෙවුම් යන්ත්‍ර",
+        "සෙවීම",
+        "සර්ච් කිරීම",
+        "මූල පද",
+        "ගූගල්",
+        "ඊ තක්සලාව",
+        "තොරතුරු සෙවීම",
+        "internet"
+      ],
+      "ta": [
+        "இணையம்",
+        "இன்டர்நெட்",
+        "இணைய உலாவி",
+        "உலாவி",
+        "இணையத்தளம்",
+        "இணையத்தளங்கள்",
+        "முகவரிப் பட்டை",
+        "தேடுபொறி",
+        "தேடுபொறிகள்",
+        "தேடுதல்",
+        "முக்கிய சொற்கள்",
+        "கூகுள்",
+        "தகவல் தேடல்",
+        "கல்வி இணையத்தளம்",
+        "internet"
+      ]
+    }
+  },
+  {
+    "conceptId": "ict6-online-safety",
+    "goal": {
+      "en": "Keep accounts private, recognise suspicious messages, know basic care for online payments, and ask a trusted adult for help.",
+      "si": "ගිණුම් පෞද්ගලිකව තබා ගැනීම, සැක සහිත පණිවිඩ හඳුනා ගැනීම, අන්තර්ජාල ගෙවීම්වල මූලික පරිස්සම දැන ගැනීම සහ විශ්වාසවන්ත වැඩිහිටියෙකුගෙන් උදව් ඉල්ලීම.",
+      "ta": "கணக்குகளைத் தனிப்பட்டதாக வைத்து, சந்தேகமான செய்திகளை அடையாளம் கண்டு, இணையக் கொடுப்பனவுகளில் கவனம் கொண்டு, நம்பிக்கையான பெரியவரிடம் உதவி கேட்டல்."
+    },
+    "parts": [
+      {
+        "say": {
+          "en": "The Internet is useful, like a busy town. In a town you look both ways, and you do not tell strangers where you live. Online is the same. Do not share your full name, home address, phone number, school, photos or where you are with people you do not know in real life. Ask a trusted adult first.",
+          "si": "කාර්යබහුල නගරයක් මෙන් අන්තර්ජාලය ප්‍රයෝජනවත් ය. නගරයේ දී පාර පනින්නේ දෙපැත්ත බලා ය. නාඳුනන අයට නිවස ඇති තැන කියන්නේ නැත. අන්තර්ජාලයේ දී ද එසේ ය. ඔබ සැබෑ ජීවිතයේ නොදන්නා අයට සම්පූර්ණ නම, ලිපිනය, දුරකථන අංකය, පාසල, ඡායාරූප හෝ ඔබ සිටින තැන දෙන්න එපා. පළමුව විශ්වාසවන්ත වැඩිහිටියෙකුගෙන් අසන්න.",
+          "ta": "பரபரப்பான நகரத்தைப் போல இணையம் பயனுள்ளது. நகரத்தில் நீங்கள் இருபக்கமும் பார்த்துப் பாதையைக் கடக்கிறீர்கள். தெரியாதவர்களிடம் வீடு இருக்கும் இடத்தைச் சொல்வதில்லை. இணையத்திலும் அப்படித்தான். நேரில் தெரியாதவர்களுக்கு உங்கள் முழுப்பெயர், வீட்டு முகவரி, தொலைபேசி எண், பாடசாலை, படங்கள், நீங்கள் இருக்கும் இடம் ஆகியவற்றைக் கொடுக்க வேண்டாம். முதலில் நம்பிக்கையான பெரியவரிடம் கேளுங்கள்."
+        }
+      },
+      {
+        "say": {
+          "en": "A user name tells a website which account is yours. Do not use your real full name in it. A password proves that you are the owner. Keep it secret, even from your best friend. You may share it only with a parent or guardian who helps you. When you finish on a shared computer, log out.",
+          "si": "පරිශීලක නාමයෙන් ඔබේ ගිණුම කුමක්දැයි වෙබ් අඩවියට දැන ගත හැකි ය. එහි ඔබේ සැබෑ සම්පූර්ණ නම යොදන්න එපා. මුරපදයෙන් ඔප්පු වන්නේ ගිණුමේ අයිතිකරු ඔබ බවයි. හොඳම යහළුවාට පවා එය කියන්න එපා. ඔබට උදව් කරන දෙමාපියන්ට හෝ භාරකරුට පමණක් කිව හැකි ය. අන් අය ද භාවිත කරන පරිගණකයක වැඩ අවසන් වූ විට ගිණුමෙන් ඉවත් වන්න.",
+          "ta": "பயனர் பெயர் உங்கள் கணக்கு எது என்பதை இணையத்தளத்துக்குச் சொல்லும். அதில் உங்கள் உண்மையான முழுப்பெயரைப் பயன்படுத்த வேண்டாம். கடவுச்சொல் நீங்களே உரிமையாளர் என்பதை நிரூபிக்கும். அதை நெருங்கிய நண்பரிடமும் சொல்ல வேண்டாம். உங்களுக்கு உதவும் பெற்றோர் அல்லது பாதுகாவலரிடம் மட்டும் சொல்லலாம். மற்றவர்களும் பயன்படுத்தும் கணினியில் வேலை முடிந்ததும் கணக்கிலிருந்து வெளியேறுங்கள்."
+        }
+      },
+      {
+        "say": {
+          "en": "A strong password is long and hard to guess. One good way is to join four words that have nothing to do with each other, and add a number and a symbol. Do not use your name, birthday, school or one two three four. Use a different password for each account, so that one lost password does not open them all.",
+          "si": "ශක්තිමත් මුරපදයක් දිගු ය, අනුමාන කිරීමට අමාරු ය. හොඳ ක්‍රමයක් නම් එකිනෙකට සම්බන්ධයක් නැති වචන හතරක් එකතු කර, අංකයක් හා සංකේතයක් යෙදීමයි. ඔබේ නම, උපන්දිනය, පාසල හෝ එකයි දෙකයි තුනයි හතරයි යන අංක යොදන්න එපා. එක් එක් ගිණුමට වෙනස් මුරපදයක් යොදන්න. එවිට එක් මුරපදයක් අන් අය අතට පත් වුවත් අනෙක් ගිණුම් ආරක්ෂිත ය.",
+          "ta": "வலுவான கடவுச்சொல் நீளமானது, ஊகிக்கக் கடினமானது. ஒன்றுக்கொன்று தொடர்பில்லாத நான்கு சொற்களை இணைத்து, ஓர் எண்ணையும் ஒரு குறியீட்டையும் சேர்ப்பது ஒரு நல்ல வழி. உங்கள் பெயர், பிறந்தநாள், பாடசாலை, அல்லது ஒன்று இரண்டு மூன்று நான்கு என்ற எண்களைப் பயன்படுத்த வேண்டாம். ஒவ்வொரு கணக்குக்கும் வேறு கடவுச்சொல்லைப் பயன்படுத்துங்கள். அப்போது ஒன்று மற்றவர் கையில் சிக்கினாலும் மற்றவை பாதுகாப்பாக இருக்கும்."
+        }
+      },
+      {
+        "say": {
+          "en": "Some e-mails and messages are tricks. Look for the signs. You do not know the sender. It says hurry, or you have won a prize. It asks for a password or a code. It wants you to open a link or a file. A trick can even look like it comes from a friend. Do not reply, do not tap the link, and show it to a trusted adult.",
+          "si": "සමහර විද්‍යුත් තැපැල් හා පණිවිඩ රැවටීම් ය. ලකුණු බලන්න. එවූ කෙනා ඔබ දන්නේ නැත. ඉක්මන් කරන්න හෝ ත්‍යාගයක් දිනුවා යැයි කියයි. මුරපදයක් හෝ කේතයක් ඉල්ලයි. සබැඳියක් හෝ ගොනුවක් විවෘත කරන්න යැයි කියයි. රැවටීමක් යහළුවෙකුගෙන් ආවාක් මෙන් ද පෙනිය හැකි ය. පිළිතුරු යවන්න එපා. සබැඳිය ඔබන්න එපා. එය විශ්වාසවන්ත වැඩිහිටියෙකුට පෙන්වන්න.",
+          "ta": "சில மின்னஞ்சல்களும் செய்திகளும் ஏமாற்று வேலைகள். அடையாளங்களைப் பாருங்கள். அனுப்பியவரை உங்களுக்குத் தெரியாது. அவசரம் என்றோ பரிசு வென்றீர்கள் என்றோ சொல்லும். கடவுச்சொல்லை அல்லது குறியீட்டு எண்ணைக் கேட்கும். ஓர் இணைப்பை அல்லது கோப்பைத் திறக்கச் சொல்லும். நண்பரிடமிருந்து வந்தது போலவும் தோன்றலாம். பதில் அனுப்ப வேண்டாம். இணைப்பைத் தட்ட வேண்டாம். நம்பிக்கையான பெரியவரிடம் காட்டுங்கள்."
+        }
+      },
+      {
+        "say": {
+          "en": "Buying and paying online is a job for adults. Never type a bank card number, a PIN or a code sent to a phone. Adults use shops they know, and they check that the website address is spelled correctly. A lock sign means other people cannot easily read what is sent. It does not prove that the shop is honest. Watch out in games too. A tap can spend real money.",
+          "si": "අන්තර්ජාලයෙන් මිලදී ගැනීම හා ගෙවීම වැඩිහිටියන්ගේ වැඩකි. බැංකු කාඩ්පත් අංක, රහස් අංක හෝ දුරකථනයට එන කේත කිසි විටෙක ගසන්න එපා. වැඩිහිටියෝ දන්නා වෙළඳසැල් තෝරති. වෙබ් ලිපිනයේ අකුරු නිවැරදිදැයි බලති. අගුලක ලකුණෙන් කියන්නේ යවන දේ අන් අයට පහසුවෙන් කියවිය නොහැකි බවයි. වෙළඳසැල අවංක බවට එය සාක්ෂියක් නොවේ. ක්‍රීඩාවල දී ද පරිස්සම් වන්න. එක් තට්ටුවකින් සැබෑ මුදල් වැය විය හැකි ය.",
+          "ta": "இணையத்தில் வாங்குவதும் பணம் செலுத்துவதும் பெரியவர்களின் வேலை. வங்கி அட்டை எண், இரகசிய எண், தொலைபேசிக்கு வரும் குறியீட்டு எண் ஆகியவற்றைத் தட்டச்சு செய்ய வேண்டாம். பெரியவர் தெரிந்த கடைகளையே பயன்படுத்துவர். இணைய முகவரி சரியா எனப் பார்ப்பர். பூட்டுக் குறி, அனுப்புவதை மற்றவர் இலகுவாக வாசிக்க முடியாது என்பதைக் காட்டும். கடை நேர்மையானது என்பதற்கு அது சான்றல்ல. விளையாட்டிலும் கவனம். ஒரு தட்டலில் உண்மையான பணம் செலவாகலாம்."
+        },
+        "show": "https://"
+      },
+      {
+        "say": {
+          "en": "If a message, picture or person online makes you worried or uncomfortable, stop. Do not reply. Do not delete it yet, because it can help an adult to act. Tell a parent, a teacher or another adult you trust, soon. Tell them even if someone asked you to keep it secret. You have not done anything wrong by asking for help.",
+          "si": "අන්තර්ජාලයේ පණිවිඩයක්, පින්තූරයක් හෝ කෙනෙකු නිසා ඔබට බියක් හෝ අපහසුවක් දැනේ නම් නවතින්න. පිළිතුරු දෙන්න එපා. එය තවම මකන්න ද එපා. වැඩිහිටියෙකුට ක්‍රියා කිරීමට එය උදව් වේ. දෙමාපියන්ට, ගුරුවරයෙකුට හෝ ඔබ විශ්වාස කරන වෙනත් වැඩිහිටියෙකුට ඉක්මනින් කියන්න. රහසක් ලෙස තබන්න යැයි කෙනෙක් කීවත් කියන්න. උදව් ඉල්ලීම වරදක් නොවේ.",
+          "ta": "இணையத்தில் ஒரு செய்தி, படம் அல்லது ஒருவர் உங்களுக்குப் பயத்தையோ சங்கடத்தையோ தந்தால் நிறுத்துங்கள். பதில் அனுப்ப வேண்டாம். உடனே அழிக்கவும் வேண்டாம். பெரியவர் நடவடிக்கை எடுக்க அது உதவும். பெற்றோர், ஆசிரியர் அல்லது நீங்கள் நம்பும் வேறொரு பெரியவரிடம் விரைவில் சொல்லுங்கள். இரகசியமாக வைக்கும்படி யாராவது கேட்டாலும் சொல்லுங்கள். உதவி கேட்பது தவறு அல்ல."
+        }
+      }
+    ],
+    "example": {
+      "en": "Ishara gets a message on her mother's phone. It says: you have won a new bicycle, send your password and address in ten minutes. Step one: she stops and does not reply. Step two: she looks for signs. She does not know the sender. It tells her to hurry. It offers a prize for a contest she never entered. It asks for private details. Step three: she does not touch the link. Step four: she shows it to her mother. Her mother thanks her, reports the message as spam and blocks the sender. Ishara made a safe choice.",
+      "si": "ඉෂාරා අම්මාගේ දුරකථනයට ආ පණිවිඩයක් දකියි. ඔබ අලුත් බයිසිකලයක් දිනා ඇත, විනාඩි දහයක් තුළ මුරපදය හා ලිපිනය එවන්න යැයි එහි ඇත. පළමු පියවර: ඇය නවතියි. පිළිතුරු යවන්නේ නැත. දෙවන පියවර: ලකුණු බලයි. එවූ කෙනා ඇය දන්නේ නැත. එය ඉක්මන් කරවයි. සහභාගි නොවූ තරගයකින් ත්‍යාගයක් දෙයි. පෞද්ගලික විස්තර ඉල්ලයි. තුන්වන පියවර: සබැඳිය ඔබන්නේ නැත. හතරවන පියවර: අම්මාට පෙන්වයි. අම්මා ඇයට ස්තුති කර, පණිවිඩය අයාචිත ලෙස වාර්තා කර, එවූ කෙනා අවහිර කරයි. ඉෂාරා ගත්තේ ආරක්ෂිත තීරණයකි.",
+      "ta": "இஷாரா அம்மாவின் தொலைபேசியில் வந்த ஒரு செய்தியைப் பார்க்கிறாள். நீங்கள் புதிய சைக்கிள் வென்றுள்ளீர்கள், பத்து நிமிடத்தில் கடவுச்சொல்லையும் முகவரியையும் அனுப்புங்கள் என்று அதில் உள்ளது. முதலாம் படி: அவள் நிறுத்துகிறாள், பதில் அனுப்பவில்லை. இரண்டாம் படி: அடையாளங்களைப் பார்க்கிறாள். அனுப்பியவரைத் தெரியாது. அவசரப்படுத்துகிறது. பங்குபற்றாத போட்டிக்குப் பரிசு தருகிறது. தனிப்பட்ட விவரங்களைக் கேட்கிறது. மூன்றாம் படி: இணைப்பைத் தொடவில்லை. நான்காம் படி: அம்மாவிடம் காட்டுகிறாள். அம்மா நன்றி கூறி, அதை வேண்டாச் செய்தியாக அறிவித்து, அனுப்பியவரைத் தடுக்கிறார். இஷாரா பாதுகாப்பான முடிவை எடுத்தாள்."
+    },
+    "checks": [
+      {
+        "question": {
+          "en": "Your friend asks for your password to play on your account. What do you do?",
+          "si": "ඔබේ ගිණුමෙන් සෙල්ලම් කිරීමට යහළුවෙක් ඔබේ මුරපදය ඉල්ලයි. ඔබ කරන්නේ කුමක්ද?",
+          "ta": "உங்கள் கணக்கில் விளையாட நண்பர் உங்கள் கடவுச்சொல்லைக் கேட்கிறார். என்ன செய்வீர்கள்?"
+        },
+        "answer": {
+          "en": "Say no kindly and keep it secret. If you already shared it, change it with an adult's help.",
+          "si": "කරුණාවෙන් බැහැ යැයි කියා එය රහසිගතව තබා ගන්න. දැනටමත් කියා ඇත්නම් වැඩිහිටියෙකුගේ උදව්වෙන් එය වෙනස් කරන්න.",
+          "ta": "அன்பாக முடியாது என்று கூறி அதை இரகசியமாக வைத்திருங்கள். ஏற்கெனவே சொல்லியிருந்தால் பெரியவரின் உதவியுடன் அதை மாற்றுங்கள்."
+        },
+        "hint": {
+          "en": "Would you give a friend a key to your house to keep?",
+          "si": "ඔබේ නිවසේ යතුරක් තබා ගැනීමට යහළුවෙකුට දෙනවාද?",
+          "ta": "உங்கள் வீட்டுச் சாவியை வைத்துக்கொள்ள நண்பரிடம் கொடுப்பீர்களா?"
+        }
+      },
+      {
+        "question": {
+          "en": "Name two signs that a message may be a trick.",
+          "si": "පණිවිඩයක් රැවටීමක් විය හැකි බව පෙන්වන ලකුණු දෙකක් කියන්න.",
+          "ta": "ஒரு செய்தி ஏமாற்று வேலையாக இருக்கலாம் என்பதைக் காட்டும் இரண்டு அடையாளங்களைக் கூறுங்கள்."
+        },
+        "answer": {
+          "en": "Any two: an unknown sender, a hurry, a surprise prize, asking for a password or code, a strange link or file.",
+          "si": "මේවායින් දෙකක්: නොදන්නා කෙනෙකු එවීම, ඉක්මන් කරවීම, නොසිතූ ත්‍යාගයක්, මුරපදයක් හෝ කේතයක් ඉල්ලීම, අමුතු සබැඳියක් හෝ ගොනුවක්.",
+          "ta": "இவற்றில் இரண்டு: தெரியாத அனுப்புநர், அவசரப்படுத்துதல், எதிர்பாராத பரிசு, கடவுச்சொல் அல்லது குறியீட்டு எண் கேட்டல், விசித்திரமான இணைப்பு அல்லது கோப்பு."
+        },
+        "hint": {
+          "en": "Think about who sent it, how it makes you feel, and what it asks for.",
+          "si": "එවූ කෙනා කවුද, එයින් ඔබට දැනෙන්නේ කුමක්ද, එයින් ඉල්ලන්නේ කුමක්ද යන්න සිතන්න.",
+          "ta": "யார் அனுப்பினார், அது உங்களுக்கு என்ன உணர்வைத் தருகிறது, எதைக் கேட்கிறது என்று நினைத்துப் பாருங்கள்."
+        }
+      },
+      {
+        "question": {
+          "en": "Which is stronger, a password made from your name and birthday, or one made from four unrelated words with a number and a symbol? Why?",
+          "si": "වඩා ශක්තිමත් මුරපදය කුමක්ද? ඔබේ නමෙන් හා උපන්දිනයෙන් සෑදූ එකද, සම්බන්ධයක් නැති වචන හතරකින්, අංකයකින් හා සංකේතයකින් සෑදූ එකද? ඒ ඇයි?",
+          "ta": "எது வலுவானது? உங்கள் பெயராலும் பிறந்தநாளாலும் ஆன கடவுச்சொல்லா, தொடர்பில்லாத நான்கு சொற்கள், ஓர் எண், ஒரு குறியீடு ஆகியவற்றால் ஆனதா? ஏன்?"
+        },
+        "answer": {
+          "en": "The one made from four unrelated words. It is long, and nobody can guess it from knowing you.",
+          "si": "සම්බන්ධයක් නැති වචන හතරෙන් සෑදූ එකයි. එය දිගු ය. ඔබව දන්නා කෙනෙකුට ද එය අනුමාන කළ නොහැකි ය.",
+          "ta": "தொடர்பில்லாத நான்கு சொற்களால் ஆனது. அது நீளமானது. உங்களைத் தெரிந்தவராலும் அதை ஊகிக்க முடியாது."
+        },
+        "hint": {
+          "en": "Who knows your name and your birthday?",
+          "si": "ඔබේ නම හා උපන්දිනය දන්නේ කවුද?",
+          "ta": "உங்கள் பெயரும் பிறந்தநாளும் யாருக்குத் தெரியும்?"
+        }
+      }
+    ],
+    "mistake": {
+      "en": "Some children stay silent after clicking a bad link, because they fear a scolding. Clever adults get tricked too, so it is not something to be ashamed of. Tell a trusted adult straight away. The sooner they know, the easier it is to change the password and fix it.",
+      "si": "වැරදි සබැඳියක් ඔබූ පසු බැණුම් අසන්නට වේ යැයි බියෙන් සමහර ළමයි නිහඬව සිටිති. දක්ෂ වැඩිහිටියෝ ද රැවටෙති. ඒ නිසා ලැජ්ජා විය යුතු නැත. වහාම විශ්වාසවන්ත වැඩිහිටියෙකුට කියන්න. ඉක්මනින් දැන ගත් තරමට මුරපදය වෙනස් කර එය හදා ගැනීම පහසු ය.",
+      "ta": "தவறான இணைப்பைத் தட்டிய பின் திட்டு விழும் என்ற பயத்தில் சில பிள்ளைகள் சொல்லாமல் இருப்பதுண்டு. திறமையான பெரியவர்களும் ஏமாறுகிறார்கள். ஆகவே வெட்கப்பட வேண்டியதில்லை. உடனே நம்பிக்கையான பெரியவரிடம் சொல்லுங்கள். எவ்வளவு விரைவில் தெரிகிறதோ, அவ்வளவு இலகுவாகக் கடவுச்சொல்லை மாற்றிச் சரி செய்யலாம்."
+    },
+    "keywords": {
+      "en": [
+        "online safety",
+        "internet safety",
+        "password",
+        "passwords",
+        "strong password",
+        "username",
+        "email",
+        "spam",
+        "scam",
+        "suspicious message",
+        "stranger online",
+        "personal details",
+        "online payment",
+        "trusted adult",
+        "hacked"
+      ],
+      "si": [
+        "අන්තර්ජාල ආරක්ෂාව",
+        "මුරපදය",
+        "මුරපද",
+        "පාස්වර්ඩ්",
+        "ශක්තිමත් මුරපදයක්",
+        "පරිශීලක නාමය",
+        "විද්‍යුත් තැපෑල",
+        "ඊමේල්",
+        "රැවටීම්",
+        "වංචා",
+        "නාඳුනන අය",
+        "පෞද්ගලික තොරතුරු",
+        "අන්තර්ජාල ගෙවීම්",
+        "විශ්වාසවන්ත වැඩිහිටියා",
+        "password"
+      ],
+      "ta": [
+        "இணையப் பாதுகாப்பு",
+        "கடவுச்சொல்",
+        "பாஸ்வேர்ட்",
+        "வலுவான கடவுச்சொல்",
+        "பயனர் பெயர்",
+        "மின்னஞ்சல்",
+        "ஈமெயில்",
+        "மோசடி",
+        "ஏமாற்று",
+        "தெரியாதவர்",
+        "தனிப்பட்ட தகவல்",
+        "இணையக் கொடுப்பனவு",
+        "நம்பிக்கையான பெரியவர்",
+        "ஹேக்",
+        "password"
+      ]
+    }
+  }
+]

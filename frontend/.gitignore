@@ -6,3 +6,11 @@ dist
 
 # Downloaded curriculum PDFs (large, re-downloadable; see each manifest.json)
 curriculum/**/sources/
+
+# Secrets and local AI files
+.env
+.env.*
+!.env.example
+model/.venv/
+model/cache/
+model/out/

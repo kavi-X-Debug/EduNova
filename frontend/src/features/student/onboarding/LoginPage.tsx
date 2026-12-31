@@ -24,6 +24,7 @@ export default function LoginPage() {
   const navigate = useNavigate();
   const user = useSessionStore((s) => s.user);
   const signIn = useSessionStore((s) => s.signIn);
+  const timedOut = useSessionStore((s) => s.timedOut);
   const from = (useLocation().state as { from?: unknown } | null)?.from;
   const emailRef = useRef<HTMLInputElement>(null);
   const [email, setEmail] = useState('');
@@ -70,6 +71,11 @@ export default function LoginPage() {
       </MascotMessage>
 
       <form onSubmit={onSubmit} noValidate className="mt-6 flex flex-col gap-5" aria-busy={busy}>
+        {timedOut && !formError && (
+          <MascotMessage mood="sleepy" size="sm">
+            <span role="status">{t('auth.login.timedOut')}</span>
+          </MascotMessage>
+        )}
         {formError && (
           <MascotMessage mood="oops" size="sm">
             <span role="alert">{formError}</span>

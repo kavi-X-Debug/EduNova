@@ -112,3 +112,32 @@ Six games, about 257 keys per language, written by the agent at child reading le
 - Shared: "Check my answer" si "මගේ පිළිතුර පරීක්ෂා කරන්න" / ta "என் பதிலைச் சரிபார்"; "Step {{n}}" si "{{n}} වන පියවර" / ta "படி {{n}}"; "Link {{n}}" si "{{n}} වන සම්බන්ධය" / ta "இணைப்பு {{n}}"; the pattern "{{item}} goes in: {{bin}}. {{rule}}" (name: value, no suffix on placeholders).
 ## 11. Game art and milestone (agent/game-art): `games.milestone.*` (si, ta)
 - Title: si "තරු සන්ධිස්ථානයක්!" / ta "நட்சத்திர மைல்கல்!" ("star milestone"). Body: si "ඔබ තරු {{count}} ක් එකතු කර ගත්තා. දිගටම බබළන්න!" / ta "நீங்கள் {{count}} நட்சத்திரங்களைச் சேர்த்துவிட்டீர்கள். தொடர்ந்து மின்னுங்கள்!" ({{count}} is 10, 20, 30...). Please check "සන්ධිස්ථානය" / "மைல்கல்" read naturally for children and the encouraging tone.
+
+## 12. Idle sign-out: `auth.login.timedOut` (si, ta)
+- Shown on the sign-in page after 30 minutes without activity. Please check the tone is calm and friendly for a child.
+
+## 13. Nova the voice tutor: all `nova.*` keys (si, ta)
+Written by the agent for a child of 10 or 11, not native-reviewed. Please check these first:
+- **`nova.mic.notice.*`** (shown before the microphone opens the first time): it must say clearly that the *sound* may go to the company that made the browser, that Nova gets only the words, and that a child who is not sure should ask a grown-up. Browser si "බ්‍රවුසරය" / ta "உலாவி"; microphone si "මයික්‍රෆෝනය" / ta "மைக்ரோஃபோன்".
+- **`nova.honest`**: "Nova is a computer helper, not a person" si "පරිගණක උදව්කරුවෙක්, මනුෂ්‍යයෙක් නෙමෙයි" / ta "கணினி உதவியாளர், மனிதர் அல்ல". Must be plain and not frightening.
+- `nova.voice.none` and `nova.listen.unsupported` name the language of the page (Sinhala in si, Tamil in ta, English in en) on purpose.
+- Tamil: Nova takes neuter verbs (பேசுகிறது, விளக்கும்) because it is a computer, but earlier strings are mixed. Is this natural for children?
+- Buttons: "Say it again" ආයෙත් කියන්න / மீண்டும் சொல்; "I am done" (finished speaking) මම කියලා ඉවරයි / பேசி முடித்துவிட்டேன்; "Tell Nova" නෝවාට කියන්න / நோவாவிடம் சொல்.
+- `nova.lesson.mistake` "Watch out for this" (heading above a common mistake): මේක ගැන පරිස්සම් වෙන්න / இதில் கவனமாக இருங்கள். It should sound helpful, not like a warning.
+
+## 14. Nova's new pages: all `novaui.*` keys (si, ta)
+Written by the agent for a child of 10 or 11, not native-reviewed. Please check these first:
+- **`novaui.next.example`, `.quiz`, `.simple`**: these are buttons *and* the exact words sent to Nova as the child's question. If you change one, check that Nova still understands it. They are the child speaking to Nova, so si uses දෙන්න / අහන්න / කියන්න and ta the short form சொல் / கேள்.
+- `novaui.talk.notMine` "Not what I said" (when the microphone heard wrongly): මම කිව්වේ ඒක නෙමෙයි / நான் சொன்னது இது இல்லை. It must not sound as if the child made the mistake.
+- `novaui.talk.heard` "I heard" (before the child's own words): මට ඇහුණේ / எனக்குக் கேட்டது.
+- `novaui.choices.title` "Did you mean one of these?" and `novaui.honest.short` "Nova can be wrong. Check the book.": the short note under the question box.
+- `novaui.talk.finish` "Finish" closes the talk screen: ඉවරයි / முடிந்தது. It sits near "I am done" (finished speaking, `nova.listen.done`); are the two clearly different?
+
+## 15. The Nova helper: `novabot.*`, its answers and its spoken words (si, ta)
+Written by the agent for a child of 10 or 11, not native-reviewed. Please check these first:
+- `novabot.offline` and `novabot.failed` (no answer came): they must be kind and say clearly that it is not the child's fault.
+- `novabot.title`, `.subtitle`, `.voice` (label of the voice switch), `.mic`, `.looking`, `.again`.
+- `src/features/helpbot/intents.ts`: the new student answers for the greeting, "who are you" and schoolwork, and the added spellings and loan words that children type.
+- **`src/lib/speakable.ts`**: words Nova *says* for fractions, +, −, ×, ÷, = and units. Nobody has heard them in a real Sinhala or Tamil voice yet: the test computer has none. Please listen on a device that has one.
+- `src/features/helpbot/phrasings.ts` (test data): are the misspelt and short Sinhala and Tamil messages what children really type?
+- `novaui.offline` (under a ready-made answer when the tutor server cannot be reached): it must say honestly that this answer may not fit the question.

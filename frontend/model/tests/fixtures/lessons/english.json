@@ -1,0 +1,583 @@
+[
+ {
+  "conceptId": "en6-hello",
+  "goal": {
+   "en": "You will be able to greet people, introduce yourself, and use am, is and are correctly.",
+   "si": "ඔබට ඉංග්‍රීසියෙන් ආචාර කරන්නත්, තමන්ව හඳුන්වා දෙන්නත්, am, is සහ are නිවැරදිව යොදන්නත් හැකි වේවි.",
+   "ta": "ஆங்கிலத்தில் வணக்கம் சொல்லவும், உங்களை அறிமுகப்படுத்தவும், am, is, are ஆகியவற்றைச் சரியாகப் பயன்படுத்தவும் உங்களால் முடியும்."
+  },
+  "parts": [
+   {
+    "say": {
+     "en": "When you meet someone new, start with a greeting. Say: Hello! Good morning. Then say your name and your age. Say: My name is Nimal. I am eleven years old.",
+     "si": "අලුත් කෙනෙක් හමු වූ විට මුලින් ම ආචාර කරන්න. මෙහෙම කියන්න: Hello! Good morning. ඊළඟට නමත් වයසත් කියන්න. My name is Nimal. I am eleven years old.",
+     "ta": "புதிதாக ஒருவரைச் சந்திக்கும்போது முதலில் வணக்கம் சொல்லுங்கள். இப்படிச் சொல்லுங்கள்: Hello! Good morning. பிறகு பெயரையும் வயதையும் சொல்லுங்கள். My name is Nimal. I am eleven years old."
+    },
+    "show": "Hello! Good morning. | My name is Nimal. | I am eleven years old."
+   },
+   {
+    "say": {
+     "en": "Now three small words: am, is and are. Use am with I. Use is with he, she and it. Use are with we, you and they. Listen: I am a pupil. She is my friend. They are in the garden.",
+     "si": "දැන් පුංචි වචන තුනක්: am, is සහ are. I සමග am යොදන්න. he, she, it සමග is යොදන්න. we, you, they සමග are යොදන්න. අහන්න: I am a pupil. She is my friend. They are in the garden.",
+     "ta": "இப்போது மூன்று சிறிய சொற்கள்: am, is, are. I உடன் am வரும். he, she, it ஆகியவற்றுடன் is வரும். we, you, they ஆகியவற்றுடன் are வரும். கேளுங்கள்: I am a pupil. She is my friend. They are in the garden."
+    },
+    "show": "I am | he, she, it is | we, you, they are"
+   },
+   {
+    "say": {
+     "en": "To ask a question, move am, is or are to the front. She is a singer. Is she a singer? To say no, put not after it. She is not a singer.",
+     "si": "ප්‍රශ්නයක් අහන්න am, is හෝ are වාක්‍යයේ මුලට ගන්න. She is a singer. Is she a singer? නැහැ කියන්න ඊට පස්සේ not යොදන්න. She is not a singer.",
+     "ta": "கேள்வி கேட்க am, is அல்லது are ஐ வாக்கியத்தின் முன்னால் கொண்டுவாருங்கள். She is a singer. Is she a singer? இல்லை என்று சொல்ல அதன் பின்னால் not சேருங்கள். She is not a singer."
+    },
+    "show": "She is a singer. | Is she a singer? | She is not a singer."
+   },
+   {
+    "say": {
+     "en": "Choose words that fit the moment. Someone helps you? Say: Thank you. Someone thanks you? Say: You're welcome. You step on a friend's foot? Say: I'm sorry. Your friend can answer: It's alright.",
+     "si": "අවස්ථාවට ගැළපෙන වචන තෝරන්න. කවුරුහරි උදව් කළොත් Thank you කියන්න. කවුරුහරි ඔබට ස්තුති කළොත් You're welcome කියන්න. යාළුවෙක්ගේ කකුල පෑගුණොත් I'm sorry කියන්න. යාළුවාට It's alright කියලා උත්තර දෙන්න පුළුවන්.",
+     "ta": "சூழலுக்குப் பொருத்தமான சொற்களைத் தெரிவு செய்யுங்கள். ஒருவர் உதவினால் Thank you என்று சொல்லுங்கள். ஒருவர் உங்களுக்கு நன்றி சொன்னால் You're welcome என்று சொல்லுங்கள். நண்பரின் காலை மிதித்துவிட்டால் I'm sorry என்று சொல்லுங்கள். நண்பர் It's alright என்று பதில் சொல்லலாம்."
+    },
+    "show": "Thank you. - You're welcome. | I'm sorry. - It's alright."
+   },
+   {
+    "say": {
+     "en": "Some vowel sounds are short and some are long. Listen: sit, seat. The sound in sit is short. The sound in seat is long. Now you try: hop, hope.",
+     "si": "සමහර ස්වර ශබ්ද කෙටියි. සමහර ඒවා දිගයි. අහන්න: sit, seat. sit වචනයේ ශබ්දය කෙටියි. seat වචනයේ ශබ්දය දිගයි. දැන් ඔබත් කියන්න: hop, hope.",
+     "ta": "சில உயிர் ஒலிகள் குறுகியவை. சில நீண்டவை. கேளுங்கள்: sit, seat. sit என்ற சொல்லின் ஒலி குறுகியது. seat என்ற சொல்லின் ஒலி நீண்டது. இப்போது நீங்களும் சொல்லுங்கள்: hop, hope."
+    },
+    "show": "short: sit, hat, hop | long: seat, hate, hope"
+   }
+  ],
+  "example": {
+   "en": "Farhana is new in the class in Kandy. She says: Good morning. My name is Farhana. I am ten years old. I am from Matale. My hobby is drawing. I have two brothers. First she greets the class. Then she says her name, age and home town. Last she tells about her hobby and family. You can change the words and make your own.",
+   "si": "ෆර්හානා මහනුවර පාසලක පන්තියකට අලුතින් එනවා. ඇය මෙහෙම කියනවා: Good morning. My name is Farhana. I am ten years old. I am from Matale. My hobby is drawing. I have two brothers. මුලින් ම ඇය ආචාර කරනවා. ඊළඟට නම, වයස සහ ගම කියනවා. අන්තිමට විනෝදාංශයත් පවුලත් ගැන කියනවා. වචන වෙනස් කරලා ඔබටත් මෙහෙම හදන්න පුළුවන්.",
+   "ta": "பர்ஹானா கண்டியில் உள்ள ஒரு வகுப்பில் புதிதாகச் சேர்கிறார். அவர் இப்படிச் சொல்கிறார்: Good morning. My name is Farhana. I am ten years old. I am from Matale. My hobby is drawing. I have two brothers. முதலில் அவர் வணக்கம் சொல்கிறார். பிறகு பெயர், வயது, ஊர் ஆகியவற்றைச் சொல்கிறார். கடைசியில் பொழுதுபோக்கையும் குடும்பத்தையும் பற்றிச் சொல்கிறார். சொற்களை மாற்றி நீங்களும் இப்படிச் செய்யலாம்."
+  },
+  "checks": [
+   {
+    "question": {
+     "en": "Which word is missing? They ... my cousins. Is it am, is or are?",
+     "si": "හිස් තැනට එන්නේ කුමන වචනය ද? They ... my cousins. am, is, are යන ඒවායින් එකක් තෝරන්න.",
+     "ta": "விடுபட்ட சொல் எது? They ... my cousins. am, is, are இவற்றில் ஒன்றைத் தெரிவு செய்யுங்கள்."
+    },
+    "answer": {
+     "en": "Are. They are my cousins.",
+     "si": "are තමයි. They are my cousins.",
+     "ta": "are தான் சரி. They are my cousins."
+    },
+    "hint": {
+     "en": "They means more than one person. Which word goes with we, you and they?",
+     "si": "They කියන්නේ එක් කෙනෙකුට වඩා වැඩි පිරිසක්. we, you, they සමග එන වචනය මොකක් ද?",
+     "ta": "They என்பது ஒருவரைவிட அதிகமானவர்கள். we, you, they ஆகியவற்றுடன் வரும் சொல் எது?"
+    }
+   },
+   {
+    "question": {
+     "en": "Turn this into a question: He is a teacher.",
+     "si": "මේ වාක්‍යය ප්‍රශ්නයක් කරන්න: He is a teacher.",
+     "ta": "இந்த வாக்கியத்தைக் கேள்வியாக மாற்றுங்கள்: He is a teacher."
+    },
+    "answer": {
+     "en": "Is he a teacher?",
+     "si": "Is he a teacher? මුලට is ගන්න ඕනෑ.",
+     "ta": "Is he a teacher? முதலில் is வர வேண்டும்."
+    },
+    "hint": {
+     "en": "Which small word should move to the front?",
+     "si": "වාක්‍යයේ මුලට ගෙනෙන්න ඕනෑ පුංචි වචනය මොකක් ද?",
+     "ta": "முன்னால் வர வேண்டிய சிறிய சொல் எது?"
+    }
+   },
+   {
+    "question": {
+     "en": "Your friend says: Thank you for the pencil. What can you say back?",
+     "si": "යාළුවා Thank you for the pencil කියනවා. ඔබට දෙන්න පුළුවන් උත්තරය මොකක් ද?",
+     "ta": "உங்கள் நண்பர் Thank you for the pencil என்று சொல்கிறார். நீங்கள் என்ன பதில் சொல்லலாம்?"
+    },
+    "answer": {
+     "en": "You're welcome.",
+     "si": "You're welcome කියන්න පුළුවන්.",
+     "ta": "You're welcome என்று சொல்லலாம்."
+    },
+    "hint": {
+     "en": "Think of the kind answer we give when someone thanks us.",
+     "si": "කවුරුහරි ස්තුති කළ විට දෙන කාරුණික උත්තරය මතක් කරන්න.",
+     "ta": "ஒருவர் நன்றி சொல்லும்போது நாம் தரும் அன்பான பதிலை நினைத்துப் பாருங்கள்."
+    }
+   }
+  ],
+  "mistake": {
+   "en": "Many children say: I is ten. That is easy to fix. I always goes with am. Say: I am ten. Try it slowly three times.",
+   "si": "බොහෝ ළමයි I is ten කියනවා. ඒක හදාගන්න ලේසියි. මේ කාලයේ I සමග එන්නේ am. I am ten කියලා හෙමින් තුන් වරක් කියන්න.",
+   "ta": "பல பிள்ளைகள் I is ten என்று சொல்வார்கள். அதைத் திருத்துவது எளிது. நிகழ்காலத்தில் I உடன் am வரும். I am ten என்று மெதுவாக மூன்று முறை சொல்லுங்கள்."
+  },
+  "keywords": {
+   "en": [
+    "hello",
+    "greeting",
+    "introduce myself",
+    "my name is",
+    "am is are",
+    "be verbs",
+    "thank you",
+    "sorry",
+    "you're welcome",
+    "short and long vowels",
+    "how old are you"
+   ],
+   "si": [
+    "ආචාර කිරීම",
+    "මාව හඳුන්වා දෙන්න",
+    "මගේ නම ඉංග්‍රීසියෙන්",
+    "am is are",
+    "hello",
+    "thank you",
+    "i'm sorry",
+    "ස්තුති කිරීම",
+    "සමාව ගැනීම",
+    "කෙටි දිග ස්වර ශබ්ද"
+   ],
+   "ta": [
+    "வணக்கம் சொல்லுதல்",
+    "என்னை அறிமுகப்படுத்த",
+    "என் பெயர் ஆங்கிலத்தில்",
+    "am is are",
+    "hello",
+    "thank you",
+    "i'm sorry",
+    "நன்றி சொல்லுதல்",
+    "மன்னிப்புக் கேட்டல்",
+    "குறுகிய நீண்ட உயிர் ஒலி"
+   ]
+  }
+ },
+ {
+  "conceptId": "en6-leisure",
+  "goal": {
+   "en": "You will be able to say what people are doing now, like: She is reading.",
+   "si": "දැන් කවුරු මොනවා කරනවා ද කියා ඉංග්‍රීසියෙන් කියන්න ඔබට හැකි වේවි. උදාහරණයක්: She is reading.",
+   "ta": "இப்போது யார் என்ன செய்கிறார்கள் என்று ஆங்கிலத்தில் சொல்ல உங்களால் முடியும். உதாரணம்: She is reading."
+  },
+  "parts": [
+   {
+    "say": {
+     "en": "Look around you. What is happening right now? In English we use am, is or are, and then an action word with ing. Listen: I am listening. You are learning. The bird is singing.",
+     "si": "වටේ බලන්න. මේ මොහොතේ මොනවා ද වෙන්නේ? ඉංග්‍රීසියෙන් අපි am, is හෝ are යොදලා, ඊට පස්සේ ing සහිත ක්‍රියා පදය කියනවා. අහන්න: I am listening. You are learning. The bird is singing.",
+     "ta": "சுற்றிப் பாருங்கள். இந்த நேரத்தில் என்ன நடக்கிறது? ஆங்கிலத்தில் am, is அல்லது are ஐச் சொல்லி, அதன் பின் ing சேர்ந்த வினைச்சொல்லைச் சொல்கிறோம். கேளுங்கள்: I am listening. You are learning. The bird is singing."
+    },
+    "show": "am / is / are + action word + ing"
+   },
+   {
+    "say": {
+     "en": "Most words just add ing: play, playing. If the word ends in a silent e, drop the e: ride, riding. Some short words double the last letter: swim, swimming.",
+     "si": "බොහෝ වචනවලට ing එකතු කළා ම ඇති: play, playing. ශබ්ද නොවන e අකුරකින් ඉවර වුණොත් e අයින් කරන්න: ride, riding. සමහර කෙටි වචනවල අන්තිම අකුර දෙවරක් ලියනවා: swim, swimming.",
+     "ta": "பெரும்பாலான சொற்களுடன் ing ஐச் சேர்த்தால் போதும்: play, playing. ஒலிக்காத e இல் முடிந்தால் அந்த e ஐ நீக்குங்கள்: ride, riding. சில குறுகிய சொற்களில் கடைசி எழுத்தை இரண்டு முறை எழுதுகிறோம்: swim, swimming."
+    },
+    "show": "play - playing | ride - riding | swim - swimming"
+   },
+   {
+    "say": {
+     "en": "To say no, use not: He is not sleeping. To ask, use a question word first: What is he doing? Where are they playing? Who is singing?",
+     "si": "නැහැ කියන්න not යොදන්න: He is not sleeping. අහන්න නම් ප්‍රශ්න වචනය මුලින් කියන්න: What is he doing? Where are they playing? Who is singing?",
+     "ta": "இல்லை என்று சொல்ல not சேருங்கள்: He is not sleeping. கேட்க வேண்டுமானால் கேள்விச் சொல்லை முதலில் சொல்லுங்கள்: What is he doing? Where are they playing? Who is singing?"
+    },
+    "show": "He is not sleeping. | What is he doing? | Where are they playing?"
+   },
+   {
+    "say": {
+     "en": "Sometimes the words are mixed up. First find who. Then find am, is or are. Then the ing word. Then the rest. So we get: Amal is kicking a ball.",
+     "si": "සමහර වෙලාවට වචන අවුල් වෙලා තියෙනවා. මුලින් ම කවුද කියලා හොයන්න. ඊළඟට am, is හෝ are. ඊට පස්සේ ing වචනය. අන්තිමට ඉතිරි කොටස. එතකොට ලැබෙන්නේ: Amal is kicking a ball.",
+     "ta": "சில நேரங்களில் சொற்கள் கலந்து இருக்கும். முதலில் யார் என்று கண்டுபிடியுங்கள். பிறகு am, is அல்லது are. அதன் பின் ing சொல். கடைசியில் மீதிச் சொற்கள். அப்போது கிடைப்பது: Amal is kicking a ball."
+    },
+    "show": "kicking / is / Amal / a ball -> Amal is kicking a ball."
+   },
+   {
+    "say": {
+     "en": "Words also change with the place. At a sports meet you can cheer: Come on! Well done! At home you can offer: Shall I help you?",
+     "si": "තැන අනුවත් වචන වෙනස් වෙනවා. ක්‍රීඩා උත්සවයකදී දිරි දෙන්න පුළුවන්: Come on! Well done! ගෙදරදී උදව් දෙන්න අහන්න පුළුවන්: Shall I help you?",
+     "ta": "இடத்துக்கு ஏற்பவும் சொற்கள் மாறும். விளையாட்டுப் போட்டியில் உற்சாகப்படுத்தலாம்: Come on! Well done! வீட்டில் உதவி செய்யவா என்று கேட்கலாம்: Shall I help you?"
+    },
+    "show": "Come on! Well done! | Shall I help you?"
+   }
+  ],
+  "example": {
+   "en": "Look at a beach in Trincomalee on a holiday. Make one sentence for each person. Step one: who? Kavitha. Step two: is. Step three: making a sandcastle. Kavitha is making a sandcastle. Now two boys. They are more than one, so use are. The boys are flying a kite. Grandmother is resting under a tree.",
+   "si": "නිවාඩු දවසක ත්‍රිකුණාමලයේ වෙරළ හිතින් මවාගන්න. එක් එක් කෙනා ගැන වාක්‍යයක් හදමු. පළමු පියවර: කවුද? Kavitha. දෙවන පියවර: is. තෙවන පියවර: making a sandcastle. Kavitha is making a sandcastle. දැන් පිරිමි ළමයි දෙන්නෙක්. එක් කෙනෙකුට වඩා වැඩි නිසා are යොදන්න. The boys are flying a kite. Grandmother is resting under a tree.",
+   "ta": "விடுமுறை நாளில் திருகோணமலைக் கடற்கரையை மனதில் நினையுங்கள். ஒவ்வொருவரைப் பற்றியும் ஒரு வாக்கியம் அமைப்போம். முதல் படி: யார்? Kavitha. இரண்டாம் படி: is. மூன்றாம் படி: making a sandcastle. Kavitha is making a sandcastle. இப்போது இரண்டு சிறுவர்கள். ஒருவரைவிட அதிகம் என்பதால் are வரும். The boys are flying a kite. Grandmother is resting under a tree."
+  },
+  "checks": [
+   {
+    "question": {
+     "en": "Finish the sentence with the right form of read: My sister is ... a book.",
+     "si": "read වචනයේ නිවැරදි රූපය යොදා වාක්‍යය සම්පූර්ණ කරන්න: My sister is ... a book.",
+     "ta": "read என்ற சொல்லின் சரியான வடிவத்தைச் சேர்த்து வாக்கியத்தை முடியுங்கள்: My sister is ... a book."
+    },
+    "answer": {
+     "en": "My sister is reading a book.",
+     "si": "නිවැරදි වාක්‍යය: My sister is reading a book.",
+     "ta": "சரியான வாக்கியம்: My sister is reading a book."
+    },
+    "hint": {
+     "en": "It is happening now. Which three letters do we add to the action word?",
+     "si": "මේක වෙන්නේ දැන්. ක්‍රියා පදයට එකතු කරන අකුරු තුන මොනවා ද?",
+     "ta": "இது இப்போது நடக்கிறது. வினைச்சொல்லுடன் சேர்க்கும் மூன்று எழுத்துகள் எவை?"
+    }
+   },
+   {
+    "question": {
+     "en": "Put these words in order: are / the children / cricket / playing",
+     "si": "මේ වචන පිළිවෙළට තබන්න: are / the children / cricket / playing",
+     "ta": "இந்தச் சொற்களை ஒழுங்குபடுத்துங்கள்: are / the children / cricket / playing"
+    },
+    "answer": {
+     "en": "The children are playing cricket.",
+     "si": "නිවැරදි පිළිවෙළ: The children are playing cricket.",
+     "ta": "சரியான ஒழுங்கு: The children are playing cricket."
+    },
+    "hint": {
+     "en": "Start with who. Then look for the small word are.",
+     "si": "කවුද කියන කොටසින් පටන් ගන්න. ඊළඟට are හොයන්න.",
+     "ta": "யார் என்பதில் தொடங்குங்கள். பிறகு are என்ற சிறிய சொல்லைத் தேடுங்கள்."
+    }
+   },
+   {
+    "question": {
+     "en": "You want to know what Ravi is doing. What question will you ask?",
+     "si": "රවී දැන් මොනවා කරනවා ද කියලා දැනගන්න ඕනෑ. ඔබ ඉංග්‍රීසියෙන් අහන ප්‍රශ්නය මොකක් ද?",
+     "ta": "ரவி இப்போது என்ன செய்கிறார் என்று அறிய வேண்டும். ஆங்கிலத்தில் என்ன கேள்வி கேட்பீர்கள்?"
+    },
+    "answer": {
+     "en": "What is Ravi doing?",
+     "si": "What is Ravi doing? කියලා අහනවා.",
+     "ta": "What is Ravi doing? என்று கேட்கலாம்."
+    },
+    "hint": {
+     "en": "Begin with the question word what. Then use is.",
+     "si": "what කියන ප්‍රශ්න වචනයෙන් පටන් ගන්න. ඊළඟට is යොදන්න.",
+     "ta": "what என்ற கேள்விச் சொல்லில் தொடங்குங்கள். பிறகு is சேருங்கள்."
+    }
+   }
+  ],
+  "mistake": {
+   "en": "It is easy to forget the small word and say: He playing. Add is, and it is complete: He is playing. The small word and the ing word are a team.",
+   "si": "පුංචි වචනය අමතක වෙලා He playing කියන්න ලේසියි. is එකතු කළා ම වාක්‍යය සම්පූර්ණයි: He is playing. පුංචි වචනයයි ing වචනයයි එක කණ්ඩායමක්.",
+   "ta": "சிறிய சொல்லை மறந்து He playing என்று சொல்வது எளிது. is ஐச் சேர்த்தால் வாக்கியம் முழுமையாகும்: He is playing. சிறிய சொல்லும் ing சொல்லும் ஒரே குழு."
+  },
+  "keywords": {
+   "en": [
+    "leisure",
+    "present continuous",
+    "ing words",
+    "what are you doing",
+    "doing now",
+    "is playing",
+    "jumbled words",
+    "sports meet",
+    "describe a picture"
+   ],
+   "si": [
+    "වර්තමාන අඛණ්ඩ කාලය",
+    "present continuous",
+    "ing",
+    "දැන් කරන දේ",
+    "what are you doing",
+    "is playing",
+    "වචන පිළිවෙළ",
+    "පින්තූරයක් විස්තර කිරීම",
+    "ක්‍රීඩා උත්සවය"
+   ],
+   "ta": [
+    "நிகழ்காலத் தொடர்",
+    "present continuous",
+    "ing",
+    "இப்போது செய்வது",
+    "what are you doing",
+    "is playing",
+    "சொற்களை ஒழுங்குபடுத்தல்",
+    "படத்தை விவரித்தல்",
+    "விளையாட்டுப் போட்டி"
+   ]
+  }
+ },
+ {
+  "conceptId": "en6-where-is-everything",
+  "goal": {
+   "en": "You will be able to say where things are, follow simple directions, and make plural words.",
+   "si": "දේවල් තියෙන තැන කියන්නත්, සරල දිශා පිළිපදින්නත්, බහු වචන හදන්නත් ඔබට හැකි වේවි.",
+   "ta": "பொருள்கள் எங்கே உள்ளன என்று சொல்லவும், எளிய வழிகாட்டல்களைப் பின்பற்றவும், பன்மைச் சொற்களை அமைக்கவும் உங்களால் முடியும்."
+  },
+  "parts": [
+   {
+    "say": {
+     "en": "Let us find things. The ball is in the box. The book is on the table. The cat is under the chair. The bin is near the door. Between means in the middle of two things. In front of and behind are opposites.",
+     "si": "දේවල් හොයමු. The ball is in the box. The book is on the table. The cat is under the chair. The bin is near the door. between කියන්නේ දේවල් දෙකක් මැද. in front of කියන්නේ ඉදිරියෙන්. behind කියන්නේ පිටුපසින්.",
+     "ta": "பொருள்களைத் தேடுவோம். The ball is in the box. The book is on the table. The cat is under the chair. The bin is near the door. between என்றால் இரண்டு பொருள்களுக்கு நடுவில். in front of என்றால் முன்னால். behind என்றால் பின்னால்."
+    },
+    "show": "in | on | under | near | between | in front of | behind"
+   },
+   {
+    "say": {
+     "en": "To find a place, ask: Excuse me, where is the library? Listen for these words: go straight, turn left, turn right, next to. Then say: Thank you.",
+     "si": "තැනක් හොයාගන්න මෙහෙම අහන්න: Excuse me, where is the library? මේ වචනවලට සවන් දෙන්න: go straight කියන්නේ කෙළින් යන්න. turn left කියන්නේ වමට හැරෙන්න. turn right කියන්නේ දකුණට හැරෙන්න. next to කියන්නේ ළඟින් ම. ඊට පස්සේ Thank you කියන්න.",
+     "ta": "ஓர் இடத்தைக் கண்டுபிடிக்க இப்படிக் கேளுங்கள்: Excuse me, where is the library? இந்தச் சொற்களைக் கவனியுங்கள்: go straight என்றால் நேராகப் போங்கள். turn left என்றால் இடப்பக்கம் திரும்புங்கள். turn right என்றால் வலப்பக்கம் திரும்புங்கள். next to என்றால் அருகில். பிறகு Thank you என்று சொல்லுங்கள்."
+    },
+    "show": "Where is the library? | Go straight. Turn left. It is next to the bank."
+   },
+   {
+    "say": {
+     "en": "When you make something from pictures, go one step at a time. Look at the picture. Read the action word: take, fold, cut, open. Do it. Then go to the next picture.",
+     "si": "පින්තූර බලාගෙන යමක් හදන විට එක පියවරකට එක පියවරක් යන්න. පින්තූරය බලන්න. ක්‍රියා පදය කියවන්න: take, fold, cut, open. ඒක කරන්න. ඊට පස්සේ ඊළඟ පින්තූරයට යන්න.",
+     "ta": "படங்களைப் பார்த்து ஒன்றைச் செய்யும்போது ஒவ்வொரு படியாகச் செல்லுங்கள். படத்தைப் பாருங்கள். வினைச்சொல்லை வாசியுங்கள்: take, fold, cut, open. அதைச் செய்யுங்கள். பிறகு அடுத்த படத்துக்குச் செல்லுங்கள்."
+    },
+    "show": "1 Take. 2 Fold. 3 Cut. 4 Open."
+   },
+   {
+    "say": {
+     "en": "One cup, two cups. For more than one, we usually add s. After s, sh, ch or x, we add es: buses, brushes, boxes. A consonant and y changes to ies: baby, babies. Some words with f or fe change to ves: knife, knives.",
+     "si": "one cup, two cups. එකකට වඩා තියෙන විට සාමාන්‍යයෙන් s එකතු කරනවා. s, sh, ch, x අකුරුවලින් ඉවර වුණොත් es එකතු කරනවා: buses, brushes, boxes. ව්‍යඤ්ජනයකට පස්සේ y ආවොත් ies වෙනවා: baby, babies. f හෝ fe තියෙන සමහර වචන ves වෙනවා: knife, knives.",
+     "ta": "one cup, two cups. ஒன்றைவிட அதிகமாக இருந்தால் பொதுவாக s சேர்க்கிறோம். s, sh, ch, x இல் முடிந்தால் es சேர்க்கிறோம்: buses, brushes, boxes. மெய்யெழுத்துக்குப் பின் y வந்தால் ies ஆகும்: baby, babies. f அல்லது fe இல் முடியும் சில சொற்கள் ves ஆகும்: knife, knives."
+    },
+    "show": "cup - cups | bus - buses | baby - babies | knife - knives"
+   },
+   {
+    "say": {
+     "en": "A few words do not follow the rule. One child, two children. One man, two men. One foot, two feet. One mouse, two mice. Learn these like a little song.",
+     "si": "වචන කිහිපයක් මේ රීතියට අනුව වෙනස් වෙන්නේ නැහැ. one child, two children. one man, two men. one foot, two feet. one mouse, two mice. මේවා පුංචි සිංදුවක් වගේ පාඩම් කරන්න.",
+     "ta": "சில சொற்கள் இந்த விதியைப் பின்பற்றுவதில்லை. one child, two children. one man, two men. one foot, two feet. one mouse, two mice. இவற்றை ஒரு சிறிய பாடல் போலக் கற்றுக்கொள்ளுங்கள்."
+    },
+    "show": "child - children | man - men | foot - feet | mouse - mice"
+   }
+  ],
+  "example": {
+   "en": "Sivakumar cannot find his water bottle at home in Batticaloa. His sister helps. Is it on the table? No. Is it under the chair? No. Is it behind the door? Yes! The bottle is behind the door. Then he wants to visit the shop. She says: Go straight. Turn right at the temple. The shop is between the bank and the school.",
+   "si": "මඩකලපුවේ ගෙදරදී සිවකුමාර්ට වතුර බෝතලය හොයාගන්න බැහැ. නංගී උදව් කරනවා. Is it on the table? No. Is it under the chair? No. Is it behind the door? Yes! The bottle is behind the door. ඊට පස්සේ ඔහුට කඩේට යන්න ඕනෑ. නංගී කියනවා: Go straight. Turn right at the temple. The shop is between the bank and the school. ඒ කියන්නේ කඩේ තියෙන්නේ බැංකුවයි පාසලයි අතර.",
+   "ta": "மட்டக்களப்பில் உள்ள வீட்டில் சிவகுமாரால் தண்ணீர்ப் போத்தலைக் கண்டுபிடிக்க முடியவில்லை. தங்கை உதவுகிறார். Is it on the table? No. Is it under the chair? No. Is it behind the door? Yes! The bottle is behind the door. பிறகு அவர் கடைக்குப் போக வேண்டும். தங்கை சொல்கிறார்: Go straight. Turn right at the temple. The shop is between the bank and the school. அதாவது கடை வங்கிக்கும் பாடசாலைக்கும் நடுவில் உள்ளது."
+  },
+  "checks": [
+   {
+    "question": {
+     "en": "The shoes are below the bed. Which word fits: The shoes are ... the bed?",
+     "si": "සපත්තු තියෙන්නේ ඇඳ යට. හිස් තැනට ගැළපෙන වචනය මොකක් ද? The shoes are ... the bed.",
+     "ta": "காலணிகள் கட்டிலுக்குக் கீழே உள்ளன. பொருத்தமான சொல் எது? The shoes are ... the bed."
+    },
+    "answer": {
+     "en": "Under. The shoes are under the bed.",
+     "si": "under තමයි. The shoes are under the bed.",
+     "ta": "under தான் சரி. The shoes are under the bed."
+    },
+    "hint": {
+     "en": "Think of the cat and the chair in our lesson.",
+     "si": "පාඩමේ හිටපු පූසයි පුටුවයි මතක් කරන්න.",
+     "ta": "பாடத்தில் வந்த பூனையையும் கதிரையையும் நினைத்துப் பாருங்கள்."
+    }
+   },
+   {
+    "question": {
+     "en": "What is the plural of brush?",
+     "si": "brush වචනයේ බහු වචනය මොකක් ද?",
+     "ta": "brush என்ற சொல்லின் பன்மை என்ன?"
+    },
+    "answer": {
+     "en": "Brushes. The word ends in sh, so we add es.",
+     "si": "brushes. වචනය sh වලින් ඉවර වෙන නිසා es එකතු කරනවා.",
+     "ta": "brushes. சொல் sh இல் முடிவதால் es சேர்க்கிறோம்."
+    },
+    "hint": {
+     "en": "Look at the last two letters. Do we add s or es after them?",
+     "si": "අන්තිම අකුරු දෙක බලන්න. ඒවාට පස්සේ එන්නේ s ද, es ද?",
+     "ta": "கடைசி இரண்டு எழுத்துகளைப் பாருங்கள். அவற்றுக்குப் பின் s வருமா, es வருமா?"
+    }
+   },
+   {
+    "question": {
+     "en": "One child is here. Now four more come. We have five ... ?",
+     "si": "one child. තව හතර දෙනෙක් එනවා. දැන් අපට ඉන්නේ five ... ?",
+     "ta": "one child. இன்னும் நான்கு பேர் வருகிறார்கள். இப்போது five ... ?"
+    },
+    "answer": {
+     "en": "Five children.",
+     "si": "five children තමයි නිවැරදි.",
+     "ta": "five children என்பதே சரி."
+    },
+    "hint": {
+     "en": "This word does not take s. It gets a longer ending.",
+     "si": "මේ වචනයට s එන්නේ නැහැ. වෙනත් දිග අවසානයක් එනවා.",
+     "ta": "இந்தச் சொல்லுக்கு s வராது. வேறொரு நீண்ட முடிவு வரும்."
+    }
+   }
+  ],
+  "mistake": {
+   "en": "Children often say childs or mouses, because s works so often. Good thinking! But these are special words: children and mice.",
+   "si": "s බොහෝ විට හරි යන නිසා ළමයි childs, mouses කියනවා. ඒක හොඳ හිතීමක්! ඒත් මේවා විශේෂ වචන: children සහ mice.",
+   "ta": "s பெரும்பாலும் சரியாக இருப்பதால் பிள்ளைகள் childs, mouses என்று சொல்வார்கள். நல்ல சிந்தனை! ஆனால் இவை சிறப்புச் சொற்கள்: children, mice."
+  },
+  "keywords": {
+   "en": [
+    "where is",
+    "prepositions",
+    "in on under",
+    "between",
+    "behind",
+    "in front of",
+    "directions",
+    "turn left",
+    "turn right",
+    "plural",
+    "plurals",
+    "children mice feet"
+   ],
+   "si": [
+    "තැන කියන වචන",
+    "in on under",
+    "between",
+    "behind",
+    "දිශා",
+    "වමට හැරෙන්න",
+    "පාර අහන්න",
+    "බහු වචන ඉංග්‍රීසි",
+    "plural",
+    "where is"
+   ],
+   "ta": [
+    "இடத்தைச் சொல்லும் சொற்கள்",
+    "in on under",
+    "between",
+    "behind",
+    "வழி கேட்டல்",
+    "இடப்பக்கம் வலப்பக்கம்",
+    "ஆங்கிலப் பன்மை",
+    "plural",
+    "where is"
+   ]
+  }
+ },
+ {
+  "conceptId": "en6-what-can-you-see",
+  "goal": {
+   "en": "You will be able to use this, that, these, those, a, an and some, and describe things clearly.",
+   "si": "this, that, these, those, a, an, some නිවැරදිව යොදා දේවල් පැහැදිලිව විස්තර කරන්න ඔබට හැකි වේවි.",
+   "ta": "this, that, these, those, a, an, some ஆகியவற்றைச் சரியாகப் பயன்படுத்திப் பொருள்களைத் தெளிவாக விவரிக்க உங்களால் முடியும்."
+  },
+  "parts": [
+   {
+    "say": {
+     "en": "Hold up one pen near you. Say: this pen. Hold up two: these pens. Now point far away to one tree. Say: that tree. Point to many trees: those trees.",
+     "si": "ඔබ ළඟ තියෙන පෑනක් උස්සන්න. this pen කියන්න. පෑන් දෙකක් උස්සන්න. these pens කියන්න. දැන් දුර තියෙන එක ගහක් පෙන්වන්න. that tree කියන්න. දුර තියෙන ගස් ගොඩක් පෙන්වන්න. those trees කියන්න.",
+     "ta": "அருகில் உள்ள ஒரு பேனையைத் தூக்குங்கள். this pen என்று சொல்லுங்கள். இரண்டைத் தூக்குங்கள். these pens என்று சொல்லுங்கள். இப்போது தூரத்தில் உள்ள ஒரு மரத்தைக் காட்டுங்கள். that tree என்று சொல்லுங்கள். தூரத்தில் உள்ள பல மரங்களைக் காட்டுங்கள். those trees என்று சொல்லுங்கள்."
+    },
+    "show": "near: this pen, these pens | far: that tree, those trees"
+   },
+   {
+    "say": {
+     "en": "Use a or an for one thing. Say a before most sounds: a mango. Say an before a vowel sound: an orange, an egg. Use some when you do not give an exact number: some books, some rice.",
+     "si": "එක දෙයකට a හෝ an යොදනවා. බොහෝ ශබ්දවලට කලින් a එනවා: a mango. ස්වර ශබ්දයකට කලින් an එනවා: an orange, an egg. හරි ගණන නොකියන විට some යොදනවා: some books, some rice.",
+     "ta": "ஒரு பொருளுக்கு a அல்லது an பயன்படுத்துகிறோம். பெரும்பாலான ஒலிகளுக்கு முன் a வரும்: a mango. உயிர் ஒலிக்கு முன் an வரும்: an orange, an egg. சரியான எண்ணிக்கையைச் சொல்லாதபோது some பயன்படுத்துகிறோம்: some books, some rice."
+    },
+    "show": "a mango | an orange | some rice, some books"
+   },
+   {
+    "say": {
+     "en": "Describing words make a picture in our mind. They tell colour, size, quality or where a thing comes from. Listen: a big blue bag. A beautiful Sri Lankan mask. The describing words come before the thing.",
+     "si": "විස්තර කරන වචනවලින් හිතේ පින්තූරයක් මැවෙනවා. ඒවායින් පාට, ප්‍රමාණය, ස්වභාවය හෝ එන රට කියනවා. අහන්න: a big blue bag. a beautiful Sri Lankan mask. විස්තර කරන වචන එන්නේ දෙයේ නමට කලින්.",
+     "ta": "விவரிக்கும் சொற்கள் மனதில் ஒரு படத்தை உருவாக்கும். அவை நிறம், அளவு, தன்மை அல்லது எந்த நாட்டைச் சேர்ந்தது என்பதைச் சொல்லும். கேளுங்கள்: a big blue bag. a beautiful Sri Lankan mask. விவரிக்கும் சொற்கள் பொருளின் பெயருக்கு முன் வரும்."
+    },
+    "show": "a big blue bag | a beautiful Sri Lankan mask"
+   },
+   {
+    "say": {
+     "en": "To compare two pictures, look at one thing at a time. Say: In picture A there is a red cup, but in picture B there is a green cup. The word but shows the difference.",
+     "si": "පින්තූර දෙකක් සසඳන විට වරකට එක දෙයක් බලන්න. මෙහෙම කියන්න: In picture A there is a red cup, but in picture B there is a green cup. but වචනයෙන් වෙනස පෙන්වනවා.",
+     "ta": "இரண்டு படங்களை ஒப்பிடும்போது ஒரு நேரத்தில் ஒரு பொருளைப் பாருங்கள். இப்படிச் சொல்லுங்கள்: In picture A there is a red cup, but in picture B there is a green cup. but என்ற சொல் வேறுபாட்டைக் காட்டுகிறது."
+    },
+    "show": "Picture A: There is a red cup. | Picture B: There is a green cup."
+   },
+   {
+    "say": {
+     "en": "When you listen for details, do not try to catch every word. First read the question. Does it ask how many? Listen for a number. Does it ask what colour? Listen for a colour.",
+     "si": "විස්තර හොයාගන්න සවන් දෙන විට හැම වචනයක් ම අල්ලගන්න හදන්න එපා. මුලින් ම ප්‍රශ්නය කියවන්න. කීයක් ද කියලා අහනවා නම් ගණනක් අහගන්න. පාට අහනවා නම් පාටක් අහගන්න.",
+     "ta": "விவரங்களுக்காகக் கேட்கும்போது ஒவ்வொரு சொல்லையும் பிடிக்க முயல வேண்டாம். முதலில் கேள்வியை வாசியுங்கள். எத்தனை என்று கேட்டால் ஓர் எண்ணைக் கவனியுங்கள். நிறம் கேட்டால் ஒரு நிறத்தைக் கவனியுங்கள்."
+    },
+    "show": "Listen for: What? How many? What colour? Where?"
+   }
+  ],
+  "example": {
+   "en": "Zainab describes her grandmother's kitchen in Galle. She touches a pot near her: This is a clay pot. She points to baskets far away: Those are big baskets. On the table there is an egg, a knife and some rice. She says an egg because egg starts with a vowel sound. She says some rice because we do not count rice one by one.",
+   "si": "සෙයිනබ් ගාල්ලේ ආච්චිගේ කුස්සිය විස්තර කරනවා. ළඟ තියෙන හට්ටියක් අල්ලලා කියනවා: This is a clay pot. දුර තියෙන කූඩ පෙන්වලා කියනවා: Those are big baskets. මේසය උඩ තියෙන්නේ an egg, a knife සහ some rice. egg වචනය ස්වර ශබ්දයකින් පටන් ගන්න නිසා an egg කියනවා. හාල් එකින් එක ගණන් කරන්නේ නැති නිසා some rice කියනවා.",
+   "ta": "செய்னப் காலியில் உள்ள பாட்டியின் சமையலறையை விவரிக்கிறார். அருகில் உள்ள பானையைத் தொட்டுச் சொல்கிறார்: This is a clay pot. தூரத்தில் உள்ள கூடைகளைக் காட்டிச் சொல்கிறார்: Those are big baskets. மேசையில் an egg, a knife, some rice உள்ளன. egg உயிர் ஒலியில் தொடங்குவதால் an egg என்கிறார். அரிசியை ஒவ்வொன்றாக எண்ணுவதில்லை என்பதால் some rice என்கிறார்."
+  },
+  "checks": [
+   {
+    "question": {
+     "en": "You point to many stars far away. Do you say this, that, these or those stars?",
+     "si": "ඔබ ඈත තියෙන තරු ගොඩක් පෙන්වනවා. this, that, these, those යන ඒවායින් stars සමග යොදන්නේ මොකක් ද?",
+     "ta": "தூரத்தில் உள்ள பல நட்சத்திரங்களைக் காட்டுகிறீர்கள். this, that, these, those இவற்றில் stars உடன் எது வரும்?"
+    },
+    "answer": {
+     "en": "Those stars.",
+     "si": "those stars කියනවා.",
+     "ta": "those stars என்று சொல்கிறோம்."
+    },
+    "hint": {
+     "en": "There are many, and they are far. Which word is for far and many?",
+     "si": "ඒවා ගොඩක්, ඒ වගේ ම දුරයි. දුර තියෙන දේවල් ගොඩකට එන වචනය මොකක් ද?",
+     "ta": "அவை பல, தூரத்திலும் உள்ளன. தூரத்தில் உள்ள பல பொருள்களுக்கு வரும் சொல் எது?"
+    }
+   },
+   {
+    "question": {
+     "en": "Is it a umbrella or an umbrella?",
+     "si": "a umbrella ද, an umbrella ද නිවැරදි?",
+     "ta": "a umbrella சரியா, an umbrella சரியா?"
+    },
+    "answer": {
+     "en": "An umbrella, because it starts with a vowel sound.",
+     "si": "an umbrella. ඒ ස්වර ශබ්දයකින් පටන් ගන්න නිසා.",
+     "ta": "an umbrella. ஏனெனில் அது உயிர் ஒலியில் தொடங்குகிறது."
+    },
+    "hint": {
+     "en": "Say the first sound of umbrella slowly. Is it a vowel sound?",
+     "si": "umbrella වචනයේ මුල් ශබ්දය හෙමින් කියන්න. ඒක ස්වර ශබ්දයක් ද?",
+     "ta": "umbrella என்ற சொல்லின் முதல் ஒலியை மெதுவாகச் சொல்லுங்கள். அது உயிர் ஒலியா?"
+    }
+   }
+  ],
+  "mistake": {
+   "en": "Some children say this books. This is for one thing. For two or more near you, say these books. Check: one or many?",
+   "si": "සමහර ළමයි this books කියනවා. this එන්නේ එක දෙයකට. ළඟ දේවල් දෙකක් හෝ වැඩි නම් these books කියන්න. එකක් ද ගොඩක් ද කියලා බලන්න.",
+   "ta": "சில பிள்ளைகள் this books என்று சொல்வார்கள். this ஒரு பொருளுக்கு மட்டும். அருகில் இரண்டு அல்லது அதற்கு மேல் இருந்தால் these books என்று சொல்லுங்கள். ஒன்றா, பலவா என்று பாருங்கள்."
+  },
+  "keywords": {
+   "en": [
+    "this that these those",
+    "determiners",
+    "a an some",
+    "adjectives",
+    "describing words",
+    "colour size",
+    "spot the difference",
+    "compare pictures",
+    "an egg"
+   ],
+   "si": [
+    "this that these those",
+    "a an some",
+    "විස්තර කරන වචන ඉංග්‍රීසි",
+    "adjectives",
+    "පාට ප්‍රමාණය",
+    "වෙනස හොයන්න",
+    "පින්තූර දෙකක් සැසඳීම",
+    "මේ අර ඉංග්‍රීසියෙන්"
+   ],
+   "ta": [
+    "this that these those",
+    "a an some",
+    "விவரிக்கும் சொற்கள்",
+    "adjectives",
+    "நிறம் அளவு",
+    "வேறுபாடு கண்டுபிடி",
+    "படங்களை ஒப்பிடுதல்",
+    "இது அது ஆங்கிலத்தில்"
+   ]
+  }
+ }
+]
