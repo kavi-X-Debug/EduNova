@@ -1,0 +1,269 @@
+# lesson#check | R = a right answer, X = not a right answer | what children write, split by ;
+m6-circles#0|R|bangle;the bangle because its round;bangel;a bangle;වළල්ල;the bangle not the matchbox
+m6-circles#0|X|matchbox;set square;the matchbox because it is round;not the bangle;matchbox or bangle
+m6-circles#1|R|on;on the line;on the circle;its on it
+m6-circles#1|X|inside;outside;not on;in the middle;inside the circle
+m6-place-value#0|R|600;six hundred;6 hundreds;hundreds
+m6-place-value#0|X|6;60;6000;tens;the 6 is in the tens place
+m6-place-value#1|R|12005300;12,005,300;12 005 300;12.005.300
+m6-place-value#1|X|1205300;12 5 300;120005300;12 500 300
+m6-whole-number-operations#1|R|23;23 boxes;twenty three;345/15=23;345 ÷ 15 = 23;she fills 23
+m6-whole-number-operations#1|X|22;24 boxes;23 or 24;330;twenty tree hundred;15 boxes
+m6-whole-number-operations#2|R|615;rs 615;615/=;615 rupees;1000 - 385 = 615;six hundred and fifteen
+m6-whole-number-operations#2|X|625;1385;1000-385;715 rupees
+m6-time#0|R|20:50;20.50;2050;twenty fifty;20 50;20:50 h
+m6-time#0|X|8:50;22:50;20:05;8:50 pm;21:50
+m6-time#1|R|1 hour 45 minutes;1h 45min;105 minutes;an hour and 45 minutes;1 and three quarter hours;one hour fourty five minutes;1:45
+m6-time#1|X|2 hours 15 minutes;1 hour;45 minutes;1.45 hours;1 hour 15 minutes;2 hours
+m6-time#2|R|4 hours 20 minutes;4 h 20 min;260 minutes;4:20
+m6-time#2|X|3 hours 80 minutes;4 hours 10 minutes;3 hours 20 min;3h 80m
+m6-number-line#0|R|-3;minus 3;minus three;-3 is bigger;-3 is greater than -7;negative 3
+m6-number-line#0|X|-7;minus 7;-7 because 7 is bigger;3;7
+m6-number-line#1|R|-6 -1 0 2;-6,-1,0,2;minus 6, minus 1, 0, 2;-6 < -1 < 0 < 2
+m6-number-line#1|X|2 0 -1 -6;-1,-6,0,2;0 -1 2 -6;0,1,2,6
+m6-number-line#2|R|-4;-3;minus 4;-3 and -4
+m6-number-line#2|X|-5;-2;-6;3;4;0
+m6-estimation-rounding#0|R|60;about 60;60 books;5 x 12 = 60
+m6-estimation-rounding#0|X|17;50 books;about 70
+m6-estimation-rounding#2|R|70;seventy
+m6-estimation-rounding#2|X|60;65;66
+m6-angles#0|R|obtuse;obtuse angle;abtuse;obtuse angel;මහා කෝණය;විරිකෝණය;விரிகோணம்
+m6-angles#0|X|acute;reflex;not obtuse;acute or obtuse;සුළු කෝණය;right angle;கூர்ங்கோணம்
+m6-angles#1|R|2;two;two right angles;දෙකක්;இரண்டு
+m6-angles#1|X|1;3;180;4;three;90
+m6-angles#2|R|acute;a cute;acute angle
+m6-angles#2|X|obtuse;reflex;obtuse because it opens;right
+m6-directions#0|R|south;the south;දකුණ;தெற்கு
+m6-directions#0|X|north;east;west;southeast;උතුර
+m6-directions#1|R|north east;northeast;north-east;NE;ඊසාන
+m6-directions#1|X|south west;north;north west;southeast;east
+m6-directions#2|R|horizontal;horizontle;තිරස්
+m6-directions#2|X|vertical;virtical;not horizontal
+m6-fractions#0|R|6/9;six ninths;6 over 9;six nines
+m6-fractions#0|X|2/9;4/6;3/9;2/3;6/3
+m6-fractions#1|R|1/5;one fifth;one fifth is bigger;1/5 because 5 is smaller;1/5 > 1/8
+m6-fractions#1|X|1/8;one eighth;1/8 > 1/5;1/8 because 8 is more than 5;the same;5
+m6-fractions#2|R|2/3;two thirds;4/6 = 2/3;4/6 so 2/3;3/6 + 1/6 = 4/6 = 2/3
+m6-fractions#2|X|4/6;2/8;2/6;1/3;3/6;1/6;2;3
+m6-selection#0|R|flowers;all are flowers;they are flowers;මල්;they are all flower
+m6-selection#0|X|plants;they are red;trees;fruits;vegetables
+m6-factors-multiples#0|R|1 2 4 7 14 28;1,2,4,7,14,28;28,14,7,4,2,1;1 and 28, 2 and 14, 4 and 7
+m6-factors-multiples#0|X|2,4,7,14;1,2,4,6,7,14,28;28,56,84;1,28;1 2 4 7 14
+m6-factors-multiples#1|R|yes;yes because 8x12=96;yes 12 times;ඔව්;ஆம்;yes it is
+m6-factors-multiples#1|X|no;no because 9 and 6;නැහැ;not;no it isn't
+m6-factors-multiples#2|R|90;90 because it ends in 0;ninety
+m6-factors-multiples#2|X|45;72;45 and 90;72 or 90;not 90
+m6-rectilinear-figures#0|R|square;a square;sqare;සමචතුරස්‍රය;சதுரம்
+m6-rectilinear-figures#0|X|rectangle;rhombus;cube;triangle;parallelogram
+m6-rectilinear-figures#1|R|parallelogram;paralelogram;parallelagram
+m6-rectilinear-figures#1|X|rectangle;square;trapezium;triangle
+m6-rectilinear-figures#2|R|3;3 and 3;3 sides 3 angles;three sides and three angles
+m6-rectilinear-figures#2|X|4;3 and 4;3 sides and 2 angles;4 sides and 4 angles
+m6-decimals#0|R|priya;Priya jumps further;priya because 2.9 is bigger;2.9
+m6-decimals#0|X|nethmi;Nethmi because 85 is bigger than 9;2.85;both;nethmi not priya
+m6-decimals#1|R|6.95;6 point 9 5;6 point 95;six point nine five
+m6-decimals#1|X|6.41;4.81;6.59;69.5;695;2.81
+m6-number-types-patterns#0|R|even;its even;82 so even;ඉරට්ට;even because odd plus odd is even
+m6-number-types-patterns#0|X|odd;odd because 47 is odd;ඔත්තේ;82;not even
+m6-number-types-patterns#1|R|no because 3x5=15;no it has 4 factors;no, 15 divides by 3 and 5;no 1,3,5,15
+m6-number-types-patterns#1|X|yes;yes because it is odd;no because it is even;yes only 1 and 15
+m6-number-types-patterns#2|R|25 36;25, 36;25 and 36;twenty five and thirty six
+m6-number-types-patterns#2|X|20 25;25 35;25;24 and 35;36 25
+m6-length#0|R|520;520cm;520 cm;five hundred and twenty;520 centimeters
+m6-length#0|X|5020;502;52;520 m;5.2 m;25
+m6-length#1|R|km;kilometers;kilometre;kilo meters;කිලෝමීටර;கிலோமீற்றர்
+m6-length#1|X|m;cm;metres;kg;centimetres;kilograms
+m6-length#2|R|23;23 cm;6+8+9=23;23 centimetre
+m6-length#2|X|432;22;24cm;23 m;17
+m6-liquid-measurements#0|R|4050;4050 ml;4050ml;four thousand and fifty
+m6-liquid-measurements#0|X|450;4500ml;4005;54;4050 l
+m6-liquid-measurements#1|R|1 l 350 ml;1350 ml;1350;1 litre 350 millilitres;1.35 l;1.35 litres
+m6-liquid-measurements#1|X|1450 ml;2650 ml;1 litre;350 ml;1 l 450 ml
+m6-liquid-measurements#2|R|900;900 ml;0.9 l;about 900ml
+m6-liquid-measurements#2|X|156 ml;600 ml;90 ml;1 litre
+m6-solids#0|R|4 triangles;4 faces triangles;4, triangle;four equal triangles;4 and they are triangles
+m6-solids#0|X|4;3;6 squares;4 squares;5 triangles
+m6-solids#1|R|12;twelve;12 edges
+m6-solids#1|X|6;8;12 or 8;24
+m6-solids#2|R|no;nope;no you cant;නැහැ
+m6-solids#2|X|yes;yes you can;yes because 6 squares
+m6-algebraic-symbols#0|R|known term;known;a known term because it is 24
+m6-algebraic-symbols#0|X|variable;unknown constant;unknown;not known
+m6-algebraic-symbols#1|R|variable;a variable;varible;විචල්‍යයක්
+m6-algebraic-symbols#1|X|known term;unknown constant;constant;not a variable;number
+m6-algebraic-expressions#0|R|m+100;m + 100;100 + m;m plus 100;m plus one hundred
+m6-algebraic-expressions#0|X|100m;m-100;m x 100;100;m+10;n+100
+m6-algebraic-expressions#1|R|25;40-15=25;twenty five
+m6-algebraic-expressions#1|X|55;40-k;35;15;40
+m6-mass#0|R|grams;g;gram;gramme;ග්‍රෑම්;கிராம்
+m6-mass#0|X|kg;kilograms;ml;litres;kilos;ton
+m6-mass#1|R|2075;2075 g;2075 grams;two thousand and seventy five
+m6-mass#1|X|275;2750 g;2075 kg;20075;77
+m6-mass#2|R|2 kg 650 g;2650 g;2.65 kg;2650;2kg 650g
+m6-mass#2|X|3 kg 650 g;2 kg 350 g;5 kg 350 g;2 kg;3350
+m6-ratio#0|R|2:3;2 to 3;two to three;2 : 3
+m6-ratio#0|X|3:2;10:15;1:5;4:6;2;5
+m6-ratio#1|R|4:3;4 to 3
+m6-ratio#1|X|3:4;16:12;8:6;12:16;4
+m6-ratio#2|R|240;Rs 240;240 rupees;3 cost 240;80 x 3 = 240
+m6-ratio#2|X|80;133;1200;80 rupees;400;250
+m6-data-collection#0|R|17;seventeen;15+2=17
+m6-data-collection#0|X|5;32;15;14;18
+m6-data-collection#1|R|7;seven;7 pictures;35/5=7
+m6-data-collection#1|X|5;35;30;175;6
+m6-data-interpretation#0|R|8;8 days;14-6=8;8 more
+m6-data-interpretation#0|X|5;20;14;6;3
+m6-data-interpretation#1|R|27;27 children;24+3=27;24 and 3 so 27
+m6-data-interpretation#1|X|24;4.5;28;30;24 and a half
+m6-indices#0|R|base 7 index 2;7 is the base and 2 is the index;the base is 7 and index is 2
+m6-indices#0|X|base 2 index 7;2 is the base;7 is the index and 2 is the base;49;14
+m6-indices#1|R|1000;10x10x10=1000;one thousand
+m6-indices#1|X|30;103;100;10000;13
+m6-indices#2|R|2^6;2 to the power 6;6;two to the power six;2 power 6
+m6-indices#2|X|2^5;32;6^2;2 to the power 5;8^2;2x32;5
+m6-area#0|R|14;14 square cm;14 cm2;7x2=14;14 sq cm;14cm²
+m6-area#0|X|9;18;18 cm;14 cm;14 m;9 square cm
+s6-living-characteristics#0|R|no because it doesnt grow;no it does not breathe or grow;no the wind moves it
+s6-living-characteristics#0|X|yes;yes because it moves;yes it can fly;no because it is alive
+s6-living-characteristics#1|R|respiration;resperation;ශ්වසනය;சுவாசம்
+s6-living-characteristics#1|X|photosynthesis;digestion;eating;breathing;reproduction;excretion
+s6-living-characteristics#2|R|response;responce;responding
+s6-living-characteristics#2|X|growth;movement;reproduction;respiration
+s6-classifying-organisms#0|R|because they are too small;they are very small;too small to see;cos they r so small
+s6-classifying-organisms#0|X|they are big;because they move fast;they are not small;they live in water
+s6-things-around-us#0|R|matter;matter because it takes space;matter it has mass
+s6-things-around-us#0|X|energy;energy because it moves;not matter;both
+s6-things-around-us#1|R|shape;its shape;only shape;හැඩය
+s6-things-around-us#1|X|volume;the volume;both;volume not shape;nothing
+s6-things-around-us#2|R|ductile;ductility;ductlie;its ductile
+s6-things-around-us#2|X|malleable;shiny;hard;not ductile;conductor
+s6-water-resource#0|R|solid liquid gas;ice water vapour;ice, water and steam;solid, liquid and gas
+s6-water-resource#0|X|solid liquid;ice water;rain river sea;hot cold warm
+s6-water-resource#1|R|brackish;brackish water;brakish water
+s6-water-resource#1|X|fresh water;sea water;salt water;ground water;pure water
+s6-light-vision#0|R|light and eyes;eyes and light;our eyes and light
+s6-light-vision#0|X|light;eyes;a torch and a mirror;light and glass
+s6-light-vision#1|R|translucent;translucent because some light goes through;transluscent
+s6-light-vision#1|X|transparent;opaque;opaque because we cant see
+s6-sound-hearing#0|R|vibrate;vibration;it must vibrate;something vibrates;කම්පනය
+s6-sound-hearing#0|X|it must be loud;move;light;hit;nothing
+s6-sound-hearing#1|R|thunder and koel;koel and thunder;thunder, koel calling
+s6-sound-hearing#1|X|thunder;train horn;phone ringing and thunder;thunder koel and train horn;koel
+s6-sound-hearing#2|R|air;the air;the air inside;air inside it
+s6-sound-hearing#2|X|the flute;wood;the holes;strings;the outside;fingers
+s6-magnets#0|R|iron nail;the nail;the iron nail;nail
+s6-magnets#0|X|copper wire;aluminium foil;rubber band;iron nail and copper wire;all;not the iron nail
+s6-magnets#1|R|like poles;same poles;they are the same;both north;north and north
+s6-magnets#1|X|opposite poles;different;unlike poles;north and south;one north one south
+s6-magnets#2|R|no because magnets also pull steel;no we need repulsion;no it can be just steel
+s6-magnets#2|X|yes;yes because it is pulled;no because it is wood
+s6-generating-electricity#0|R|water;falling water;the water;water falling down
+s6-generating-electricity#0|X|wind;the sun;coal;steam;a motor;fire
+s6-electric-circuits#0|R|a gap;check for a gap;if there is a gap
+s6-electric-circuits#0|X|the cell;the bulb;nothing;change the bulb;no gap
+s6-electric-circuits#2|R|current goes one way;lets current flow in one direction;only one direction
+s6-electric-circuits#2|X|stops current;makes light;lets current flow both ways;stores electricity;lets current flow in two directions
+s6-heat-effects#1|R|they expand;because the wires expand;metal expands when hot;wires get longer
+s6-heat-effects#1|X|they contract;because they are heavy;they melt;wires get shorter;the wires dont expand
+s6-food-interactions#0|R|omnivore;omnivor;an omnivore cos it eats both;omivore
+s6-food-interactions#0|X|herbivore;carnivore;carnivore because it eats worms;not an omnivore
+s6-food-interactions#1|R|grass grasshopper frog snake;grass, grasshopper, frog, snake;grass -> grasshopper -> frog -> snake;grass then grasshoper then frog then snake
+s6-food-interactions#1|X|snake frog grasshopper grass;grass frog grasshopper snake;frog grass snake grasshopper;grass, grasshopper, snake, frog
+s6-weather-climate#0|R|climate;climat;climate because usually;දේශගුණය
+s6-weather-climate#0|X|weather;weather because it is hot;කාලගුණය
+si6-writing-poems#0|R|යමු;yamu
+si6-writing-poems#0|X|ගස;බලමු
+si6-greeting-cards#0|R|who sent it;who sent the card;who it is from
+si6-greeting-cards#0|X|the date;the address;who made it is not known;what is inside
+si6-alphabet-pili#0|R|vowel;a vowel;ස්වරයක්
+si6-alphabet-pili#0|X|consonant;ව්‍යඤ්ජනයක්;not a vowel
+si6-nouns#0|R|ගොවියෝ
+si6-nouns#0|X|ගොවියා;ගොවියන්;ගොවිය
+si6-nouns#1|R|කුරුල්ලෝ;කුරුල්ලෝ ගී ගයති
+si6-nouns#1|X|කුරුල්ලන්;කුරුල්ලා;කුරුල්ලන් ගී ගයති
+si6-vocabulary-adjectives#1|R|පරණ;පැරණි;old
+si6-vocabulary-adjectives#1|X|අලුත්;ලස්සන;ලොකු;new
+si6-vocabulary-adjectives#2|R|ජලය;දිය;ජල
+si6-vocabulary-adjectives#2|X|වතුර;කිරි;ගඟ;වැස්ස
+si6-verbs#0|R|ගයමු;අපි ගී ගයමු
+si6-verbs#0|X|ගයමි;අපි ගී ගයමි;ගයති
+si6-verbs#2|R|past;අතීත;past tense
+si6-verbs#2|X|present;වර්තමාන;future;not past
+si6-spelling-aspirates-nasals#0|R|වනය
+si6-spelling-aspirates-nasals#0|X|වණය
+si6-spelling-aspirates-nasals#1|R|අඹ
+si6-spelling-aspirates-nasals#1|X|මල;ගස
+si6-sentence-building#2|R|පොත් වැටෙයි;වැටෙයි
+si6-sentence-building#2|X|පොත් වැටෙති;වැටෙති
+si6-punctuation#1|R|comma;a comma;coma;කොමාව
+si6-punctuation#1|X|full stop;question mark;නැවතීමේ තිත
+si6-radio-listening#0|R|moon;the moon;සඳ;හඳ;நிலா
+si6-radio-listening#0|X|sun;earth;mars;the stars;ඉර
+si6-radio-listening#1|R|belief;a belief
+si6-radio-listening#1|X|fact;a fact;not a belief
+en6-hello#0|R|are;Are;they are my cousins;are my cousins
+en6-hello#0|X|is;am;they is my cousins;am or are;they am my cousins
+en6-hello#1|R|Is he a teacher?;is he a teacher
+en6-hello#1|X|he is a teacher?;Is she a teacher?;he is teacher;are he a teacher
+en6-hello#2|R|you're welcome;youre welcome;you are welcome;your welcome
+en6-hello#2|X|thank you;no;go away
+en6-leisure#0|R|reading;my sister is reading a book;is reading
+en6-leisure#0|X|read;reads;readed;my sister is read a book;my sister is reads a book
+en6-leisure#1|R|the children are playing cricket;The children are playing cricket.
+en6-leisure#1|X|are the children playing cricket;cricket are playing the children;the children playing are cricket;the children is playing cricket
+en6-leisure#2|R|what is ravi doing;What is Ravi doing?;what's ravi doing
+en6-leisure#2|X|what ravi is doing;what are ravi doing;where is ravi
+en6-where-is-everything#0|R|under;under the bed;the shoes are under the bed
+en6-where-is-everything#0|X|on;in;above;over the bed;on the bed;up
+en6-where-is-everything#1|R|brushes
+en6-where-is-everything#1|X|brushs;brush;brushies;bruses
+en6-where-is-everything#2|R|children;five children
+en6-where-is-everything#2|X|childs;childrens;five child;child;five childs;boys
+en6-what-can-you-see#0|R|those;those stars
+en6-what-can-you-see#0|X|these;that;this;these stars;that stars
+en6-what-can-you-see#1|R|an;an umbrella;an umbrella because u is a vowel
+en6-what-can-you-see#1|X|a;a umbrella;an or a
+en6-what-we-do#0|R|goes;my father goes to work by bus
+en6-what-we-do#0|X|go;going;gos;went;my father go to work by bus
+en6-what-we-do#1|R|where;where does ayesha live
+en6-what-we-do#1|X|what;when;who;how
+en6-what-we-do#2|R|fish do not live in trees;fish don't live in trees;Fish dont live in trees
+en6-what-we-do#2|X|fish no live in trees;fish doesn't live in trees;fish live in trees;fish not live in trees;fish live in water
+en6-a-fine-day#0|R|in;in december;my birthday is in december
+en6-a-fine-day#0|X|on;at;on december;by
+en6-a-fine-day#1|R|cloudy;its cloudy;it is cloudy;the weather is cloudy
+en6-a-fine-day#1|X|sunny;rainy;its raining;cloud;windy
+en6-a-fine-day#2|R|train
+en6-a-fine-day#2|X|ring;rain
+en6-visit-to-the-zoo#1|R|imran's kite;Imran's kite
+en6-visit-to-the-zoo#1|X|imran kite;imrans kite;kite imran;his kite;imran's bat
+en6-visit-to-the-zoo#2|R|short;small and short
+en6-visit-to-the-zoo#2|X|long;tall;big;taller;fat
+en6-sugar-or-sand#0|R|her;i help her
+en6-sugar-or-sand#0|X|him;she;i help she;i help him;them;it
+en6-sugar-or-sand#1|R|carefully;he carries the eggs carefully
+en6-sugar-or-sand#1|X|careful;carefuly;carefull;careless
+en6-sugar-or-sand#2|R|aunt;aunty;auntie
+en6-sugar-or-sand#2|X|uncle;ant;mother;aunts;niece
+en6-was-it-yesterday#0|R|were;we were in the library yesterday
+en6-was-it-yesterday#0|X|was;are;we was in the library yesterday
+en6-was-it-yesterday#1|R|yesterday i went to the market;I went to the market yesterday;i went to the market
+en6-was-it-yesterday#1|X|yesterday i go to the market;i goed to the market;i gone to the market;i will go to the market;yesterday i wented to the market
+en6-was-it-yesterday#2|R|cooked;i cooked
+en6-was-it-yesterday#2|X|cook;cooks;cookd;cooking;coked
+en6-eco-friends#0|R|puppy;a puppy;pupy
+en6-eco-friends#0|X|kitten;cub;baby dog;calf;dog
+en6-eco-friends#1|R|unlucky
+en6-eco-friends#1|X|lucky;luckyless;inlucky;luckless;dislucky;not lucky
+ict6-computer-basics#0|R|microphone is input speaker is output;input microphone output speaker
+ict6-computer-basics#0|X|speaker is input and microphone is output;both are input;microphone is output
+ict6-computer-basics#2|R|hard disk;the hard disk;hard disc;harddisk
+ict6-computer-basics#2|X|main memory;ram;memory;both
+ict6-os-file-handling#1|R|minimise;minimize;the minimise button
+ict6-os-file-handling#1|X|maximise;close;the x button;maximize;restore
+ict6-mouse-keyboard-drawing#0|R|word processor;a word processor;word processing
+ict6-mouse-keyboard-drawing#0|X|paint;a browser;excel;games
+ict6-mouse-keyboard-drawing#2|R|backspace;back space;the backspace
+ict6-mouse-keyboard-drawing#2|X|enter;shift;delete;space;spacebar
+ict6-audio-video#1|R|ask your friend;ask him;ask permission from my friend
+ict6-audio-video#1|X|press record;turn on the camera;nothing;dont ask your friend
