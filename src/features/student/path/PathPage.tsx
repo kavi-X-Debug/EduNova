@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { ArrowLeft, ArrowRight, BookOpen, Check, ClipboardCheck, Info, Lock, PenLine, Play, RotateCcw, Sparkles } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookOpen, Check, ClipboardCheck, Info, Lock, PenLine, Play, Presentation, RotateCcw, Sparkles } from 'lucide-react';
 import {
   BigActionButton,
   Button,
@@ -14,6 +14,7 @@ import {
   cn,
 } from '@/components/ui';
 import { useTranslation } from 'react-i18next';
+import { useLocation } from 'react-router-dom';
 import type { TKey } from '@/i18n';
 import { localiseRef, unitLabel, useAsync } from '@/lib';
 import { announce } from '@/lib/a11y';
@@ -46,7 +47,9 @@ export default function PathPage() {
   const { t } = useTranslation();
   const user = useSessionStore((s) => s.user);
   const userId = user?.id ?? '';
-  const [activeId, setActiveId] = useState<string | null>(null);
+  // Coming back from a lesson with Nova opens the step it was started from.
+  const cameFrom = useLocation().state as { stepId?: string } | null;
+  const [activeId, setActiveId] = useState<string | null>(cameFrom?.stepId ?? null);
   const [doneId, setDoneId] = useState<string | null>(null);
   const [completing, setCompleting] = useState(false);
   const [completeError, setCompleteError] = useState(false);
@@ -140,6 +143,8 @@ export default function PathPage() {
   };
 
   const openStep = (s: LearningPathStep) => {
+    // Only the current step of a subject can be worked on; a locked or finished step never opens.
+    if (!isCurrent(s)) return;
     setCompleteError(false);
     setDoneId(null);
     setActiveId(s.id);
@@ -152,7 +157,7 @@ export default function PathPage() {
   };
 
   /* ---------- A step: what to do, then "I finished this step" ---------- */
-  const active = steps.find((s) => s.id === activeId);
+  const active = steps.find((s) => s.id === activeId && isCurrent(s));
   if (active) {
     const body = t(`kidslearn.path.step.${active.kind}.body` as TKey);
     return (
@@ -175,6 +180,9 @@ export default function PathPage() {
             <p className="min-w-0 flex-1 text-lg text-ink">{body}</p>
             <SpeakButton text={body} size="sm" />
           </div>
+          <BigActionButton to={`/student/tutor/lesson/${active.conceptId}`} state={{ stepId: active.id }} variant="secondary" icon={<Presentation />} className="md:self-start">
+            {t('nova.lesson.open')}
+          </BigActionButton>
           {completeError && (
             <p role="alert" className="text-lg font-bold text-danger-700">
               {t('student.path.complete.error')}
@@ -196,8 +204,10 @@ export default function PathPage() {
   /* ---------- Done screen ---------- */
   const finished = steps.find((s) => s.id === doneId);
   if (finished) {
-    const idx = steps.indexOf(finished);
-    const next = steps.slice(idx + 1).find((s) => s.status !== 'done') ?? steps.find((s) => isCurrent(s) && s.id !== finished.id);
+    // Offer the next open step only once the refreshed trail has arrived (the old data still shows it as locked),
+    // preferring the same subject, then whatever is current in another subject. Never a locked step.
+    const fresh = !loading && finished.status === 'done';
+    const next = fresh ? (steps.find((s) => isCurrent(s) && subjectOf(s) === subjectOf(finished)) ?? steps.find(isCurrent)) : undefined;
     return (
       <div>
         {header}
@@ -227,6 +237,8 @@ export default function PathPage() {
   const subject = subjectChoice && subjects.includes(subjectChoice) ? subjectChoice : current ? subjectOf(current) : subjects[0];
   const subjectSteps = steps.filter((s) => subjectOf(s) === subject);
   const subjectDone = subjectSteps.filter((s) => s.status === 'done').length;
+  // The "Your next step" card follows the subject being looked at, so Start never opens another subject's step.
+  const nextUp = subjectSteps.find(isCurrent) ?? current;
 
   // Group by topic (steps arrive in teaching order).
   const groups: { concept: string; steps: LearningPathStep[] }[] = [];
@@ -279,17 +291,17 @@ export default function PathPage() {
       {header}
 
       <Card as="section" raised aria-labelledby="path-next-title" className="border-brand-100 bg-gradient-to-b from-brand-50 to-surface">
-        {current ? (
+        {nextUp ? (
           <div className="flex flex-col gap-5">
-            <MascotMessage mood="happy" size="lg" speakText={stepTitle(current)}>
+            <MascotMessage mood="happy" size="lg" speakText={stepTitle(nextUp)}>
               <h2 id="path-next-title" className="text-xl font-bold text-ink">
                 {t('kidslearn.path.next')}
               </h2>
-              <span className="mt-1 block text-2xl font-bold text-brand-700">{stepTitle(current)}</span>
-              <span className="mt-1 block font-normal text-ink-soft">{t('kids.home.plan.time', { count: current.estimatedMinutes })}</span>
+              <span className="mt-1 block text-2xl font-bold text-brand-700">{stepTitle(nextUp)}</span>
+              <span className="mt-1 block font-normal text-ink-soft">{t('kids.home.plan.time', { count: nextUp.estimatedMinutes })}</span>
             </MascotMessage>
-            <BigActionButton icon={<Play />} fullWidth onClick={() => openStep(current)} className="md:w-auto md:self-start">
-              {current.status === 'in_progress' ? t('kids.home.continue') : t('kids.home.start')}
+            <BigActionButton icon={<Play />} fullWidth onClick={() => openStep(nextUp)} className="md:w-auto md:self-start">
+              {nextUp.status === 'in_progress' ? t('kids.home.continue') : t('kids.home.start')}
             </BigActionButton>
           </div>
         ) : (

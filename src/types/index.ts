@@ -1,4 +1,5 @@
 import type { ComponentType } from 'react';
+import type { NovaFeeling, TutorChoice } from '../../shared/tutor';
 
 export type Role = 'student' | 'teacher' | 'admin';
 export type Locale = 'en' | 'si' | 'ta';
@@ -135,6 +136,14 @@ export interface TutorMessage {
   id: string; from: 'student' | 'tutor'; text: string; sources: { title: string; ref: string }[];
   /** language the text and source titles are written in (set by the service from the requested locale) */
   locale?: Locale;
+  /** The tutor server could not be reached, so this is the small built-in demo answer. */
+  offline?: boolean;
+  /** How Nova looks and sounds with this reply. Missing means 'explain'. */
+  feeling?: NovaFeeling;
+  /** Only with feeling 'puzzled': lessons the child may have meant. */
+  choices?: TutorChoice[];
+  /** The lesson this answer came from, when it came from one. */
+  conceptId?: string;
 }
 
 // ---------------- Games (Grade 6, see docs/GAMES-BRIEF.md and docs/GAMES-AUTHORING.md) ----------------

@@ -55,7 +55,7 @@ export function RewardCelebrator() {
     <section
       aria-label={t('rewards.celebrate.region')}
       className={cn(
-        'fixed bottom-20 left-4 right-4 z-40 mx-auto max-w-md rounded-lg border border-brand-100 bg-surface p-4 shadow-raised md:bottom-6 md:left-auto md:right-6 md:mx-0',
+        'fixed bottom-20 left-4 right-4 z-50 mx-auto max-w-md rounded-lg border border-brand-100 bg-surface p-4 shadow-raised md:bottom-6 md:left-auto md:right-6 md:mx-0',
         !reduced && 'transition-opacity duration-300',
         shown || reduced ? 'opacity-100' : 'opacity-0',
       )}
