@@ -1,0 +1,12 @@
+# Written by: python model/run.py export
+# Ollama knows the Gemma 4 chat format itself (RENDERER and PARSER), so no TEMPLATE is needed.
+FROM {gguf}
+RENDERER gemma4
+PARSER gemma4
+PARAMETER stop "<turn|>"
+PARAMETER num_ctx 4096
+PARAMETER temperature 0.3
+PARAMETER top_p 0.9
+LICENSE """
+{licence}
+"""

@@ -1,0 +1,10 @@
+# Training and export on Windows with Python 3.13. Checked on 2026-12-31. Installed by: python model/run.py setup
+--extra-index-url https://download.pytorch.org/whl/cu132
+torch==2.15.0+cu132
+transformers==5.27.1
+peft==0.22.0
+bitsandbytes==0.51.0
+accelerate==1.16.0
+safetensors==0.8.0
+sentencepiece==0.2.3
+protobuf
