@@ -45,7 +45,7 @@ export const routes: RouteObject[] = [
     element: <Root />,
     HydrateFallback: AppLoading,
     children: [
-      { path: '/', element: <RedirectHome /> },
+      { path: '/', lazy: () => import('@/features/landing/LandingPage').then((m) => ({ Component: m.default })) },
       { element: <AuthLayout headerSlot={<HeaderSlot />} />, children: authRoutes },
       {
         element: <RequireRole role="student" />,

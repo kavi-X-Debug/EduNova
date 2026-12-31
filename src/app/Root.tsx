@@ -4,6 +4,8 @@ import { LoadingState } from '@/components/ui';
 import { useT } from '@/i18n';
 import { announce } from '@/lib/a11y';
 import { RewardCelebrator } from '@/features/student/badges/RewardCelebrator';
+import { SessionGuard } from './SessionGuard';
+import { HelpBot } from '@/features/helpbot/HelpBot';
 
 export function AppLoading() {
   const t = useT();
@@ -43,9 +45,11 @@ function RouteFocus() {
 export function Root() {
   return (
     <>
+      <SessionGuard />
       <RouteFocus />
       <Outlet />
       <RewardCelebrator />
+      <HelpBot />
     </>
   );
 }

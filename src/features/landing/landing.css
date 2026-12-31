@@ -1,0 +1,265 @@
+/*
+ * Landing page. Follows the site theme (light / dark); neon is an accent, not the whole look:
+ * the headline, the primary button, card hovers and a soft glow behind the product shots.
+ * Colours come from the theme variables (--c-*, --neon-*) in src/styles/index.css. No new hex values here.
+ * Motion only runs when the person has not asked for reduced motion (OS or in-app setting). Nothing flashes.
+ */
+
+.lp {
+  background:
+    radial-gradient(48rem 32rem at 85% -8%, rgb(var(--neon-violet) / calc(var(--neon-strength) * 0.18)), transparent 65%),
+    radial-gradient(40rem 28rem at -10% 18%, rgb(var(--neon-cyan) / calc(var(--neon-strength) * 0.12)), transparent 65%),
+    rgb(var(--c-surface-muted));
+  color: rgb(var(--c-ink));
+  overflow-x: clip;
+}
+
+/* Long Sinhala/Tamil words may break inside text rather than push the page sideways. */
+.lp :is(h1, h2, h3, p, li, dt, dd, summary) {
+  overflow-wrap: anywhere;
+}
+
+/* Fine dot pattern behind the hero, fading out at the edges. */
+.lp-dots {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(rgb(var(--c-ink) / 0.09) 1px, transparent 1px);
+  background-size: 22px 22px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, black, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, black, transparent 75%);
+}
+
+/* The one neon accent in the headline. */
+.lp-accent {
+  background: linear-gradient(90deg, rgb(var(--neon-cyan)), rgb(var(--neon-violet)) 50%, rgb(var(--neon-pink)));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 calc(var(--neon-strength) * 16px) rgb(var(--neon-violet) / 0.35));
+}
+
+/* Small rounded label above section titles. */
+.lp-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  border: 1px solid rgb(var(--c-brand-500) / 0.3);
+  background: rgb(var(--c-brand-50));
+  padding: 0.25rem 0.75rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: rgb(var(--c-brand-700));
+}
+.lp-eyebrow-dot {
+  height: 0.5rem;
+  width: 0.5rem;
+  border-radius: 9999px;
+  background: rgb(var(--neon-green));
+  box-shadow: 0 0 10px rgb(var(--neon-green) / 0.9);
+}
+
+/* Buttons: one strong primary, one quiet secondary. */
+.lp-btn {
+  /* No `display` here: set it with a class (inline-flex / hidden md:inline-flex) so responsive visibility works. */
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 48px;
+  padding: 0.75rem 1.4rem;
+  border-radius: 0.875rem;
+  font-weight: 700;
+  transition: transform 160ms cubic-bezier(0.2, 0, 0, 1), box-shadow 160ms cubic-bezier(0.2, 0, 0, 1), background-color 160ms, border-color 160ms;
+}
+.lp-btn-sm {
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  font-size: 0.9375rem;
+}
+.lp-btn-primary {
+  color: rgb(255 255 255);
+  background: linear-gradient(100deg, rgb(var(--c-brand-500)), rgb(var(--neon-violet)) 60%, rgb(var(--neon-pink)));
+  box-shadow: 0 6px 20px -6px rgb(var(--neon-violet) / 0.7), 0 0 calc(var(--neon-strength) * 22px) rgb(var(--neon-violet) / 0.35);
+}
+.lp-btn-primary:hover {
+  box-shadow: 0 10px 28px -6px rgb(var(--neon-violet) / 0.8), 0 0 calc(var(--neon-strength) * 34px) rgb(var(--neon-pink) / 0.45);
+}
+.lp-btn-secondary {
+  color: rgb(var(--c-ink));
+  background: rgb(var(--c-surface));
+  border: 1px solid rgb(var(--c-line-strong));
+}
+.lp-btn-secondary:hover {
+  border-color: rgb(var(--neon-cyan) / 0.8);
+}
+
+/* Product shot in a browser window. */
+.lp-browser {
+  position: relative;
+  border-radius: 1rem;
+  border: 1px solid rgb(var(--c-line));
+  background: rgb(var(--c-surface));
+  overflow: hidden;
+  box-shadow: 0 30px 60px -20px rgb(var(--c-shadow) / 0.45), 0 0 0 1px rgb(var(--c-line) / 0.4);
+}
+.lp-browser-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  height: 2rem;
+  padding: 0 0.75rem;
+  border-bottom: 1px solid rgb(var(--c-line));
+  background: rgb(var(--c-surface-sunken));
+}
+.lp-browser-bar > span {
+  height: 0.6rem;
+  width: 0.6rem;
+  border-radius: 9999px;
+  background: rgb(var(--c-line-strong));
+}
+.lp-browser img,
+.lp-phone img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+/* Neon halo behind a product shot. */
+.lp-halo {
+  position: absolute;
+  inset: 8% 4% -4% 4%;
+  border-radius: 2rem;
+  background: linear-gradient(120deg, rgb(var(--neon-cyan)), rgb(var(--neon-violet)), rgb(var(--neon-pink)));
+  filter: blur(48px);
+  opacity: calc(var(--neon-strength) * 0.45);
+  pointer-events: none;
+}
+
+.lp-phone {
+  border-radius: 1.75rem;
+  border: 6px solid rgb(var(--c-ink) / 0.85);
+  overflow: hidden;
+  background: rgb(var(--c-surface));
+  box-shadow: 0 24px 50px -16px rgb(var(--c-shadow) / 0.55);
+}
+
+/* Cards: calm by default, a neon edge in their own colour on hover / keyboard focus. */
+.lp-card {
+  --tone: var(--neon-violet);
+  position: relative;
+  border-radius: 1.25rem;
+  border: 1px solid rgb(var(--c-line));
+  background: rgb(var(--c-surface));
+  box-shadow: 0 1px 2px rgb(var(--c-shadow) / 0.06);
+  transition: border-color 200ms, box-shadow 200ms, transform 200ms cubic-bezier(0.2, 0, 0, 1);
+}
+.lp-card:hover,
+.lp-card:focus-within {
+  border-color: rgb(var(--tone) / 0.75);
+  box-shadow: 0 0 0 1px rgb(var(--tone) / 0.35), 0 12px 32px -12px rgb(var(--tone) / calc(var(--neon-strength) * 0.55));
+}
+.lp-icon {
+  display: inline-flex;
+  height: 2.75rem;
+  width: 2.75rem;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.8rem;
+  color: rgb(var(--tone));
+  background: rgb(var(--tone) / 0.12);
+  box-shadow: inset 0 0 0 1px rgb(var(--tone) / 0.35);
+}
+.lp-tone-text {
+  color: rgb(var(--tone));
+}
+/* In light mode the bright neon tones are too pale for icons and text, so a deeper ink of each tone is used. */
+:root:not([data-theme='dark']) .lp :is(.lp-icon, .lp-tone-text) {
+  color: rgb(var(--tone-ink));
+}
+.lp-tone-cyan { --tone: var(--neon-cyan); --tone-ink: 8 112 150; }
+.lp-tone-pink { --tone: var(--neon-pink); --tone-ink: 168 0 140; }
+.lp-tone-green { --tone: var(--neon-green); --tone-ink: var(--c-success-700); }
+.lp-tone-violet { --tone: var(--neon-violet); --tone-ink: var(--c-brand-600); }
+
+/* Numbered step badge for "How it works". */
+.lp-step {
+  display: inline-flex;
+  height: 2.5rem;
+  width: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  font-weight: 800;
+  color: rgb(255 255 255);
+  background: linear-gradient(135deg, rgb(var(--c-brand-500)), rgb(var(--neon-violet)));
+  box-shadow: 0 0 calc(var(--neon-strength) * 16px) rgb(var(--neon-violet) / 0.5);
+}
+
+/* FAQ disclosure chevron. */
+.lp-faq summary {
+  list-style: none;
+  cursor: pointer;
+}
+.lp-faq summary::-webkit-details-marker {
+  display: none;
+}
+.lp-faq[open] .lp-chevron {
+  transform: rotate(180deg);
+}
+.lp-chevron {
+  transition: transform 200ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* Closing call to action panel: deep indigo in both themes, white text. */
+.lp-cta {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.75rem;
+  color: rgb(255 255 255);
+  background:
+    radial-gradient(30rem 18rem at 85% 0%, rgb(var(--neon-pink) / 0.45), transparent 70%),
+    radial-gradient(30rem 18rem at 0% 100%, rgb(var(--neon-cyan) / 0.35), transparent 70%),
+    linear-gradient(135deg, rgb(55 48 163), rgb(76 29 149));
+}
+.lp-cta .lp-btn-primary {
+  color: rgb(55 48 163);
+  background: rgb(255 255 255);
+  box-shadow: 0 0 28px rgb(255 255 255 / 0.35);
+}
+
+/* Scroll reveal: visible by default; only when motion is allowed does content start lowered and fade in. */
+@media (prefers-reduced-motion: no-preference) {
+  :root:not([data-motion='reduced']) .lp-reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 550ms cubic-bezier(0, 0, 0.2, 1), transform 550ms cubic-bezier(0, 0, 0.2, 1);
+  }
+  :root:not([data-motion='reduced']) .lp-reveal.is-in {
+    opacity: 1;
+    transform: none;
+  }
+  :root:not([data-motion='reduced']) .lp-btn:hover,
+  :root:not([data-motion='reduced']) .lp-card:hover {
+    transform: translateY(-2px);
+  }
+  :root:not([data-motion='reduced']) .lp-float {
+    animation: lp-float 7s ease-in-out infinite;
+  }
+  :root:not([data-motion='reduced']) .lp-eyebrow-dot {
+    animation: lp-pulse 2.8s ease-in-out infinite;
+  }
+}
+@keyframes lp-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+@keyframes lp-pulse {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+@media (forced-colors: active) {
+  .lp-accent { color: CanvasText; background: none; filter: none; }
+  .lp-halo, .lp-dots { display: none; }
+}

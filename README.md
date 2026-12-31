@@ -14,6 +14,7 @@ All data is currently **mock data behind service interfaces**; see "Swapping moc
 ```bash
 npm install
 npm run dev        # http://localhost:5173
+npm run server     # second terminal: Nova the tutor, http://127.0.0.1:8787
 ```
 
 | Script | What it does |
@@ -26,10 +27,16 @@ npm run dev        # http://localhost:5173
 | `npm test` | Vitest unit tests (seeded generators, scoring, game registry integrity, mastery nudge); `src/**/*.test.ts`, node environment, no browser needed |
 | `npm run format` | Prettier |
 
+**Nova the tutor** needs `npm run server`. It works with no key, using the lessons in `lessons/grade6/`. To add NVIDIA Nemotron, copy
+`server/.env.example` to `server/.env` and put the key after `NVIDIA_API_KEY=`. Never commit that file. How it all fits together:
+[docs/TUTOR.md](docs/TUTOR.md). Training our own model: [model/README.md](model/README.md).
+
 **Demo logins** (mock, no password is checked): `student@edunova.lk`, `teacher@edunova.lk`, `admin@edunova.lk`.
 Choose the matching role on `/login`.
 
-**Mock toggles** (add to the URL; they persist for the browser session):
+**Security:** see [SECURITY.md](SECURITY.md). Do not use real children's data yet.
+
+**Mock toggles** (development builds only; add to the URL; they persist for the browser session):
 `?fail=1` makes every service call fail (to see error states), `?empty=1` returns empty lists.
 `?fail=0` / `?empty=0` clear them.
 

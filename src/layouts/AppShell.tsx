@@ -44,7 +44,8 @@ const linkActive = 'bg-brand-50 text-brand-700 before:scale-y-100';
 
 // Bottom nav item: a top bar scales in for the active item.
 const linkSize = { default: 'min-h-[44px] gap-3 text-sm', kids: 'min-h-[56px] gap-4 text-lg' };
-const bottomSize = { default: 'min-h-[56px] text-xs', kids: 'min-h-[64px] text-sm' };
+// Labels may wrap inside their tab (long Sinhala/Tamil words) instead of pushing the last tab off-screen.
+const bottomSize = { default: 'min-h-[56px] text-[11px] sm:text-xs', kids: 'min-h-[64px] text-xs sm:text-sm' };
 const bottomBase =
   'group relative flex flex-col items-center justify-center gap-0.5 px-1 font-semibold outline-none transition-colors duration-fast ease-standard before:absolute before:inset-x-4 before:top-0 before:h-0.5 before:origin-center before:scale-x-0 before:rounded-full before:bg-brand-600 before:transition-transform before:duration-base before:ease-standard focus-visible:shadow-focus active:bg-brand-50';
 
@@ -86,11 +87,11 @@ export function AppShell({ navItems, brandKey = 'app.name', headerSlot, sidebarF
       </aside>
 
       <div className="md:pl-64">
-        <header className="flex min-h-[56px] items-center justify-between gap-3 border-b border-line bg-surface px-4 md:px-8">
-          <span className="font-bold text-brand-700 md:hidden">{t(brandKey)}</span>
+        <header className="flex min-h-[56px] items-center justify-between gap-2 border-b border-line bg-surface px-3 sm:px-4 md:px-8">
+          <span className="min-w-0 truncate text-sm font-bold text-brand-700 sm:text-base md:hidden">{t(brandKey)}</span>
           <div className="ml-auto flex items-center gap-2">{headerSlot}</div>
         </header>
-        <main id="main-content" tabIndex={-1} className="mx-auto max-w-6xl px-4 pb-28 pt-6 outline-none md:px-8 md:pb-10">
+        <main id="main-content" tabIndex={-1} className="mx-auto max-w-6xl px-4 pb-44 pt-6 outline-none md:px-8 md:pb-28">
           {/* Keyed by path so each route change replays a short fade/slide. */}
           <div key={pathname} className="fx-page animate-fade-in">
             <Outlet />
@@ -104,20 +105,20 @@ export function AppShell({ navItems, brandKey = 'app.name', headerSlot, sidebarF
             const { to, labelKey, icon: Icon } = item;
             const active = isNavItemActive(item, pathname);
             return (
-              <li key={to} className="flex-1">
+              <li key={to} className="min-w-0 flex-1">
                 <Link
                   to={to}
                   aria-current={active ? 'page' : undefined}
                   className={cn(bottomBase, bottomSize[variant], active ? 'text-brand-700 before:scale-x-100' : 'text-ink-soft hover:text-ink')}
                 >
                   {Icon && <Icon aria-hidden className={cn('fx-nav-icon', iconCls)} />}
-                  <span>{t(labelKey)}</span>
+                  <span className="max-w-full text-center leading-tight [overflow-wrap:anywhere]">{t(labelKey)}</span>
                 </Link>
               </li>
             );
           })}
           {needsMore && (
-            <li className="flex-1">
+            <li className="min-w-0 flex-1">
               <button
                 type="button"
                 aria-expanded={moreOpen}
@@ -127,7 +128,7 @@ export function AppShell({ navItems, brandKey = 'app.name', headerSlot, sidebarF
                 className={cn(bottomBase, bottomSize[variant], 'w-full', overflowActive ? 'text-brand-700 before:scale-x-100' : 'text-ink-soft hover:text-ink')}
               >
                 <MoreHorizontal aria-hidden className="fx-nav-icon h-5 w-5" />
-                <span>{t('nav.menu.open')}</span>
+                <span className="max-w-full text-center leading-tight [overflow-wrap:anywhere]">{t('nav.menu.open')}</span>
               </button>
             </li>
           )}
